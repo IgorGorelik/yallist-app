@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="ru" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Yallist — Сообщить о проблеме</title>
+<meta name="color-scheme" content="light dark"><link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="alternate" hreflang="en" href="../en/report.html"><link rel="alternate" hreflang="ru" href="../ru/report.html"><link rel="alternate" hreflang="he" href="../he/report.html">
+<style>
+:root{--bg:#fdf8f3;--card:#fff;--text:#2b2118;--quiet:#7b6a5c;--acc:#d9661c;--acc2:#f29a3f;--line:#eedfd0;--chip:#fbeadb}
+@media(prefers-color-scheme:dark){:root{--bg:#18130f;--card:#241c16;--text:#f5ece4;--quiet:#bba795;--acc:#f59a4b;--acc2:#f7b26a;--line:#3a2e25;--chip:#3a2a1d}}
+*{box-sizing:border-box}html{color-scheme:light dark}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue','Arial Hebrew',Arial,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line)}
+header>div{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}header a{color:var(--text);text-decoration:none}header a.on{color:var(--acc);font-weight:600}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--acc)!important;font-size:20px}.brand img{width:30px;height:30px;border-radius:7px}
+.langs a{font-size:15px;color:var(--quiet)}.langs a.on{color:var(--acc)}
+main{max-width:860px;margin:0 auto;padding:24px 20px 60px}h1{font-size:34px;line-height:1.2;margin:.4em 0}h2{margin-top:1.9em;scroll-margin-top:16px}h3{margin-top:1.5em}
+a{color:var(--acc)}.tag{font-size:20px;color:var(--quiet)}.mut{color:var(--quiet)}
+.hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 8px 26px #d9661c40}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;padding:0;list-style:none}
+.cards li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}.cards b{display:block;color:var(--acc);margin-bottom:4px}
+.cards li p{margin:.3em 0}
+nav.toc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 20px;margin:18px 0}nav.toc ol{margin:0;padding-inline-start:22px;columns:2 220px}
+.devices{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.devices button{font:inherit;font-size:15px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
+.devices button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+.dev{border-inline-start:3px solid var(--acc2);padding-inline-start:14px;margin:12px 0}.dev>.on-dev{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);letter-spacing:.02em}
+.btn{display:inline-block;background:var(--chip);border-radius:8px;padding:0 7px;font-weight:600;white-space:nowrap}
+code{background:var(--chip);border-radius:6px;padding:0 5px;font-size:.92em}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}th,td{border:1px solid var(--line);padding:6px 10px;text-align:start}th{background:var(--card)}
+hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+form{display:grid;gap:14px;margin:22px 0 40px;max-width:680px}label{display:grid;gap:6px;font-weight:600}
+textarea{font:inherit;font-weight:400;min-height:90px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--text);resize:vertical}
+textarea[name=report]{font-family:ui-monospace,Menlo,monospace;font-size:13px;min-height:130px;direction:ltr;text-align:left}
+.row{display:flex;flex-wrap:wrap;gap:10px}button.go,button.cp{font:inherit;font-size:16px;padding:10px 16px;border-radius:12px;cursor:pointer;border:1px solid var(--line)}
+button.go{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}button.cp{background:var(--card);color:var(--text)}
+footer{color:var(--quiet);font-size:14px;text-align:center;padding:30px 20px;border-top:1px solid var(--line)}footer a{color:var(--quiet)}
+[hidden]{display:none!important}
+</style></head><body>
+<header><div><a class="brand" href="index.html"><img src="../icon.png" alt="">Yallist</a><a href="index.html">Главная</a><a href="guide.html">Руководство</a><a href="support.html">Поддержка</a><a href="privacy.html">Приватность</a></div><div class="langs"><a href="../en/report.html" hreflang="en" lang="en">English</a> · <a href="../ru/report.html" hreflang="ru" lang="ru" class=on>Русский</a> · <a href="../he/report.html" hreflang="he" lang="he">עברית</a></div></header>
+<main>
+<h1>Сообщить о проблеме</h1><p>Что-то не сработало — список не синхронизировался, цены не скачались, файл не открылся? Напишите здесь. Каждый отчёт доходит до разработчика, и мы это чиним.</p><p>Когда приложение показывает ошибку, нажмите под ней «Отправить разработчику»: откроется эта форма на GitHub, и отчёт приложения в ней уже будет. Или нажмите «Скопировать отчёт» и вставьте его ниже.</p><p class="mut">В отчёте нет личного: версия приложения, устройство, язык и текст ошибки. Обращение на GitHub видно всем, поэтому не добавляйте имён, товаров из списков и адресов. Чтобы отправить, нужна бесплатная учётная запись GitHub.</p>
+<form id="rf"><label>Что случилось?<textarea name="what" required></textarea></label>
+<label>Что вы делали перед этим?<textarea name="steps"></textarea></label>
+<label>Отчёт приложения (вставьте сюда)<textarea name="report" dir="ltr"></textarea></label>
+<div class="row"><button class="go" type="submit">Открыть обращение на GitHub</button><button class="cp" type="button" id="cp" data-ok="Скопировано">Скопировать</button></div></form>
+</main><footer><a href="guide.html">Руководство</a> · <a href="support.html">Поддержка</a> · <a href="report.html">Сообщить о проблеме</a> · <a href="privacy.html">Приватность</a><br><span dir="ltr">© 2026 Igor Gorelik</span></footer>
+<script>document.querySelectorAll('.langs a').forEach(a=>a.href+=location.search+location.hash);</script><script>(function(){const f=document.getElementById('rf');
+f.onsubmit=ev=>{ev.preventDefault();const w=f.what.value.trim(),u=new URLSearchParams({template:'problem.yml',labels:'problem',
+title:(w.split('\n')[0]||'Problem').slice(0,80),what:w.slice(0,1500),steps:f.steps.value.trim().slice(0,1000),report:f.report.value.trim().slice(0,3000)});
+location.href='https://github.com/IgorGorelik/yallist-app/issues/new?'+u.toString()};
+const cp=document.getElementById('cp');cp.onclick=async()=>{const r=f.report;try{await navigator.clipboard.writeText(r.value);cp.textContent=cp.dataset.ok}catch(e){r.select()}};
+const q=new URLSearchParams(location.search);if(q.get('report'))f.report.value=q.get('report');if(q.get('what'))f.what.value=q.get('what')})();</script>
+</body></html>

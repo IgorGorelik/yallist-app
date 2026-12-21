@@ -1,0 +1,348 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Yallist Guide</title>
+<meta name="color-scheme" content="light dark"><link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="alternate" hreflang="en" href="../en/guide.html"><link rel="alternate" hreflang="ru" href="../ru/guide.html"><link rel="alternate" hreflang="he" href="../he/guide.html">
+<style>
+:root{--bg:#fdf8f3;--card:#fff;--text:#2b2118;--quiet:#7b6a5c;--acc:#d9661c;--acc2:#f29a3f;--line:#eedfd0;--chip:#fbeadb}
+@media(prefers-color-scheme:dark){:root{--bg:#18130f;--card:#241c16;--text:#f5ece4;--quiet:#bba795;--acc:#f59a4b;--acc2:#f7b26a;--line:#3a2e25;--chip:#3a2a1d}}
+*{box-sizing:border-box}html{color-scheme:light dark}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue','Arial Hebrew',Arial,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line)}
+header>div{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}header a{color:var(--text);text-decoration:none}header a.on{color:var(--acc);font-weight:600}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--acc)!important;font-size:20px}.brand img{width:30px;height:30px;border-radius:7px}
+.langs a{font-size:15px;color:var(--quiet)}.langs a.on{color:var(--acc)}
+main{max-width:860px;margin:0 auto;padding:24px 20px 60px}h1{font-size:34px;line-height:1.2;margin:.4em 0}h2{margin-top:1.9em;scroll-margin-top:16px}h3{margin-top:1.5em}
+a{color:var(--acc)}.tag{font-size:20px;color:var(--quiet)}.mut{color:var(--quiet)}
+.hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 8px 26px #d9661c40}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;padding:0;list-style:none}
+.cards li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}.cards b{display:block;color:var(--acc);margin-bottom:4px}
+.cards li p{margin:.3em 0}
+nav.toc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 20px;margin:18px 0}nav.toc ol{margin:0;padding-inline-start:22px;columns:2 220px}
+.devices{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.devices button{font:inherit;font-size:15px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
+.devices button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+.dev{border-inline-start:3px solid var(--acc2);padding-inline-start:14px;margin:12px 0}.dev>.on-dev{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);letter-spacing:.02em}
+.btn{display:inline-block;background:var(--chip);border-radius:8px;padding:0 7px;font-weight:600;white-space:nowrap}
+code{background:var(--chip);border-radius:6px;padding:0 5px;font-size:.92em}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}th,td{border:1px solid var(--line);padding:6px 10px;text-align:start}th{background:var(--card)}
+hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+form{display:grid;gap:14px;margin:22px 0 40px;max-width:680px}label{display:grid;gap:6px;font-weight:600}
+textarea{font:inherit;font-weight:400;min-height:90px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--text);resize:vertical}
+textarea[name=report]{font-family:ui-monospace,Menlo,monospace;font-size:13px;min-height:130px;direction:ltr;text-align:left}
+.row{display:flex;flex-wrap:wrap;gap:10px}button.go,button.cp{font:inherit;font-size:16px;padding:10px 16px;border-radius:12px;cursor:pointer;border:1px solid var(--line)}
+button.go{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}button.cp{background:var(--card);color:var(--text)}
+footer{color:var(--quiet);font-size:14px;text-align:center;padding:30px 20px;border-top:1px solid var(--line)}footer a{color:var(--quiet)}
+[hidden]{display:none!important}
+</style></head><body>
+<header><div><a class="brand" href="index.html"><img src="../icon.png" alt="">Yallist</a><a href="index.html">Home</a><a href="guide.html" class=on>Guide</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></div><div class="langs"><a href="../en/guide.html" hreflang="en" lang="en" class=on>English</a> · <a href="../ru/guide.html" hreflang="ru" lang="ru">Русский</a> · <a href="../he/guide.html" hreflang="he" lang="he">עברית</a></div></header>
+<main>
+<h1>Yallist Guide</h1><p>Yallist is a family shopping list app. Your lists show up right away for the whole family on iPhone, iPad, and Mac. The app shows prices at supermarket chains near you, finds deals, and helps you get through the store fast.</p><div class="devices" role="group"><button value="">All devices</button><button value="iphone">iPhone</button><button value="ipad">iPad</button><button value="mac">Mac</button></div><nav class="toc"><b>Contents</b><ol><li><a href="#start">Getting started</a></li><li><a href="#lists">Lists</a></li><li><a href="#add">Adding items</a></li><li><a href="#list">Inside a list</a></li><li><a href="#item">Item card</a></li><li><a href="#store-mode">In the Store</a></li><li><a href="#deals">Deals</a></li><li><a href="#prices">Prices</a></li><li><a href="#stores">Stores</a></li><li><a href="#family">Family</a></li><li><a href="#share">Share a list</a></li><li><a href="#paste">Paste a List</a></li><li><a href="#me">Me</a></li><li><a href="#trash">Recently Deleted</a></li><li><a href="#holidays">Holidays</a></li><li><a href="#look">Language and theme</a></li><li><a href="#whats-new">What's New</a></li><li><a href="#mac">Mac</a></li><li><a href="#faq">FAQ</a></li></ol></nav><h2 id="start">Getting started</h2>
+<h3>First launch</h3>
+<p>The first time you open the app, you see the “Welcome to Yallist” screen.</p>
+<ol><li>In the “Your name” field, type what your family calls you (“What should the family call you?”).</li><li>Pick your color. Your avatar and the marks on items you add will use it.</li><li>Tap “Start”. Yallist creates your first family list, “Week”, from a ready-made template.</li></ol>
+<p>If your family already uses Yallist and sent you an invitation, tap “I was invited”. The “Family” screen opens, and you can accept the invitation there (see <a href="#family">Family</a>).</p>
+<p>After you join the family, the app asks “Who are you?” and has you pick yourself from the list of members: “Choose yourself so the family sees your items under your name.” If you have used Yallist on another device before, find your name and tap “This is me”. If you are new to the family, tap “I'm new here”.</p>
+<h3>How the app is laid out</h3>
+<div class="dev" data-dev="iphone"><span class="on-dev">iPhone</span>
+<p>On iPhone there are two tabs at the bottom: <span class="btn">Lists</span> and <span class="btn">Deals</span>, with search next to them. In “Search” (hint: “Items in all your lists”) you can find an item across all your lists at once. Tap a result to open its list.</p>
+<p>Above the tabs you see a bar for your next shopping trip: a cart icon, the list name, “To buy: N”, and a “Start” button. It takes you straight to <a href="#store-mode">In the Store</a> mode.</p>
+</div>
+<div class="dev" data-dev="ipad"><span class="on-dev">iPad</span>
+<p>On iPad, the sidebar with your lists is on the left, the open list is in the middle, and the item panel is on the right. In portrait, the sidebar slides in over the list when you tap the button in the corner. If no list is selected, the right side says “Choose a list”.</p>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>On Mac, everything is in one window: lists on the left, the open list in the middle, and the item panel on the right. Learn more in <a href="#mac">Mac</a>.</p>
+</div>
+<h3>Settings</h3>
+<p>All settings live on seven pages: “Family”, “Me”, “Stores”, “Prices”, “Language and theme”, “Holidays”, and “About”. Under each page name you see the key detail: the family name, your name, how many stores you picked, and where prices come from.</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<p>Tap <span class="btn">Settings</span> on the “Lists” screen (on iPad, in the sidebar). Settings open as a sheet. To close it, tap “OK”.</p>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>In the menu bar, choose Yallist → “Settings…” or press ⌘,. A separate window opens with the same pages as tabs.</p>
+</div>
+<h3>Where to find help</h3>
+<p>Many screens have a <span class="btn">Guide</span> button. It opens this guide right at the section you need. You'll find it in the toolbar on the “Lists” and “Deals” screens and on the Settings pages. Inside a list, in “In the Store”, and in “Recently Deleted”, it's tucked into the “More” menu. The “About” page has links to “Guide”, “Report a Problem”, “Support”, and “Privacy Policy”.</p>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>On Mac, the same links are in the “Help” menu (“Yallist Guide”, “Report a Problem”, “Support”, “Privacy Policy”), and a “?” button sits at the bottom of the Settings window.</p>
+</div>
+<h2 id="lists">Lists</h2>
+<p>The “Lists” screen shows all your lists, sorted into groups:</p>
+<ul><li><b>“Family”</b> — shared lists. Everyone in the family can see and change them.</li><li><b>“Personal”</b> — just yours. A note under them reminds you: “Only you can see personal lists.”</li><li><b>“Templates”</b> — ready-made lists for things you buy again and again. This group is collapsed; tap its header to open it.</li></ul>
+<p>Below them are <span class="btn">History</span> with your completed trips and <span class="btn">Recently Deleted</span> with a counter.</p>
+<p>Each list card shows the name, how much is already bought (“3 of 12”), a progress bar, and the avatars of people who added items.</p>
+<p>If you're offline, you'll see “No connection — changes will be sent later.” under the family lists. Just keep going: everything is sent once you're back online.</p>
+<h3>New list</h3>
+<div class="dev" data-dev="iphone"><span class="on-dev">iPhone</span>
+<ol><li>On the “Lists” screen, tap <span class="btn">New List</span>.</li><li>Choose <span class="btn">New family list</span>, <span class="btn">New personal list</span>, or <span class="btn">New Template</span>.</li></ol>
+</div>
+<div class="dev" data-dev="ipad mac"><span class="on-dev">iPad · Mac</span>
+<ol><li>In the sidebar, tap <span class="btn">New List</span>.</li><li>Choose “Family list”, “Personal list”, or “New Template”.</li></ol>
+</div>
+<ol start="3"><li>The “New List” sheet opens. Type a name in the “List name” field and tap “Create”.</li></ol>
+<p>Instead of an empty list, you can start from a template. The sheet has a “Templates” section with your family's templates, plus “Ready Templates”: Week, Shabbat, Picnic, Pesach, Rosh Hashanah, Sukkot, Hanukkah. Tap a template to get a list with its items and a name like “Shabbat · Friday”.</p>
+<h3>Templates</h3>
+<p>A template is a list you buy again and again: the weekly shop, food for Shabbat, everything for a picnic.</p>
+<ul><li>To make a template from a family list, touch and hold the list, then choose <span class="btn">Save as Template</span>. You'll see “Template ‘Week’ saved” with an “Open” button.</li><li>To create a list from a template, pick the template in the “New List” sheet. On iPad and Mac you can also right-click (or touch and hold) a template in the sidebar and choose “Create List”.</li><li>To delete a template, touch and hold it and choose “Delete Template…”.</li></ul>
+<p>Only family lists can have templates.</p>
+<h3>Deleting a list</h3>
+<p>Swipe the list left, or touch and hold it and choose <span class="btn">Delete…</span>. Yallist asks “Delete ‘Week’?” and explains: the list and all its items stay in “Recently Deleted” for 30 days (for a family list, for the whole family), then they're deleted for good. Until then, you can bring the list back (see <a href="#trash">Recently Deleted</a>).</p>
+<h3>History</h3>
+<p>When you complete a trip (see <a href="#store-mode">In the Store</a>), the list moves to “History”. There you can open a past list, tap “Repeat” to buy the same things again, or tap “Back to Lists”. Until you've made a trip, it says “Nothing here yet. Completed trips are kept here.”</p>
+<div class="dev" data-dev="ipad"><span class="on-dev">iPad</span>
+</div>
+<h2 id="add">Adding items</h2>
+<p>Type items in plain words, like on a note: “milk”, “2 kg tomatoes”, “milk 3%”. You can add several at once, separated by commas: “bread, eggs, 2 cucumbers”. Yallist figures out the quantity and unit on its own and puts the item in the right section.</p>
+<div class="dev" data-dev="iphone"><span class="on-dev">iPhone</span>
+<ol><li>Open a list and tap <span class="btn">Add an item</span> at the bottom.</li><li>The “Add an item” sheet opens. Type the item in the field (hint: “2 kg tomatoes, milk 3%”).</li><li>Tap <span class="btn">Add an item</span> next to the field, or press Return.</li></ol>
+<p>You'll see “Added: …” under the field, and the sheet stays open so you can type the next item right away. When you're done, tap “Done”.</p>
+<p>There are two more buttons next to the field:</p>
+<ul><li><span class="btn">Paste a list</span> — paste a whole list you copied (see <a href="#paste">Paste a List</a>).</li><li><span class="btn">Scan a barcode</span> — point the camera at the barcode on a package, and the item is added with its exact name and price.</li></ul>
+</div>
+<div class="dev" data-dev="ipad mac"><span class="on-dev">iPad · Mac</span>
+<p>At the bottom of the list (on Mac, above the list) there's an “Add an item” field. Type an item and press Return or tap <span class="btn">Add an item</span>. To jump to the field quickly, press ⌘N.</p>
+</div>
+<div class="dev" data-dev="ipad"><span class="on-dev">iPad</span>
+<p>On iPad, <span class="btn">Scan a barcode</span> is next to the field.</p>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Mac has no camera for barcodes, but you can type the barcode digits into the field. Yallist finds the item just as if you had scanned it.</p>
+</div>
+<h3>Suggestions</h3>
+<ul><li><b>As you type</b>, “Products” from the stores' catalog appear below, with prices. Tap one to add it with its exact name, so the price in your list is exact too.</li><li><b>When the field is empty</b>, Yallist shows what your family buys most often, with a price “from ₪X”, plus “Recent” chips. During a holiday you also see “For the holiday” — things people usually buy for it.</li><li><b>The section</b> is picked automatically. If you ever move an item to a different section, Yallist remembers that for the whole family.</li></ul>
+<h2 id="list">Inside a list</h2>
+<p>Items in a list are grouped by store section: Fruit &amp; vegetables, Bakery, Dairy &amp; eggs, Meat &amp; fish, Pantry, Frozen, Drinks, Household, Pharmacy, Other. Bought items drop to the bottom, into the “In the cart” section.</p>
+<h3>Item row</h3>
+<p>Each row has a check circle, a picture, the name and details (quantity, note), and the price. A deal badge next to the price means the item is on sale right now; “club” means the discount is only with the store's club card. In family lists, a small avatar in the corner of the picture shows who added the item (you can turn this off in <a href="#look">Language and theme</a>).</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<ul><li>Tap the circle to mark an item as bought.</li><li>Tap the row to open the <a href="#item">item card</a>.</li><li>Swipe right for <span class="btn">Bought</span> (or <span class="btn">Back to the list</span> on a bought item).</li><li>Swipe left for <span class="btn">Delete</span>.</li><li>Touch and hold the row for the “Edit” and “Delete” menu.</li><li>Touch and hold the picture for the item photo menu.</li></ul>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<ul><li>Click an item to select it. It shows up in the item panel on the right.</li><li>Double-click to open the item card.</li><li>Use the ↑↓ arrows to move between items, Space to mark one as bought, Return to open its card, and ⌫ to delete it.</li></ul>
+</div>
+<p>A deleted item goes straight to “Recently Deleted”, and a bar with an “Undo” button appears at the bottom. You can also undo with ⌘Z, or on iPhone by shaking it.</p>
+<h3>List layout</h3>
+<p>The “List Layout” button switches between <span class="btn">By Section</span> and <span class="btn">One List</span>. Your choice is remembered for each list on this device.</p>
+<h3>Sections</h3>
+<ul><li>Tap a section header to collapse or expand it.</li><li>Drag a header onto another one to swap sections. For example, put “Fruit &amp; vegetables” first, the way it is at the entrance of your store.</li><li>The header menu has “Collapse” / “Expand”, “Move Up” / “Move Down”, “Collapse All”, “Expand All”, and “Usual Section Order”.</li></ul>
+<h3>Toolbar buttons</h3>
+<ul><li><span class="btn">In the Store</span> — the mode for your shopping trip.</li><li><span class="btn">Deals</span> with a counter — shows up only when items in the list are on sale.</li><li><span class="btn">Share list</span> — family lists only.</li><li><span class="btn">Complete Trip…</span> — visible once something is in the cart; otherwise it's in “More”.</li><li><span class="btn">Save as Template</span> — in “More”.</li></ul>
+<h3>Basket by store</h3>
+<p>Under the list title, Yallist works out what the whole list costs at each of your stores. This is “Basket by store”. Tap it to open it: the cheapest store is at the top. In the “Market Receipt” style it looks like a “TOTAL” with “On sale in your list”; in “Night Shuk” it's “Compare stores” (⌘B).</p>
+<p>Touch and hold a store in the basket to open a card with a map. From there you can “Start Navigation” in <span class="btn">Apple Maps</span>, <span class="btn">Google Maps or Waze</span>, or <span class="btn">Copy Address</span>. If the store isn't on the map, you'll see “Not found on the map”.</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<p>If there are no prices yet, you may see a question above the basket: “No prices yet. Download prices on this phone?” — “Turn On” or “Not Now”. Learn more in <a href="#prices">Prices</a>.</p>
+</div>
+<h2 id="item">Item card</h2>
+<p>The card (“Item”) opens when you tap a row. Tap “Save” to keep your changes; “Cancel” closes it without changing anything.</p>
+<ul><li><b>Picture.</b> At the top is a large photo of the item and the <span class="btn">Product Photo…</span> menu. Below it, a caption says where the photo came from: “Photo: Open Food Facts” or “Photo:” with the name of whoever took it.</li><li><b>“Name”</b>, and under it the same name in the app's two other languages.</li><li><b>“Quantity”</b> — a stepper from 1 to 99, and “Unit”: —, kg, g, l, pack.</li><li><b>“How much it is needed”</b> — “Needed” or “If available”. The second one is handy for things you only buy at a good price.</li><li><b>“Section”</b> — where the item goes. A new section is remembered for the whole family.</li><li><b>“Price by store”</b> — the price at each of your stores, with the cheapest marked “Cheapest”.</li><li><b>“Note”</b> — anything for whoever goes shopping: “lactose-free”, “ripe”.</li><li>At the bottom: who added the item and when (“Added by …” with their name).</li></ul>
+<h3>Your own item photo</h3>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<p>Tap <span class="btn">Product Photo…</span> and choose <span class="btn">Take Photo</span> or <span class="btn">Choose from Gallery</span>.</p>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Click <span class="btn">Product Photo…</span> and choose “Choose from Photos” or <span class="btn">Photo from File…</span>. From the “File” menu you can also take a photo with an iPhone or iPad nearby.</p>
+</div>
+<p>To go back to the catalog picture, choose <span class="btn">Restore Original Picture</span>. In a personal list, Yallist warns you: “The whole family will see the photo and the word ‘milk’” — your own item photo is shared with the family.</p>
+<h2 id="store-mode">In the Store</h2>
+<p>“In the Store” mode is made for walking the aisles: big rows, nothing extra, and the screen stays on.</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<p>Open a list and tap <span class="btn">In the Store</span>. On iPhone you can also tap “Start” on the trip bar above the tabs. The mode opens full screen.</p>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Open a list and click <span class="btn">In the Store</span> in the toolbar, or press ⇧⌘S. The mode opens in the window in place of the list.</p>
+</div>
+<h3>How to use it</h3>
+<ul><li>Tap anywhere on a row and the item goes into the cart. There are no swipes or menus here, so you can't hit anything by accident.</li><li>At the top you see “N to buy · M in the cart” and the total.</li><li>The <span class="btn">I'm at</span> menu — choose the store you're in, or “Cheapest”. Prices are recalculated for that store, and anything it doesn't carry is marked “Not here: N”.</li><li>The cart is collapsed at the bottom: “In the cart · 5 · ₪86”. Tap it to see what you've already picked up and put back anything you don't need.</li><li>Forgot something? <span class="btn">Add a forgotten item</span>.</li><li><span class="btn">Deals</span> — deals on the items in your list, right there in the store.</li></ul>
+<p>When everything is bought, you'll see “Everything is in the cart” and a <span class="btn">Everything is bought — complete</span> button.</p>
+<h3>Leaving</h3>
+<p>Tap “Done”. If there's anything in the cart, Yallist asks “Clear the bought items from the list?”:</p>
+<ul><li>“Remove (N)” — the bought items go to “Recently Deleted”;</li><li>“Keep” — the list stays as it is;</li><li>“Cancel” — go back to the store.</li></ul>
+<h3>Complete Trip</h3>
+<p><span class="btn">Complete Trip…</span> sums things up: the store and the total; what's “Not bought: N” — “Move to the next list” or “Remove”; and “Add to the template?” with switches for new items. Tap “Complete” and the list moves to “History”.</p>
+<h2 id="deals">Deals</h2>
+<p>Yallist checks your list against store promotions and shows you what's on sale and where.</p>
+<div class="dev" data-dev="iphone"><span class="on-dev">iPhone</span>
+<p>Open the <span class="btn">Deals</span> tab. It shows the list with the most left to buy; to pick another list, use the menu with the list icon at the top. Inside a list there's a <span class="btn">Deals</span> button with a counter.</p>
+</div>
+<div class="dev" data-dev="ipad mac"><span class="on-dev">iPad · Mac</span>
+<p>Inside a list, tap <span class="btn">Deals</span> with the counter, or press ⇧⌘P.</p>
+</div>
+<p>“Deals in This List” opens:</p>
+<ul><li>A “My Stores” / “All Stores” switch.</li><li>At the top — how much “You can save ≈ ₪X”.</li><li>Each row shows the store and branch, the offer itself (for example, “2 for ₪10”), the price per item, the savings, the end date (“until …”), and a “club” mark.</li><li>During a holiday there's a <span class="btn">For the holiday</span> group — holiday items on sale that aren't in your list yet. <span class="btn">Add an item</span> puts one in your list.</li></ul>
+<p>Tap a deal:</p>
+<ul><li>“Always this product for ‘milk’” — Yallist remembers that when your family says “milk”, you mean this exact product, and uses its price.</li><li>“Shop at …” with the store name — choose this store for your trip.</li></ul>
+<p>If there are no deals, you'll see “No deals for this list right now.” (or “No deals in My Stores right now.” — then try “All Stores”).</p>
+<h2 id="prices">Prices</h2>
+<p>Prices come from the open price files that supermarket chains publish. They can be downloaded by the family Mac or by the device itself.</p>
+<p>Open Settings → “Prices”.</p>
+<ul><li><b>The family Mac.</b> If someone in the family has a Mac with Yallist, it downloads prices every night (“The family Mac downloads the stores’ prices every night.”) and shares them with everyone. Below that you see “Prices from …” with the date of the last update, or “No prices yet”.</li></ul>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<ul><li><b>Without a Mac.</b> Turn on “Prices without a Mac” — “This phone downloads the prices of the family’s stores itself.” While it's downloading, you see “Downloading prices: N of M stores”. The “Update prices now” button gets fresh prices right away. At night, prices download only over Wi‑Fi.</li></ul>
+<p>If a chain doesn't respond, you'll see “Could not update: …” with its name below. It usually sorts itself out by the next update.</p>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>On Mac this page also shows “Price updates”: how many stores are updated (“Updated: 5 of 6 stores”) and which ones are waiting for the next update. To update by hand, choose File → “Update Prices” or press ⇧⌘R.</p>
+<p>This is also where you subscribe to deals: type an item in the “Item name or barcode” field, choose a store (“Any of our stores” or a specific one) and a condition (“Any promotion” or “Price below”), then click “Subscribe”. With “Only me”, only you get the notification. Until you have subscriptions, you see “No subscriptions yet…”.</p>
+</div>
+<p>Prices are only worked out for the stores checked in <a href="#stores">Stores</a>.</p>
+<h2 id="stores">Stores</h2>
+<p>Here you choose which stores to compare prices across. The list is shared by the whole family.</p>
+<p>Open Settings → “Stores”. Stores are grouped by chain. A check mark in the circle means the store is part of the comparison; tap the row to turn it on or off. “Prices pending” means the store was added, but its prices aren't in yet.</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<p>To remove a store for the whole family, swipe it or choose <span class="btn">Remove</span> from its menu. A bar appears saying “… removed” with the store's name and an “Undo” button.</p>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>On Mac this page is called “My Stores”; to remove a store, use the right-click menu.</p>
+</div>
+<p>Until you add stores, you see “No stores yet. Add the stores where the family shops.”</p>
+<h3>Add a store</h3>
+<ol><li>Tap <span class="btn">Add a store</span>.</li><li>On the “Nearby” tab, Yallist looks for stores around you (“Finding stores near you…”). This needs access to your location. If it's off, tap “Open Settings” and allow it.</li><li>On the “All Chains” tab, pick a chain, then a city and a branch. Search understands “City, store or address”.</li><li>Tap “Add” next to the branch you want. It's checked for comparison right away. When you're done, tap “Done”.</li></ol>
+<p>If nothing turns up nearby, you'll see “No stores found nearby. Look under All Chains.” If a chain's website doesn't respond, Yallist shows the saved list of branches and tells you how old it is.</p>
+<h2 id="family">Family</h2>
+<p>Your family is the people you share family lists with. Open Settings → “Family”.</p>
+<h3>With iCloud</h3>
+<p>The main way is iCloud. The family's lists are stored in the iCloud account of the head of the family, and every member sees them on all their devices.</p>
+<ul><li>For this to work, sign in to iCloud on your device. Until iCloud is set up, Yallist says: “Sign in to iCloud in Settings to keep your lists on all your devices and share them with the family.”</li><li>If there's no family yet, enter a “Family name” and tap “Create family”. You become the head of the family.</li></ul>
+<h3>Members</h3>
+<p>The “Members” section shows everyone in the family with their avatars. The head is marked with a crown, <span class="btn">Head of the family</span>. You can see how many devices each person has, and your own row says “This is me”.</p>
+<p>Everyone can see the family name (“Family name”), and any member can change it.</p>
+<h3>Invite to the family</h3>
+<p>Only the head of the family can send invitations.</p>
+<ol><li>Tap <span class="btn">Invite to the family</span>.</li><li>Send the link any way you like — WhatsApp, a text message, or email.</li><li>The person you invited opens the link on their iPhone, iPad, or Mac and sees “Join this family?”. They tap “Join”, and their lists on that device are merged with the family's lists.</li></ol>
+<p>Other members see a note, “Only the head of the family can invite — …”, with the head's name.</p>
+<h3>Head of the family</h3>
+<p>The head can:</p>
+<ul><li><b>remove a member</b> — swipe them or choose <span class="btn">Remove from the family</span>. They lose access to the family lists right away, but the items they added stay;</li><li><b>hand over the family</b> — “Hand over the family…”. The family moves to the new head's iCloud, and they invite everyone again. The new head needs an iPhone, iPad, or Mac with a recent version of Yallist. Until they accept, you see “Waiting for … to accept.” and a “Cancel the handover” button. The new head gets the question and taps “Accept” or “Not Now”.</li></ul>
+<p>If one person ends up in the family twice (for example, they signed in on a new phone as a new member), Yallist asks “Two members are called ‘…’. Merge them?”. Tap “Merge members…”, choose who stays and who gets merged in, then tap “Merge”. This can't be undone.</p>
+<p>A member who isn't the head can tap “Leave the family”.</p>
+<h3>Wi‑Fi at home</h3>
+<p>If your family has a Mac, your iPhone and iPad can swap lists with it directly over your home Wi‑Fi — even without iCloud.</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<ol><li>Open “Family” → “Wi-Fi with the Mac” and tap “Pair with the family Mac”.</li><li>Yallist looks for the Mac (“Looking for the family Mac…”). When it finds it, four digits appear on both screens: “Are the same digits on the other screen?”</li><li>If the digits match, tap “Same”. If not, tap “Different”.</li><li>Done — you see “Paired”. From here you can also “Pair again” or “Forget the Mac”.</li></ol>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<ol><li>Open Settings → “Family” and scroll down to Wi‑Fi. You can see who is “Connected now” (or “No devices right now.”).</li><li>Click “Add iPhone or iPad…” and check that the four digits match on both screens.</li><li>“Unpair All Devices…” removes all connections at once.</li></ol>
+</div>
+<p>If other devices can't see yours, Yallist will suggest turning on the “Local Network” permission: Settings → Privacy &amp; Security → Local Network.</p>
+<h2 id="share">Share a list</h2>
+<p>Use this to send a list to someone who isn't in your iCloud family — for example, relatives on Android. The file opens in Yallist on any device.</p>
+<ol><li>Open a family list and tap <span class="btn">Share list</span>. To send all your family lists at once, tap <span class="btn">Share with the whole family</span> next to the “Family” header on the “Lists” screen.</li><li>Yallist says “Preparing the file…” and opens the usual Share menu: WhatsApp, Mail, AirDrop, Files, and more.</li><li>During a holiday, a holiday card with a greeting is added to the file.</li></ol>
+<h3>Open a file you received</h3>
+<p>Tap the <code>.yallist</code> file in a message, and it opens in Yallist. The “Share list” sheet shows what's new: “4 new changes from …” and which lists are affected. Tap “Add to the family” or “Cancel”.</p>
+<ul><li>“Nothing new in this file.” — you already have everything.</li><li>“This looks like a list of another family.” — the file didn't come from your family; check it before you add it.</li><li>“This file is damaged.” — ask them to send the file again.</li><li>“Update Yallist to open this file.” — the file was made with a newer version of the app.</li></ul>
+<h2 id="paste">Paste a List</h2>
+<p>Got a shopping list in a message? No need to retype it line by line — paste the whole thing.</p>
+<h3>How to paste</h3>
+<div class="dev" data-dev="iphone"><span class="on-dev">iPhone</span>
+<ul><li>Copy the text, open the “Add an item” sheet, and tap <span class="btn">Paste a list</span>.</li><li>Or paste several lines straight into the add field.</li><li>Or, in WhatsApp and other apps, select the text, tap “Share”, and choose Yallist. Then open Yallist — “Open Yallist — the list is waiting there.”</li></ul>
+</div>
+<div class="dev" data-dev="ipad mac"><span class="on-dev">iPad · Mac</span>
+<ul><li>Copy the text and choose Edit → “Paste a List” or press ⇧⌘V.</li><li>Or paste several lines straight into the “Add an item” field.</li></ul>
+</div>
+<h3>Check before adding</h3>
+<p>Yallist reads the text right on your device and shows the “Add to ‘Week’” sheet, with each line as a separate item. The menu with the list icon at the top lets you pick a different list.</p>
+<ul><li>The “From the message · N lines” section has all the items it found, with pictures.</li><li>You can fix a name right in its row. Tap the quantity to change it and the unit.</li><li>“Not recognized” — Yallist couldn't find this item in the catalog; check the name.</li><li>“Already in the list” — this item is already in your list.</li><li>The check mark on the left turns a line on or off. Swipe a line to <span class="btn">Remove</span> it.</li><li>Lines marked as bought in the message are gathered under “Already bought: N”; “Bring back” adds them again.</li><li>Only the first 100 lines are taken at a time (“Only the first 100 lines are here”).</li></ul>
+<p>Tap “Add N”. A bar appears saying “Added items: N” with an “Undo” button.</p>
+<h2 id="me">Me</h2>
+<p>Open Settings → “Me”. Here are your name, color, and photo — how your family sees you.</p>
+<h3>Photo</h3>
+<p>Tap <span class="btn">Choose photo</span> (or “Change photo” if you already have one):</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<ul><li><span class="btn">From the library</span>;</li><li><span class="btn">Take a photo</span>;</li><li><span class="btn">From contacts</span> — use the photo from your own card in Contacts.</li></ul>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<ul><li><span class="btn">Photo from a file…</span>;</li><li><span class="btn">From contacts</span>.</li></ul>
+<p>You can also just drag a picture onto your avatar.</p>
+</div>
+<p>Then move and zoom the photo inside the circle (“Move with a finger, zoom with two.”; on Mac, drag with the mouse and zoom by pinching or with the scroll wheel).</p>
+<ul><li><span class="btn">Remove background</span> — keep only the person in the photo. “Keep background” undoes this.</li><li><span class="btn">Remove photo</span> — go back to a colored circle with your initials.</li></ul>
+<p>If something goes wrong, Yallist explains: “This picture could not be read.”, “This contact has no photo.”, or “Could not separate the person from the background.”</p>
+<h3>Name, color, and form of address</h3>
+<ul><li>“Your name” — how your family sees you.</li><li>Color — for your avatar and the “who added” marks.</li><li>“Form of address”: “Female”, “Male”, or “Don't specify”. Holiday greetings depend on it; the 8 March greeting shows only with the female form of address.</li></ul>
+<h2 id="trash">Recently Deleted</h2>
+<p>Everything you delete — items, lists, templates — stays in “Recently Deleted” for 30 days. After that, it's deleted for good.</p>
+<p>Open “Recently Deleted” at the bottom of the “Lists” screen (on iPad and Mac, at the bottom of the sidebar). Entries are split into “Family” and “Personal”. Each row shows who deleted it, what was deleted, “Items: N” or “From ‘Week’”, and “Days left: N”. You can expand lists and templates to see what's inside.</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<ul><li>Swipe right for <span class="btn">Restore</span>.</li><li>Swipe left for <span class="btn">Delete Now</span>.</li><li>“Select” — check several entries and restore or delete them together.</li></ul>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Right-click an entry and choose <span class="btn">Restore</span> or <span class="btn">Delete Now</span>.</p>
+</div>
+<p>Each group has “Restore All” and “Empty”.</p>
+<p>If an item was deleted along with its list, it says “The list is deleted too — it comes back with this item.”</p>
+<p>Before deleting for good, Yallist asks “Delete for good?”. Keep in mind: this can't be undone, and family entries are deleted for the whole family.</p>
+<p>When it's empty: “Nothing here. Deleted lists and items are kept for 30 days.”</p>
+<h2 id="holidays">Holidays</h2>
+<p>For holidays, Yallist dresses up: a garland over your lists, a festive basket on the cards, a short holiday scene when you open the app, a “For the holiday” selection when you add items and in deals, and a card when you send a list. Jewish holidays follow the Jewish calendar.</p>
+<p>The holiday scene shows once per holiday, and never in “In the Store” mode. The scene itself has “Hide until the holiday ends”, “Holiday settings”, and “Close”.</p>
+<p>Open Settings → “Holidays”:</p>
+<ul><li><b>“Automatic”</b> — holidays are picked by the app's language and your device's country (“Picked by: …”). Below you see “Now: …” or “Next: …”.</li><li><b>“My choice”</b> — you decide which holidays to celebrate: “Mine — by country and language”, “All”, or “My pick”, and by tradition. You can also turn on single holidays, such as Halloween. The holidays you check show up in any country and any language.</li><li><b>“Off”</b> — no snow, no lights, no greetings.</li></ul>
+<p>Also on this page:</p>
+<ul><li>“Strength” — “Whisper”, “Holiday”, or “Peak”: how noticeable the holiday decorations are.</li><li>“Form of address” — for greetings (the same as on the <a href="#me">Me</a> page).</li><li>“Holiday animation” — “As in the system” or “Always still”.</li><li>“Peak sound” and “Show the peak again”.</li></ul>
+<h2 id="look">Language and theme</h2>
+<p>Open Settings → “Language and theme”.</p>
+<h3>Language</h3>
+<p>“Language” — “System” (the default) or one of three: Русский, עברית, English. The language changes right away, no restart needed. In Hebrew, the interface runs right to left.</p>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>On Mac, the menu bar switches language only after a restart: under the language choice you'll see “The menu bar changes language after a restart.” and a “Restart Yallist” button.</p>
+</div>
+<h3>Theme and colors</h3>
+<ul><li>“Theme” — six themes: Shuk, Citrus, Sea, Receipt, Night, Contrast. Each shows samples of its light and dark look. The theme also sets the list style: Shuk, Citrus, Sea, and Contrast use “Glass Market”, Receipt uses “Market Receipt”, and Night uses “Night Shuk”. Contrast is made “For bright sun”.</li><li>“Colors” — each theme has four color schemes (for example, Shuk has Market, Lilac, and others).</li><li>“Density” — “Regular” or “Compact”: Compact fits more items on the screen.</li><li>“Appearance” — “System”, “Light”, or “Dark”.</li></ul>
+<h3>Icon in the theme's color</h3>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<p>Turn on “Icon in the theme's colour”, and the Yallist icon on your Home Screen changes to match your theme and color scheme. The system asks each time whether the icon may change; that's normal.</p>
+</div>
+<h3>Who added</h3>
+<p>“Who added — on the picture” shows a small avatar in the corner of an item's picture in family lists. Turn it off if you'd rather see just the items.</p>
+<h2 id="whats-new">What's New</h2>
+<p>After an update, Yallist shows a “What's New” window once, with the main new features of that version. Tap “Continue” to close it.</p>
+<p>The full history of changes is in Settings → “About” → “What's New”.</p>
+<p>Latest new features:</p>
+<ul><li><b>0.5.1</b> — the “What's New” window and the icon in the theme's color.</li><li><b>0.5</b> — holidays, the “For the holiday” selection, and a holiday card when you send a list.</li></ul>
+<h2 id="mac">Mac</h2>
+<p>On Mac, Yallist is one window with three parts: the sidebar, the list, and the item panel.</p>
+<h3>Sidebar</h3>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<ul><li>The “Family”, “Personal”, and “Templates” groups (collapsible), with “History” and “Recently Deleted” at the bottom. Next to each list you see how much is left to buy.</li><li><span class="btn">New List</span> at the top: “Family list”, “Personal list”, “New Template”.</li><li>Right-click a family list for: “Share list”, “Share with the whole family”, “Save as Template”, “Rename”, <span class="btn">Complete Trip…</span>, “Delete…”. A personal list has all of these except the first three.</li><li>Right-click a template for: “Create List”, “Delete Template…”.</li><li>At the bottom of the sidebar, a short line tells you when prices were last updated.</li></ul>
+</div>
+<h3>List</h3>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>The “Add an item” field sits above the list (in “Night Shuk”, inside the list panel). While the field is empty and selected, your frequent items show up below it; click one to add it.</p>
+<p>In the window toolbar: <span class="btn">In the Store</span>, <span class="btn">Deals</span>, <span class="btn">Share list</span>, “List Layout”, and the family's avatars. In a narrow window, the less important buttons move into a menu.</p>
+</div>
+<h3>Item panel</h3>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>On the right is the panel for the selected item. Changes you make here are saved right away — no button needed.</p>
+<ul><li>The item photo and its menu.</li><li>The name and “Added by …” with the person's name.</li><li>“Price by store” — price bars, with the cheapest highlighted.</li><li>The exact product from the catalog, and the buttons “Always this product for ‘milk’”, “Unpin”, and “Choose another product”.</li><li>“Quantity” with − and + buttons.</li><li>“Note”. Pressing Return saves it and sends the keyboard back to the list.</li><li>“Usually” — “Times added: N”.</li></ul>
+<p>If no item is selected, you see “Choose an item”. To show or hide the panel, use <span class="btn">Show Inspector</span> / <span class="btn">Hide Inspector</span> or ⌘I. In a narrow window the panel hides on its own and comes back when the window gets wider.</p>
+</div>
+<h3>Menus and keyboard shortcuts</h3>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<table><thead><tr><th>Action</th><th>Menu</th><th>Keys</th></tr></thead><tbody><tr><td>“Add an item”</td><td>File</td><td>⌘N</td></tr><tr><td>“New List”</td><td>File</td><td>⇧⌘N</td></tr><tr><td>“Complete Trip…”</td><td>File</td><td>⌥⌘D</td></tr><tr><td>“Save as Template”</td><td>File</td><td>—</td></tr><tr><td>“Delete List…”</td><td>File</td><td>⌘⌫</td></tr><tr><td>“Update Prices”</td><td>File</td><td>⇧⌘R</td></tr><tr><td>“Paste a List”</td><td>Edit</td><td>⇧⌘V</td></tr><tr><td>“Show Inspector” / “Hide Inspector”</td><td>View</td><td>⌘I</td></tr><tr><td>“Item Details”</td><td>View</td><td>⌘D</td></tr><tr><td>“List Layout”: “By Section” / “One List”</td><td>View</td><td>—</td></tr><tr><td>“In the Store”</td><td>View</td><td>⇧⌘S</td></tr><tr><td>“Deals”</td><td>View</td><td>⇧⌘P</td></tr><tr><td>“Settings…”</td><td>Yallist</td><td>⌘,</td></tr></tbody></table>
+<p>In the list: ↑↓ to move, Space to check off, Return to open the card, ⌫ to delete, ⌘Z to undo a delete. In the “Night Shuk” style, key hints are shown right under the list, and ⌘B opens “Compare stores”.</p>
+<p>The “Help” menu has “Yallist Guide”, “Report a Problem”, “Support”, “Privacy Policy”, and “Rate in the App Store”.</p>
+</div>
+<div class="dev" data-dev="ipad"><span class="on-dev">iPad</span>
+<p>With a keyboard on iPad, the same shortcuts work, except “Update Prices”. Hold down ⌘ to see the list.</p>
+</div>
+<h3>Settings on Mac</h3>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>The Settings window (⌘,) has the same seven tabs as on iPhone. The differences: “Family” has Wi‑Fi for the family's iPhones and iPads at the bottom, “Prices” shows price update progress and deal subscriptions, and “Language and theme” has no theme-colored icon. The “?” button at the bottom of the window opens the guide at the section for the current tab.</p>
+</div>
+<h2 id="faq">FAQ</h2>
+<p><b>A list didn't show up for my spouse.</b><br>Check that you're both in the same family: Settings → “Family” → “Members”. Both devices need to be online and signed in to iCloud. If you see “No connection — changes will be sent later.”, the changes will go through once you're back online.</p>
+<p><b>How do I add someone with Android to the family?</b><br>You can't invite them to the family, but you can send them a list as a file with <a href="#share">Share a list</a>.</p>
+<p><b>Why doesn't an item have a price?</b><br>Prices are only available for the stores checked in <a href="#stores">Stores</a>, and only after prices are downloaded for the first time (see <a href="#prices">Prices</a>). For a general word like “milk”, Yallist shows a price “from ₪X”. Pick the exact product from the suggestions or deals to get an exact price.</p>
+<p><b>I deleted an item or a list by mistake.</b><br>Tap “Undo” on the bar, or press ⌘Z. Later on, open <a href="#trash">Recently Deleted</a>: everything is kept there for 30 days.</p>
+<p><b>How do I turn off the holiday decorations?</b><br>Settings → “Holidays” → “Off”.</p>
+<p><b>I got a new phone, and now there are two of me in the family.</b><br>The head of the family will see “Two members are called ‘…’. Merge them?” on the “Family” page and can merge you (see <a href="#family">Family</a>).</p>
+<p><b>Something went wrong.</b><br>If Yallist shows an error, read the message: it usually says what happened. To tell the developer, go to Settings → “About” → “Report a Problem” (on Mac, it's in the “Help” menu). “Support” and “Privacy Policy” are there too.</p>
+<p><b>Where is this guide in the app?</b><br>The <span class="btn">Guide</span> button on the app's screens opens the right section, and Settings → “About” → “Guide” opens the whole guide.</p>
+</main><footer><a href="guide.html">Guide</a> · <a href="support.html">Support</a> · <a href="report.html">Report a problem</a> · <a href="privacy.html">Privacy</a><br><span dir="ltr">© 2026 Igor Gorelik</span></footer>
+<script>document.querySelectorAll('.langs a').forEach(a=>a.href+=location.search+location.hash);</script><script>(function(){const all=['iphone','ipad','mac'];const q=new URLSearchParams(location.search);let d=q.get('device');if(!all.includes(d))d='';
+function set(x){d=x;document.querySelectorAll('.dev').forEach(e=>{e.hidden=!!x&&!e.dataset.dev.split(' ').includes(x)});
+document.querySelectorAll('.dev>.on-dev').forEach(e=>e.hidden=!!x);
+document.querySelectorAll('.devices button').forEach(b=>b.setAttribute('aria-pressed',b.value==x));
+const u=new URL(location.href);if(x)u.searchParams.set('device',x);else u.searchParams.delete('device');history.replaceState(null,'',u)}
+document.querySelectorAll('.devices button').forEach(b=>b.onclick=()=>set(b.value));set(d);
+function go(){if(!location.hash)return;const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView()}go();addEventListener('load',go);
+document.querySelectorAll('.langs a').forEach(a=>{const u=new URL(a.href);u.search=location.search;a.href=u})})();</script>
+</body></html>

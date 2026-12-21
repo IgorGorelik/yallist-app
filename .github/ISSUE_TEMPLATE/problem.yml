@@ -1,0 +1,24 @@
+name: "Problem · Проблема · בעיה"
+description: "Something in Yallist didn't work · Что-то не сработало · משהו לא עבד"
+title: "Problem: "
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        No personal details, please: this page is public. · Без личных данных: страница открытая. · בלי פרטים אישיים: הדף גלוי לכולם.
+  - type: textarea
+    id: what
+    attributes:
+      label: "What happened? · Что случилось? · מה קרה?"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "What were you doing just before? · Что вы делали перед этим? · מה עשיתם רגע לפני?"
+  - type: textarea
+    id: report
+    attributes:
+      label: "The app's report · Отчёт приложения · הדוח של האפליקציה"
+      render: text
