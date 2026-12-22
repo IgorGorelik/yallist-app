@@ -15,6 +15,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
 LANGS = ["en", "ru", "he"]
 REPO = "https://github.com/IgorGorelik/yallist-app"
+# The store page opens only after the release: set to True then, and the home page links to it.
+RELEASED = False
+STORE = "https://apps.apple.com/app/id6850260040"
 PAGES = ["index", "guide", "privacy", "support", "report"]
 
 T = {
@@ -27,7 +30,7 @@ T = {
         ask_link="Open GitHub Issues", report_text="The app showed an error? Send its report to the developer — nothing personal is in it.",
         guide_text="Every screen of the app, step by step, for iPhone, iPad and Mac.", guide_link="Open the guide",
         faq="Frequently asked questions", privacy_text="The developer collects no data. Read the", privacy_link="privacy policy",
-        features="What it does", get="Free on the App Store for iPhone, iPad and Mac.",
+        features="What it does", get="Free on the App Store for iPhone, iPad and Mac.", soon="Coming soon to the App Store for iPhone, iPad and Mac. Free.",
         report_intro="Something didn't work — a list didn't sync, prices didn't download, a file didn't open? Tell us here. Every report reaches the developer, and we fix it.",
         report_how="When the app shows an error, press “Send to Developer” under it: this form opens on GitHub with the app's report already filled in. Or press “Copy Report” and paste it below.",
         report_note="The report has nothing personal: the app version, the device, the language and the error text. Your report is public on GitHub, so please don't add names, list items or addresses. You need a free GitHub account to send it.",
@@ -44,7 +47,7 @@ T = {
         ask_link="Открыть GitHub Issues", report_text="Приложение показало ошибку? Отправьте её отчёт разработчику — личного в нём нет.",
         guide_text="Все экраны приложения по шагам — для iPhone, iPad и Mac.", guide_link="Открыть руководство",
         faq="Частые вопросы", privacy_text="Разработчик не собирает никаких данных. Подробнее — в", privacy_link="политике приватности",
-        features="Что умеет приложение", get="Бесплатно в App Store для iPhone, iPad и Mac.",
+        features="Что умеет приложение", get="Бесплатно в App Store для iPhone, iPad и Mac.", soon="Скоро в App Store для iPhone, iPad и Mac. Бесплатно.",
         report_intro="Что-то не сработало — список не синхронизировался, цены не скачались, файл не открылся? Напишите здесь. Каждый отчёт доходит до разработчика, и мы это чиним.",
         report_how="Когда приложение показывает ошибку, нажмите под ней «Отправить разработчику»: откроется эта форма на GitHub, и отчёт приложения в ней уже будет. Или нажмите «Скопировать отчёт» и вставьте его ниже.",
         report_note="В отчёте нет личного: версия приложения, устройство, язык и текст ошибки. Обращение на GitHub видно всем, поэтому не добавляйте имён, товаров из списков и адресов. Чтобы отправить, нужна бесплатная учётная запись GitHub.",
@@ -61,7 +64,7 @@ T = {
         ask_link="לפתוח את GitHub Issues", report_text="האפליקציה הציגה שגיאה? שלחו את הדוח שלה למפתח — אין בו שום דבר אישי.",
         guide_text="כל המסכים של האפליקציה, צעד אחר צעד, ל‑iPhone, ל‑iPad ול‑Mac.", guide_link="לפתוח את המדריך",
         faq="שאלות נפוצות", privacy_text="המפתח לא אוסף שום נתונים. פרטים ב", privacy_link="מדיניות הפרטיות",
-        features="מה האפליקציה יודעת לעשות", get="חינם ב‑App Store ל‑iPhone, ל‑iPad ול‑Mac.",
+        features="מה האפליקציה יודעת לעשות", get="חינם ב‑App Store ל‑iPhone, ל‑iPad ול‑Mac.", soon="בקרוב ב‑App Store ל‑iPhone, ל‑iPad ול‑Mac. חינם.",
         report_intro="משהו לא עבד — רשימה לא הסתנכרנה, מחירים לא ירדו, קובץ לא נפתח? כתבו כאן. כל דיווח מגיע למפתח, ואנחנו מתקנים.",
         report_how="כשהאפליקציה מציגה שגיאה, לחצו מתחתיה „שליחה למפתח”: הטופס הזה ייפתח ב‑GitHub עם הדוח של האפליקציה כבר בפנים. או לחצו „העתקת הדוח” והדביקו אותו למטה.",
         report_note="בדוח אין שום דבר אישי: גרסת האפליקציה, המכשיר, השפה ונוסח השגיאה. הפנייה ב‑GitHub גלויה לכולם, לכן אל תוסיפו שמות, פריטים מהרשימות או כתובות. כדי לשלוח צריך חשבון GitHub חינמי.",
@@ -81,6 +84,8 @@ header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:s
 header>div{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}header a{color:var(--text);text-decoration:none}header a.on{color:var(--acc);font-weight:600}
 .brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--acc)!important;font-size:20px}.brand img{width:30px;height:30px;border-radius:7px}
 .langs a{font-size:15px;color:var(--quiet)}.langs a.on{color:var(--acc)}
+.shot{margin:1.2em 0}.shot img{max-width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}.shot img.iphone{max-width:260px;border-radius:26px}.shot img.mac{border:0;filter:drop-shadow(0 8px 20px #0003)}
+.get{font-weight:600;color:var(--acc)}.shots{display:flex;gap:16px;align-items:center;justify-content:center;margin:1.6em 0}.shots img{width:23%;border-radius:20px;border:1px solid var(--line)}.shots img.mac{width:74%;border:0;border-radius:0;filter:drop-shadow(0 8px 20px #0003)}
 main{max-width:860px;margin:0 auto;padding:24px 20px 60px}h1{font-size:34px;line-height:1.2;margin:.4em 0}h2{margin-top:1.9em;scroll-margin-top:16px}h3{margin-top:1.5em}
 a{color:var(--acc)}.tag{font-size:20px;color:var(--quiet)}.mut{color:var(--quiet)}
 .hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 8px 26px #d9661c40}
@@ -128,7 +133,7 @@ def inline(text, link_prefix=""):
     return s
 
 
-def render(md, link_prefix="", device_label=None, skip_h1=True):
+def render(md, link_prefix="", device_label=None, skip_h1=True, lang=None):
     """A small markdown subset → HTML, with `<!-- devices: … -->` blocks as `.dev` divs."""
     out, para, items, kind, start, table = [], [], [], None, 1, []
 
@@ -166,8 +171,12 @@ def render(md, link_prefix="", device_label=None, skip_h1=True):
         if not s:
             flush()
             continue
-        if s.startswith("!["):  # screenshots: not on the site yet
+        if s.startswith("!["):  # ![text](shot:mac/main) -> shots/<lang>/mac-main.*; no such file yet: skipped
             flush()
+            m = re.match(r"!\[(.*?)\]\(shot:(\w+)/([\w-]+)\)", s)
+            found = sorted((ROOT / "shots" / lang).glob(f"{m[2]}-{m[3]}.*")) if m and lang else []
+            if found:
+                out.append(f'<p class="shot"><img class="{m[2]}" loading="lazy" src="../shots/{lang}/{found[0].name}" alt="{esc(m[1])}"></p>')
             continue
         if s.startswith("|"):
             if para or items:
@@ -251,10 +260,12 @@ def home(lang):
         lines = c.splitlines()
         cards.append(f"<li><b>{esc(lines[0].strip().capitalize() if lang != 'he' else lines[0].strip())}</b>"
                      + "".join(f"<p>{esc(l)}</p>" for l in lines[1:]) + "</li>")
+    get = f'<a href="{STORE}">{t["get"]}</a>' if RELEASED else t["soon"]
     body = f"""<div class="hero"><img src="../icon.png" alt="Yallist"><div><h1>{esc(title)}</h1><p class="tag">{esc(subtitle)}</p></div></div>
+<p class="get">{get}</p>
 <p>{esc(promo)}</p><p>{esc(chunks[0])}</p>
+<div class="shots"><img class="mac" src="../shots/{lang}/mac-main.png" alt="Yallist, Mac"><img src="../shots/{lang}/iphone-list.jpg" alt="Yallist, iPhone"></div>
 <h2>{t["features"]}</h2><ul class="cards">{"".join(cards)}</ul>
-<p class="mut">{t["get"]}</p>
 <p><a href="guide.html">{t["guide"]} →</a> · <a href="support.html">{t["support"]} →</a></p>"""
     return page(lang, "index", f"{title} — {subtitle}", body, promo)
 
@@ -278,9 +289,9 @@ def guide(lang):
     title = md.splitlines()[0].lstrip("# ").strip()
     buttons = f'<button value="">{t["all_devices"]}</button>' + "".join(
         f'<button value="{k}">{v}</button>' for k, v in DEVICE_NAMES.items())
-    body = (f"<h1>{esc(title)}</h1>" + render(md[:intro_end])
+    body = (f"<h1>{esc(title)}</h1>" + render(md[:intro_end], lang=lang)
             + f'<div class="devices" role="group">{buttons}</div>'
-            + f'<nav class="toc"><b>{t["contents"]}</b><ol>{toc}</ol></nav>' + render(md[intro_end:]))
+            + f'<nav class="toc"><b>{t["contents"]}</b><ol>{toc}</ol></nav>' + render(md[intro_end:], lang=lang))
     return page(lang, "guide", t["guide_title"], body, script=GUIDE_JS)
 
 

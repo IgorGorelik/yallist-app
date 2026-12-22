@@ -9,6 +9,8 @@ header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:s
 header>div{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}header a{color:var(--text);text-decoration:none}header a.on{color:var(--acc);font-weight:600}
 .brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--acc)!important;font-size:20px}.brand img{width:30px;height:30px;border-radius:7px}
 .langs a{font-size:15px;color:var(--quiet)}.langs a.on{color:var(--acc)}
+.shot{margin:1.2em 0}.shot img{max-width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}.shot img.iphone{max-width:260px;border-radius:26px}.shot img.mac{border:0;filter:drop-shadow(0 8px 20px #0003)}
+.get{font-weight:600;color:var(--acc)}.shots{display:flex;gap:16px;align-items:center;justify-content:center;margin:1.6em 0}.shots img{width:23%;border-radius:20px;border:1px solid var(--line)}.shots img.mac{width:74%;border:0;border-radius:0;filter:drop-shadow(0 8px 20px #0003)}
 main{max-width:860px;margin:0 auto;padding:24px 20px 60px}h1{font-size:34px;line-height:1.2;margin:.4em 0}h2{margin-top:1.9em;scroll-margin-top:16px}h3{margin-top:1.5em}
 a{color:var(--acc)}.tag{font-size:20px;color:var(--quiet)}.mut{color:var(--quiet)}
 .hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 8px 26px #d9661c40}
@@ -87,6 +89,7 @@ footer{color:var(--quiet);font-size:14px;text-align:center;padding:30px 20px;bor
 <h3>History</h3>
 <p>When you complete a trip (see <a href="#store-mode">In the Store</a>), the list moves to “History”. There you can open a past list, tap “Repeat” to buy the same things again, or tap “Back to Lists”. Until you've made a trip, it says “Nothing here yet. Completed trips are kept here.”</p>
 <div class="dev" data-dev="ipad"><span class="on-dev">iPad</span>
+<p class="shot"><img class="ipad" loading="lazy" src="../shots/en/ipad-main.jpg" alt="Main screen on iPad: lists, an open list, and the item panel"></p>
 </div>
 <h2 id="add">Adding items</h2>
 <p>Type items in plain words, like on a note: “milk”, “2 kg tomatoes”, “milk 3%”. You can add several at once, separated by commas: “bread, eggs, 2 cucumbers”. Yallist figures out the quantity and unit on its own and puts the item in the right section.</p>
@@ -107,6 +110,7 @@ footer{color:var(--quiet);font-size:14px;text-align:center;padding:30px 20px;bor
 </div>
 <h3>Suggestions</h3>
 <ul><li><b>As you type</b>, “Products” from the stores' catalog appear below, with prices. Tap one to add it with its exact name, so the price in your list is exact too.</li><li><b>When the field is empty</b>, Yallist shows what your family buys most often, with a price “from ₪X”, plus “Recent” chips. During a holiday you also see “For the holiday” — things people usually buy for it.</li><li><b>The section</b> is picked automatically. If you ever move an item to a different section, Yallist remembers that for the whole family.</li></ul>
+<p class="shot"><img class="iphone" loading="lazy" src="../shots/en/iphone-add.jpg" alt="The “Add an item” sheet on iPhone"></p>
 <h2 id="list">Inside a list</h2>
 <p>Items in a list are grouped by store section: Fruit &amp; vegetables, Bakery, Dairy &amp; eggs, Meat &amp; fish, Pantry, Frozen, Drinks, Household, Pharmacy, Other. Bought items drop to the bottom, into the “In the cart” section.</p>
 <h3>Item row</h3>
@@ -130,6 +134,7 @@ footer{color:var(--quiet);font-size:14px;text-align:center;padding:30px 20px;bor
 <div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
 <p>If there are no prices yet, you may see a question above the basket: “No prices yet. Download prices on this phone?” — “Turn On” or “Not Now”. Learn more in <a href="#prices">Prices</a>.</p>
 </div>
+<p class="shot"><img class="iphone" loading="lazy" src="../shots/en/iphone-list.jpg" alt="An open list on iPhone with sections and the basket by store"></p>
 <h2 id="item">Item card</h2>
 <p>The card (“Item”) opens when you tap a row. Tap “Save” to keep your changes; “Cancel” closes it without changing anything.</p>
 <ul><li><b>Picture.</b> At the top is a large photo of the item and the <span class="btn">Product Photo…</span> menu. Below it, a caption says where the photo came from: “Photo: Open Food Facts” or “Photo:” with the name of whoever took it.</li><li><b>“Name”</b>, and under it the same name in the app's two other languages.</li><li><b>“Quantity”</b> — a stepper from 1 to 99, and “Unit”: —, kg, g, l, pack.</li><li><b>“How much it is needed”</b> — “Needed” or “If available”. The second one is handy for things you only buy at a good price.</li><li><b>“Section”</b> — where the item goes. A new section is remembered for the whole family.</li><li><b>“Price by store”</b> — the price at each of your stores, with the cheapest marked “Cheapest”.</li><li><b>“Note”</b> — anything for whoever goes shopping: “lactose-free”, “ripe”.</li><li>At the bottom: who added the item and when (“Added by …” with their name).</li></ul>
@@ -157,6 +162,7 @@ footer{color:var(--quiet);font-size:14px;text-align:center;padding:30px 20px;bor
 <ul><li>“Remove (N)” — the bought items go to “Recently Deleted”;</li><li>“Keep” — the list stays as it is;</li><li>“Cancel” — go back to the store.</li></ul>
 <h3>Complete Trip</h3>
 <p><span class="btn">Complete Trip…</span> sums things up: the store and the total; what's “Not bought: N” — “Move to the next list” or “Remove”; and “Add to the template?” with switches for new items. Tap “Complete” and the list moves to “History”.</p>
+<p class="shot"><img class="iphone" loading="lazy" src="../shots/en/iphone-store-mode.jpg" alt="“In the Store” mode on iPhone"></p>
 <h2 id="deals">Deals</h2>
 <p>Yallist checks your list against store promotions and shows you what's on sale and where.</p>
 <div class="dev" data-dev="iphone"><span class="on-dev">iPhone</span>
@@ -170,6 +176,7 @@ footer{color:var(--quiet);font-size:14px;text-align:center;padding:30px 20px;bor
 <p>Tap a deal:</p>
 <ul><li>“Always this product for ‘milk’” — Yallist remembers that when your family says “milk”, you mean this exact product, and uses its price.</li><li>“Shop at …” with the store name — choose this store for your trip.</li></ul>
 <p>If there are no deals, you'll see “No deals for this list right now.” (or “No deals in My Stores right now.” — then try “All Stores”).</p>
+<p class="shot"><img class="iphone" loading="lazy" src="../shots/en/iphone-deals.jpg" alt="Deals in This List on iPhone"></p>
 <h2 id="prices">Prices</h2>
 <p>Prices come from the open price files that supermarket chains publish. They can be downloaded by the family Mac or by the device itself.</p>
 <p>Open Settings → “Prices”.</p>
@@ -222,6 +229,7 @@ footer{color:var(--quiet);font-size:14px;text-align:center;padding:30px 20px;bor
 <ol><li>Open Settings → “Family” and scroll down to Wi‑Fi. You can see who is “Connected now” (or “No devices right now.”).</li><li>Click “Add iPhone or iPad…” and check that the four digits match on both screens.</li><li>“Unpair All Devices…” removes all connections at once.</li></ol>
 </div>
 <p>If other devices can't see yours, Yallist will suggest turning on the “Local Network” permission: Settings → Privacy &amp; Security → Local Network.</p>
+<p class="shot"><img class="iphone" loading="lazy" src="../shots/en/iphone-family.jpg" alt="The “Family” page on iPhone"></p>
 <h2 id="share">Share a list</h2>
 <p>Use this to send a list to someone who isn't in your iCloud family — for example, relatives on Android. The file opens in Yallist on any device.</p>
 <ol><li>Open a family list and tap <span class="btn">Share list</span>. To send all your family lists at once, tap <span class="btn">Share with the whole family</span> next to the “Family” header on the “Lists” screen.</li><li>Yallist says “Preparing the file…” and opens the usual Share menu: WhatsApp, Mail, AirDrop, Files, and more.</li><li>During a holiday, a holiday card with a greeting is added to the file.</li></ol>
@@ -270,6 +278,7 @@ footer{color:var(--quiet);font-size:14px;text-align:center;padding:30px 20px;bor
 <p>If an item was deleted along with its list, it says “The list is deleted too — it comes back with this item.”</p>
 <p>Before deleting for good, Yallist asks “Delete for good?”. Keep in mind: this can't be undone, and family entries are deleted for the whole family.</p>
 <p>When it's empty: “Nothing here. Deleted lists and items are kept for 30 days.”</p>
+<p class="shot"><img class="iphone" loading="lazy" src="../shots/en/iphone-trash.jpg" alt="Recently Deleted on iPhone"></p>
 <h2 id="holidays">Holidays</h2>
 <p>For holidays, Yallist dresses up: a garland over your lists, a festive basket on the cards, a short holiday scene when you open the app, a “For the holiday” selection when you add items and in deals, and a card when you send a list. Jewish holidays follow the Jewish calendar.</p>
 <p>The holiday scene shows once per holiday, and never in “In the Store” mode. The scene itself has “Hide until the holiday ends”, “Holiday settings”, and “Close”.</p>
@@ -285,28 +294,31 @@ footer{color:var(--quiet);font-size:14px;text-align:center;padding:30px 20px;bor
 <p>On Mac, the menu bar switches language only after a restart: under the language choice you'll see “The menu bar changes language after a restart.” and a “Restart Yallist” button.</p>
 </div>
 <h3>Theme and colors</h3>
-<ul><li>“Theme” — six themes: Shuk, Citrus, Sea, Receipt, Night, Contrast. Each shows samples of its light and dark look. The theme also sets the list style: Shuk, Citrus, Sea, and Contrast use “Glass Market”, Receipt uses “Market Receipt”, and Night uses “Night Shuk”. Contrast is made “For bright sun”.</li><li>“Colors” — each theme has four color schemes (for example, Shuk has Market, Lilac, and others).</li><li>“Density” — “Regular” or “Compact”: Compact fits more items on the screen.</li><li>“Appearance” — “System”, “Light”, or “Dark”.</li></ul>
+<ul><li>“Theme” — six themes: Shuk, Citrus, Sea, Receipt, Night, Contrast. Each shows samples of its light and dark look. On iPhone and iPad the theme also sets the list style (on Mac, only the colors): Shuk, Citrus, Sea, and Contrast use “Glass Market”, Receipt uses “Market Receipt”, and Night uses “Night Shuk”. Contrast is made “For bright sun”.</li><li>“Colors” — each theme has four color schemes (for example, Shuk has Market, Lilac, and others).</li><li>“Density” — “Regular” or “Compact”: Compact fits more items on the screen.</li><li>“Appearance” — “System”, “Light”, or “Dark”.</li></ul>
 <h3>Icon in the theme's color</h3>
 <div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
 <p>Turn on “Icon in the theme's colour”, and the Yallist icon on your Home Screen changes to match your theme and color scheme. The system asks each time whether the icon may change; that's normal.</p>
 </div>
 <h3>Who added</h3>
 <p>“Who added — on the picture” shows a small avatar in the corner of an item's picture in family lists. Turn it off if you'd rather see just the items.</p>
+<p class="shot"><img class="iphone" loading="lazy" src="../shots/en/iphone-look.jpg" alt="The “Language and theme” page on iPhone"></p>
 <h2 id="whats-new">What's New</h2>
 <p>After an update, Yallist shows a “What's New” window once, with the main new features of that version. Tap “Continue” to close it.</p>
 <p>The full history of changes is in Settings → “About” → “What's New”.</p>
 <p>Latest new features:</p>
-<ul><li><b>0.5.1</b> — the “What's New” window and the icon in the theme's color.</li><li><b>0.5</b> — holidays, the “For the holiday” selection, and a holiday card when you send a list.</li></ul>
+<ul><li><b>1.0</b> — a new window on Mac, the “What's New” window, the icon in the theme's color, holidays, the “For the holiday” selection, and a holiday card when you send a list.</li></ul>
 <h2 id="mac">Mac</h2>
 <p>On Mac, Yallist is one window with three parts: the sidebar, the list, and the item panel.</p>
+<p class="shot"><img class="mac" loading="lazy" src="../shots/en/mac-main.png" alt="The Yallist window on Mac"></p>
 <h3>Sidebar</h3>
 <div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
-<ul><li>The “Family”, “Personal”, and “Templates” groups (collapsible), with “History” and “Recently Deleted” at the bottom. Next to each list you see how much is left to buy.</li><li><span class="btn">New List</span> at the top: “Family list”, “Personal list”, “New Template”.</li><li>Right-click a family list for: “Share list”, “Share with the whole family”, “Save as Template”, “Rename”, <span class="btn">Complete Trip…</span>, “Delete…”. A personal list has all of these except the first three.</li><li>Right-click a template for: “Create List”, “Delete Template…”.</li><li>At the bottom of the sidebar, a short line tells you when prices were last updated.</li></ul>
+<ul><li>At the top, <span class="btn">Deals</span>: a page with deals on the items of the list you opened last, and how many there are.</li><li>The “Family” and “Personal” groups are your lists. Next to each list you see how much is left to buy.</li><li>The “More” group has “Templates” (collapsible), “History”, and “Recently Deleted”.</li><li><span class="btn">New List</span> at the top: “Family list”, “Personal list”, “New Template”.</li><li>Right-click a family list for: “Share list”, “Share with the whole family”, “Save as Template”, “Rename”, <span class="btn">Complete Trip…</span>, “Delete…”. A personal list has all of these except the first three.</li><li>Right-click a template for: “Create List”, “Delete Template…”.</li><li>At the bottom of the sidebar are the family's avatars and the time prices were last updated.</li></ul>
 </div>
 <h3>List</h3>
 <div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
-<p>The “Add an item” field sits above the list (in “Night Shuk”, inside the list panel). While the field is empty and selected, your frequent items show up below it; click one to add it.</p>
-<p>In the window toolbar: <span class="btn">In the Store</span>, <span class="btn">Deals</span>, <span class="btn">Share list</span>, “List Layout”, and the family's avatars. In a narrow window, the less important buttons move into a menu.</p>
+<p>The list is one column and looks the same in every theme: a theme changes only the colors. The “Add an item” field sits above the list. While the field is empty and selected, your frequent items show up below it; click one to add it.</p>
+<p>Under the field you see how much is left to buy and what the list costs in three stores, with the best one highlighted. If a store lacks some of the items, it says “N not here”. The other stores are behind the “+N more” link.</p>
+<p>In the window toolbar: “List Layout”, <span class="btn">Deals</span>, <span class="btn">Share list</span>, and <span class="btn">In the Store</span>. In a narrow window, the less important buttons move into a menu.</p>
 </div>
 <h3>Item panel</h3>
 <div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
@@ -314,10 +326,11 @@ footer{color:var(--quiet);font-size:14px;text-align:center;padding:30px 20px;bor
 <ul><li>The item photo and its menu.</li><li>The name and “Added by …” with the person's name.</li><li>“Price by store” — price bars, with the cheapest highlighted.</li><li>The exact product from the catalog, and the buttons “Always this product for ‘milk’”, “Unpin”, and “Choose another product”.</li><li>“Quantity” with − and + buttons.</li><li>“Note”. Pressing Return saves it and sends the keyboard back to the list.</li><li>“Usually” — “Times added: N”.</li></ul>
 <p>If no item is selected, you see “Choose an item”. To show or hide the panel, use <span class="btn">Show Inspector</span> / <span class="btn">Hide Inspector</span> or ⌘I. In a narrow window the panel hides on its own and comes back when the window gets wider.</p>
 </div>
+<p class="shot"><img class="mac" loading="lazy" src="../shots/en/mac-inspector.png" alt="The item panel on Mac"></p>
 <h3>Menus and keyboard shortcuts</h3>
 <div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
 <table><thead><tr><th>Action</th><th>Menu</th><th>Keys</th></tr></thead><tbody><tr><td>“Add an item”</td><td>File</td><td>⌘N</td></tr><tr><td>“New List”</td><td>File</td><td>⇧⌘N</td></tr><tr><td>“Complete Trip…”</td><td>File</td><td>⌥⌘D</td></tr><tr><td>“Save as Template”</td><td>File</td><td>—</td></tr><tr><td>“Delete List…”</td><td>File</td><td>⌘⌫</td></tr><tr><td>“Update Prices”</td><td>File</td><td>⇧⌘R</td></tr><tr><td>“Paste a List”</td><td>Edit</td><td>⇧⌘V</td></tr><tr><td>“Show Inspector” / “Hide Inspector”</td><td>View</td><td>⌘I</td></tr><tr><td>“Item Details”</td><td>View</td><td>⌘D</td></tr><tr><td>“List Layout”: “By Section” / “One List”</td><td>View</td><td>—</td></tr><tr><td>“In the Store”</td><td>View</td><td>⇧⌘S</td></tr><tr><td>“Deals”</td><td>View</td><td>⇧⌘P</td></tr><tr><td>“Settings…”</td><td>Yallist</td><td>⌘,</td></tr></tbody></table>
-<p>In the list: ↑↓ to move, Space to check off, Return to open the card, ⌫ to delete, ⌘Z to undo a delete. In the “Night Shuk” style, key hints are shown right under the list, and ⌘B opens “Compare stores”.</p>
+<p>In the list: ↑↓ to move, Space to check off, Return to open the card, ⌫ to delete, ⌘Z to undo a delete.</p>
 <p>The “Help” menu has “Yallist Guide”, “Report a Problem”, “Support”, “Privacy Policy”, and “Rate in the App Store”.</p>
 </div>
 <div class="dev" data-dev="ipad"><span class="on-dev">iPad</span>
@@ -325,7 +338,7 @@ footer{color:var(--quiet);font-size:14px;text-align:center;padding:30px 20px;bor
 </div>
 <h3>Settings on Mac</h3>
 <div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
-<p>The Settings window (⌘,) has the same seven tabs as on iPhone. The differences: “Family” has Wi‑Fi for the family's iPhones and iPads at the bottom, “Prices” shows price update progress and deal subscriptions, and “Language and theme” has no theme-colored icon. The “?” button at the bottom of the window opens the guide at the section for the current tab.</p>
+<p>The Settings window (⌘,) has a sidebar with the same seven pages as on iPhone. The differences: “Family” has Wi‑Fi for the family's iPhones and iPads at the bottom, “Prices” shows price update progress and deal subscriptions, and “Language and theme” has no theme-colored icon. The “?” button at the bottom of the window opens the guide at the section for the current page.</p>
 </div>
 <h2 id="faq">FAQ</h2>
 <p><b>A list didn't show up for my spouse.</b><br>Check that you're both in the same family: Settings → “Family” → “Members”. Both devices need to be online and signed in to iCloud. If you see “No connection — changes will be sent later.”, the changes will go through once you're back online.</p>

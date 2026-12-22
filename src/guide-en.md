@@ -553,7 +553,7 @@ On Mac, the menu bar switches language only after a restart: under the language 
 
 ### Theme and colors
 
-- “Theme” — six themes: Shuk, Citrus, Sea, Receipt, Night, Contrast. Each shows samples of its light and dark look. The theme also sets the list style: Shuk, Citrus, Sea, and Contrast use “Glass Market”, Receipt uses “Market Receipt”, and Night uses “Night Shuk”. Contrast is made “For bright sun”.
+- “Theme” — six themes: Shuk, Citrus, Sea, Receipt, Night, Contrast. Each shows samples of its light and dark look. On iPhone and iPad the theme also sets the list style (on Mac, only the colors): Shuk, Citrus, Sea, and Contrast use “Glass Market”, Receipt uses “Market Receipt”, and Night uses “Night Shuk”. Contrast is made “For bright sun”.
 - “Colors” — each theme has four color schemes (for example, Shuk has Market, Lilac, and others).
 - “Density” — “Regular” or “Compact”: Compact fits more items on the screen.
 - “Appearance” — “System”, “Light”, or “Dark”.
@@ -578,8 +578,7 @@ The full history of changes is in Settings → “About” → “What's New”.
 
 Latest new features:
 
-- **0.5.1** — the “What's New” window and the icon in the theme's color.
-- **0.5** — holidays, the “For the holiday” selection, and a holiday card when you send a list.
+- **1.0** — a new window on Mac, the “What's New” window, the icon in the theme's color, holidays, the “For the holiday” selection, and a holiday card when you send a list.
 
 ## Mac {#mac}
 
@@ -590,19 +589,23 @@ On Mac, Yallist is one window with three parts: the sidebar, the list, and the i
 ### Sidebar
 
 <!-- devices: mac -->
-- The “Family”, “Personal”, and “Templates” groups (collapsible), with “History” and “Recently Deleted” at the bottom. Next to each list you see how much is left to buy.
+- At the top, [[btn:tag|Deals]]: a page with deals on the items of the list you opened last, and how many there are.
+- The “Family” and “Personal” groups are your lists. Next to each list you see how much is left to buy.
+- The “More” group has “Templates” (collapsible), “History”, and “Recently Deleted”.
 - [[btn:plus|New List]] at the top: “Family list”, “Personal list”, “New Template”.
 - Right-click a family list for: “Share list”, “Share with the whole family”, “Save as Template”, “Rename”, [[btn:checkmark.seal|Complete Trip…]], “Delete…”. A personal list has all of these except the first three.
 - Right-click a template for: “Create List”, “Delete Template…”.
-- At the bottom of the sidebar, a short line tells you when prices were last updated.
+- At the bottom of the sidebar are the family's avatars and the time prices were last updated.
 <!-- /devices -->
 
 ### List
 
 <!-- devices: mac -->
-The “Add an item” field sits above the list (in “Night Shuk”, inside the list panel). While the field is empty and selected, your frequent items show up below it; click one to add it.
+The list is one column and looks the same in every theme: a theme changes only the colors. The “Add an item” field sits above the list. While the field is empty and selected, your frequent items show up below it; click one to add it.
 
-In the window toolbar: [[btn:cart|In the Store]], [[btn:tag|Deals]], [[btn:square.and.arrow.up|Share list]], “List Layout”, and the family's avatars. In a narrow window, the less important buttons move into a menu.
+Under the field you see how much is left to buy and what the list costs in three stores, with the best one highlighted. If a store lacks some of the items, it says “N not here”. The other stores are behind the “+N more” link.
+
+In the window toolbar: “List Layout”, [[btn:tag|Deals]], [[btn:square.and.arrow.up|Share list]], and [[btn:cart|In the Store]]. In a narrow window, the less important buttons move into a menu.
 <!-- /devices -->
 
 ### Item panel
@@ -642,7 +645,7 @@ If no item is selected, you see “Choose an item”. To show or hide the panel,
 | “Deals” | View | ⇧⌘P |
 | “Settings…” | Yallist | ⌘, |
 
-In the list: ↑↓ to move, Space to check off, Return to open the card, ⌫ to delete, ⌘Z to undo a delete. In the “Night Shuk” style, key hints are shown right under the list, and ⌘B opens “Compare stores”.
+In the list: ↑↓ to move, Space to check off, Return to open the card, ⌫ to delete, ⌘Z to undo a delete.
 
 The “Help” menu has “Yallist Guide”, “Report a Problem”, “Support”, “Privacy Policy”, and “Rate in the App Store”.
 <!-- /devices -->
@@ -654,7 +657,7 @@ With a keyboard on iPad, the same shortcuts work, except “Update Prices”. Ho
 ### Settings on Mac
 
 <!-- devices: mac -->
-The Settings window (⌘,) has the same seven tabs as on iPhone. The differences: “Family” has Wi‑Fi for the family's iPhones and iPads at the bottom, “Prices” shows price update progress and deal subscriptions, and “Language and theme” has no theme-colored icon. The “?” button at the bottom of the window opens the guide at the section for the current tab.
+The Settings window (⌘,) has a sidebar with the same seven pages as on iPhone. The differences: “Family” has Wi‑Fi for the family's iPhones and iPads at the bottom, “Prices” shows price update progress and deal subscriptions, and “Language and theme” has no theme-colored icon. The “?” button at the bottom of the window opens the guide at the section for the current page.
 <!-- /devices -->
 
 ![Settings on Mac](shot:mac/settings)
