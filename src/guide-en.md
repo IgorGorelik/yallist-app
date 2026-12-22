@@ -205,7 +205,7 @@ If there are no prices yet, you may see a question above the basket: “No price
 The card (“Item”) opens when you tap a row. Tap “Save” to keep your changes; “Cancel” closes it without changing anything.
 
 - **Picture.** At the top is a large photo of the item and the [[btn:camera|Product Photo…]] menu. Below it, a caption says where the photo came from: “Photo: Open Food Facts” or “Photo:” with the name of whoever took it.
-- **“Name”**, and under it the same name in the app's two other languages.
+- **“Name”**, and under it the same name in English, Russian and Hebrew, for the common items the app knows.
 - **“Quantity”** — a stepper from 1 to 99, and “Unit”: —, kg, g, l, pack.
 - **“How much it is needed”** — “Needed” or “If available”. The second one is handy for things you only buy at a good price.
 - **“Section”** — where the item goes. A new section is remembered for the whole family.
@@ -535,7 +535,7 @@ Also on this page:
 - “Strength” — “Whisper”, “Holiday”, or “Peak”: how noticeable the holiday decorations are.
 - “Form of address” — for greetings (the same as on the [Me](#me) page).
 - “Holiday animation” — “As in the system” or “Always still”.
-- “Peak sound” and “Show the peak again”.
+- “Holiday sounds” and “Show the peak again”.
 
 ![The “Holidays” page on iPhone](shot:iphone/holidays)
 
@@ -545,7 +545,7 @@ Open Settings → “Language and theme”.
 
 ### Language
 
-“Language” — “System” (the default) or one of three: Русский, עברית, English. The language changes right away, no restart needed. In Hebrew, the interface runs right to left.
+“Language” — “As in the system” (the default) or one of eleven: Русский, עברית, English, Українська, Deutsch, Español, Español (México), Français, Português (Brasil), Türkçe, العربية. The language changes right away, no restart needed. In Hebrew and Arabic, the interface runs right to left. Items are recognized in all of these languages: type “leche” or “Brot” and the item gets its section and picture.
 
 <!-- devices: mac -->
 On Mac, the menu bar switches language only after a restart: under the language choice you'll see “The menu bar changes language after a restart.” and a “Restart Yallist” button.
@@ -578,6 +578,7 @@ The full history of changes is in Settings → “About” → “What's New”.
 
 Latest new features:
 
+- **1.1** — eight new languages, for the app and for item names: Arabic, Brazilian Portuguese, French, German, Spanish, Mexican Spanish, Turkish, and Ukrainian. Sections are more accurate.
 - **1.0** — a new window on Mac, the “What's New” window, the icon in the theme's color, holidays, the “For the holiday” selection, and a holiday card when you send a list.
 
 ## Mac {#mac}

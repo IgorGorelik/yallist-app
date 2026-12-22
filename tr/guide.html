@@ -1,0 +1,361 @@
+<!DOCTYPE html><html lang="tr" dir="ltr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Yallist Kılavuzu</title>
+<meta name="color-scheme" content="light dark"><link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="alternate" hreflang="en" href="../en/guide.html"><link rel="alternate" hreflang="ru" href="../ru/guide.html"><link rel="alternate" hreflang="he" href="../he/guide.html"><link rel="alternate" hreflang="ar" href="../ar/guide.html"><link rel="alternate" hreflang="de" href="../de/guide.html"><link rel="alternate" hreflang="es" href="../es/guide.html"><link rel="alternate" hreflang="fr" href="../fr/guide.html"><link rel="alternate" hreflang="pt-BR" href="../pt-BR/guide.html"><link rel="alternate" hreflang="tr" href="../tr/guide.html"><link rel="alternate" hreflang="uk" href="../uk/guide.html">
+<style>
+:root{--bg:#fdf8f3;--card:#fff;--text:#2b2118;--quiet:#7b6a5c;--acc:#d9661c;--acc2:#f29a3f;--line:#eedfd0;--chip:#fbeadb}
+@media(prefers-color-scheme:dark){:root{--bg:#18130f;--card:#241c16;--text:#f5ece4;--quiet:#bba795;--acc:#f59a4b;--acc2:#f7b26a;--line:#3a2e25;--chip:#3a2a1d}}
+*{box-sizing:border-box}html{color-scheme:light dark}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue','Arial Hebrew','Geeza Pro',Arial,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line)}
+header>div{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}header a{color:var(--text);text-decoration:none}header a.on{color:var(--acc);font-weight:600}
+.brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--acc)!important;font-size:20px}.brand img{width:30px;height:30px;border-radius:7px}
+.langs a{font-size:15px;color:var(--quiet)}.langs a.on{color:var(--acc)}
+.shot{margin:1.2em 0}.shot img{max-width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}.shot img.iphone{max-width:260px;border-radius:26px}.shot img.mac{border:0;filter:drop-shadow(0 8px 20px #0003)}
+.get{font-weight:600;color:var(--acc)}.shots{display:flex;gap:16px;align-items:center;justify-content:center;margin:1.6em 0}.shots img{width:23%;border-radius:20px;border:1px solid var(--line)}.shots img.mac{width:74%;border:0;border-radius:0;filter:drop-shadow(0 8px 20px #0003)}
+main{max-width:860px;margin:0 auto;padding:24px 20px 60px}h1{font-size:34px;line-height:1.2;margin:.4em 0}h2{margin-top:1.9em;scroll-margin-top:16px}h3{margin-top:1.5em}
+a{color:var(--acc)}.tag{font-size:20px;color:var(--quiet)}.mut{color:var(--quiet)}
+.hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 8px 26px #d9661c40}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;padding:0;list-style:none}
+.cards li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}.cards b{display:block;color:var(--acc);margin-bottom:4px}
+.cards li p{margin:.3em 0}
+nav.toc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 20px;margin:18px 0}nav.toc ol{margin:0;padding-inline-start:22px;columns:2 220px}
+.devices{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.devices button{font:inherit;font-size:15px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
+.devices button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+.dev{border-inline-start:3px solid var(--acc2);padding-inline-start:14px;margin:12px 0}.dev>.on-dev{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);letter-spacing:.02em}
+.btn{display:inline-block;background:var(--chip);border-radius:8px;padding:0 7px;font-weight:600;white-space:nowrap}
+code{background:var(--chip);border-radius:6px;padding:0 5px;font-size:.92em}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}th,td{border:1px solid var(--line);padding:6px 10px;text-align:start}th{background:var(--card)}
+hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+form{display:grid;gap:14px;margin:22px 0 40px;max-width:680px}label{display:grid;gap:6px;font-weight:600}
+textarea{font:inherit;font-weight:400;min-height:90px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--text);resize:vertical}
+textarea[name=report]{font-family:ui-monospace,Menlo,monospace;font-size:13px;min-height:130px;direction:ltr;text-align:left}
+.row{display:flex;flex-wrap:wrap;gap:10px}button.go,button.cp{font:inherit;font-size:16px;padding:10px 16px;border-radius:12px;cursor:pointer;border:1px solid var(--line)}
+button.go{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}button.cp{background:var(--card);color:var(--text)}
+footer{color:var(--quiet);font-size:14px;text-align:center;padding:30px 20px;border-top:1px solid var(--line)}footer a{color:var(--quiet)}
+[hidden]{display:none!important}
+</style></head><body>
+<header><div><a class="brand" href="index.html"><img src="../icon.png" alt="">Yallist</a><a href="index.html">Ana sayfa</a><a href="guide.html" class=on>Kılavuz</a><a href="support.html">Destek</a><a href="privacy.html">Gizlilik</a></div><div class="langs"><a href="../en/guide.html" hreflang="en" lang="en">English</a> · <a href="../ru/guide.html" hreflang="ru" lang="ru">Русский</a> · <a href="../he/guide.html" hreflang="he" lang="he">עברית</a> · <a href="../ar/guide.html" hreflang="ar" lang="ar">العربية</a> · <a href="../de/guide.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/guide.html" hreflang="es" lang="es">Español</a> · <a href="../fr/guide.html" hreflang="fr" lang="fr">Français</a> · <a href="../pt-BR/guide.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> · <a href="../tr/guide.html" hreflang="tr" lang="tr" class=on>Türkçe</a> · <a href="../uk/guide.html" hreflang="uk" lang="uk">Українська</a></div></header>
+<main>
+<h1>Yallist Kılavuzu</h1><p>Yallist, aileler için bir alışveriş listesi uygulamasıdır. Listeleriniz iPhone, iPad ve Mac’te tüm ailenin karşısına anında çıkar. Uygulama yakınınızdaki market zincirlerinin fiyatlarını gösterir, indirimleri bulur ve marketteki işinizi çabucak bitirmenize yardımcı olur.</p><div class="devices" role="group"><button value="">Tüm aygıtlar</button><button value="iphone">iPhone</button><button value="ipad">iPad</button><button value="mac">Mac</button></div><nav class="toc"><b>İçindekiler</b><ol><li><a href="#start">İlk adımlar</a></li><li><a href="#lists">Listeler</a></li><li><a href="#add">Ürün ekleme</a></li><li><a href="#list">Listenin içi</a></li><li><a href="#item">Ürün kartı</a></li><li><a href="#store-mode">Markette</a></li><li><a href="#deals">İndirimler</a></li><li><a href="#prices">Fiyatlar</a></li><li><a href="#stores">Marketler</a></li><li><a href="#family">Aile</a></li><li><a href="#share">Listeyi paylaş</a></li><li><a href="#paste">Liste Yapıştır</a></li><li><a href="#me">Ben</a></li><li><a href="#trash">Son Silinenler</a></li><li><a href="#holidays">Bayramlar</a></li><li><a href="#look">Dil ve tema</a></li><li><a href="#whats-new">Yenilikler</a></li><li><a href="#mac">Mac</a></li><li><a href="#faq">Sık sorulan sorular</a></li></ol></nav><h2 id="start">İlk adımlar</h2>
+<h3>İlk açılış</h3>
+<p>Uygulamayı ilk açtığınızda “Yallist’e hoş geldiniz” ekranını görürsünüz.</p>
+<ol><li>“Adınız” alanına ailenizin size nasıl seslendiğini yazın (“Aileniz sizi hangi adla görsün?”).</li><li>Renginizi seçin. Avatarınız ve eklediğiniz ürünlerdeki işaretler bu renkte olur.</li><li>“Başla”ya dokunun. Yallist, hazır bir şablondan ilk aile listeniz olan “Hafta”yı oluşturur.</li></ol>
+<p>Aileniz zaten Yallist kullanıyorsa ve size davet gönderdiyse “Davet edildim”e dokunun. Açılan “Aile” ekranında daveti kabul edebilirsiniz (bkz. <a href="#family">Aile</a>).</p>
+<p>Aileye katıldıktan sonra uygulama “Siz kimsiniz?” diye sorar ve üye listesinden kendinizi seçmenizi ister: “Ailenin ürünlerinizi adınızla görmesi için kendinizi seçin.” Yallist’i daha önce başka bir aygıtta kullandıysanız adınızı bulup “Bu benim”e dokunun. Ailede yeniyseniz “Burada yeniyim”e dokunun.</p>
+<h3>Uygulamanın düzeni</h3>
+<div class="dev" data-dev="iphone"><span class="on-dev">iPhone</span>
+<p>iPhone’da altta iki sekme vardır: <span class="btn">Listeler</span> ve <span class="btn">İndirimler</span>; yanlarında da arama bulunur. “Ara” bölümünde (ipucu: “Tüm listelerinizdeki ürünler”) bir ürünü bütün listelerinizde aynı anda arayabilirsiniz. Listesini açmak için sonuca dokunun.</p>
+<p>Sekmelerin üstünde sıradaki alışverişinizin çubuğu görünür: sepet simgesi, liste adı, “Alınacak: N” ve “Başla” düğmesi. Bu düğme sizi doğrudan <a href="#store-mode">Markette</a> moduna götürür.</p>
+</div>
+<div class="dev" data-dev="ipad"><span class="on-dev">iPad</span>
+<p>iPad’de solda listelerinizin bulunduğu kenar çubuğu, ortada açık liste, sağda da ürün paneli yer alır. Dikey konumda köşedeki düğmeye dokununca kenar çubuğu listenin üzerine açılır. Seçili liste yoksa sağda “Bir liste seçin” yazar.</p>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Mac’te her şey tek penceredir: solda listeler, ortada açık liste, sağda ürün paneli. Ayrıntılar için bkz. <a href="#mac">Mac</a>.</p>
+</div>
+<h3>Ayarlar</h3>
+<p>Tüm ayarlar yedi sayfada toplanır: “Aile”, “Ben”, “Marketler”, “Fiyatlar”, “Dil ve tema”, “Bayramlar” ve “Hakkında”. Her sayfa adının altında en önemli bilgi görünür: aile adı, sizin adınız, kaç market seçtiğiniz ve fiyatların nereden geldiği.</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<p>“Listeler” ekranında <span class="btn">Ayarlar</span> düğmesine dokunun (iPad’de kenar çubuğundadır). Ayarlar ayrı bir pencerede açılır. Kapatmak için “Tamam”a dokunun.</p>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Menü çubuğunda Yallist → “Ayarlar…”ı seçin veya ⌘, tuşlarına basın. Aynı sayfaların sekmeler hâlinde bulunduğu ayrı bir pencere açılır.</p>
+</div>
+<h3>Yardım nerede</h3>
+<p>Birçok ekranda <span class="btn">Kılavuz</span> düğmesi vardır. Bu düğme, kılavuzu tam ihtiyacınız olan bölümde açar. “Listeler” ve “İndirimler” ekranlarının araç çubuğunda ve Ayarlar sayfalarında bulunur. Liste içinde, “Markette” modunda ve “Son Silinenler”de ise “Daha Fazla” menüsündedir. “Hakkında” sayfasında “Kılavuz”, “Sorun Bildir”, “Destek” ve “Gizlilik Politikası” bağlantıları yer alır.</p>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Mac’te aynı bağlantılar “Yardım” menüsündedir (“Yallist Kılavuzu”, “Sorun Bildir”, “Destek”, “Gizlilik Politikası”); Ayarlar penceresinin altında da bir “?” düğmesi vardır.</p>
+</div>
+<h2 id="lists">Listeler</h2>
+<p>“Listeler” ekranı tüm listelerinizi gruplar hâlinde gösterir:</p>
+<ul><li><b>“Aile”</b> — ortak listeler. Ailedeki herkes bunları görebilir ve değiştirebilir.</li><li><b>“Kişisel”</b> — yalnızca sizin listeleriniz. Altlarındaki not bunu hatırlatır: “Kişisel listeleri yalnızca siz görebilirsiniz.”</li><li><b>“Şablonlar”</b> — tekrar tekrar aldıklarınız için hazır listeler. Bu grup daraltılmıştır; açmak için başlığına dokunun.</li></ul>
+<p>Bunların altında, tamamlanan alışverişlerinizin bulunduğu <span class="btn">Geçmiş</span> ve sayaçlı <span class="btn">Son Silinenler</span> yer alır.</p>
+<p>Her liste kartında liste adı, ne kadarının alındığı (“3 / 12”), bir ilerleme çubuğu ve ürün ekleyenlerin avatarları görünür.</p>
+<p>Çevrimdışıysanız aile listelerinin altında “Bağlantı yok; değişiklikler daha sonra gönderilecek.” yazısını görürsünüz. Siz devam edin: bağlantı geri gelince her şey gönderilir.</p>
+<h3>Yeni liste</h3>
+<div class="dev" data-dev="iphone"><span class="on-dev">iPhone</span>
+<ol><li>“Listeler” ekranında <span class="btn">Yeni Liste</span> düğmesine dokunun.</li><li><span class="btn">Yeni aile listesi</span>, <span class="btn">Yeni kişisel liste</span> veya <span class="btn">Yeni Şablon</span> seçeneğini belirleyin.</li></ol>
+</div>
+<div class="dev" data-dev="ipad mac"><span class="on-dev">iPad · Mac</span>
+<ol><li>Kenar çubuğunda <span class="btn">Yeni Liste</span> düğmesine dokunun.</li><li>“Aile listesi”, “Kişisel liste” veya “Yeni Şablon”u seçin.</li></ol>
+</div>
+<ol start="3"><li>“Yeni Liste” penceresi açılır. “Liste adı” alanına bir ad yazıp “Oluştur”a dokunun.</li></ol>
+<p>Boş bir liste yerine bir şablonla da başlayabilirsiniz. Pencerede ailenizin şablonlarının bulunduğu “Şablonlar” bölümü ve “Hazır Şablonlar” vardır: Hafta, Şabat, Piknik, Pesah, Roş Aşana, Sukot, Hanuka. Bir şablona dokununca ürünleri hazır, adı “Şabat · Cuma” gibi olan bir liste elde edersiniz.</p>
+<h3>Şablonlar</h3>
+<p>Şablon, tekrar tekrar satın aldığınız bir listedir: haftalık alışveriş, Şabat yiyecekleri, piknik için gereken her şey.</p>
+<ul><li>Bir aile listesinden şablon yapmak için listeyi basılı tutun, sonra <span class="btn">Şablon Olarak Kaydet</span> seçeneğini belirleyin. “Aç” düğmesiyle birlikte “‘Hafta’ şablonu kaydedildi” yazısını görürsünüz.</li><li>Şablondan liste oluşturmak için “Yeni Liste” penceresinde şablonu seçin. iPad ve Mac’te kenar çubuğundaki şablona sağ tıklayıp (veya basılı tutup) “Liste Oluştur”u da seçebilirsiniz.</li><li>Bir şablonu silmek için basılı tutup “Şablonu Sil…”i seçin.</li></ul>
+<p>Yalnızca aile listelerinin şablonu olabilir.</p>
+<h3>Liste silme</h3>
+<p>Listeyi sola kaydırın ya da basılı tutup <span class="btn">Sil…</span> seçeneğini belirleyin. Yallist “‘Hafta’ silinsin mi?” diye sorar ve açıklar: liste ve içindeki tüm ürünler 30 gün “Son Silinenler”de kalır (aile listesiyse tüm aile için), sonra kalıcı olarak silinir. O zamana kadar listeyi geri getirebilirsiniz (bkz. <a href="#trash">Son Silinenler</a>).</p>
+<h3>Geçmiş</h3>
+<p>Bir alışverişi tamamladığınızda (bkz. <a href="#store-mode">Markette</a>) liste “Geçmiş”e taşınır. Orada eski bir listeyi açabilir, aynı şeyleri yeniden almak için “Yinele”ye veya “Listelere Geri Al”a dokunabilirsiniz. Henüz alışveriş tamamlamadıysanız “Henüz bir şey yok. Tamamlanan alışverişler burada saklanır.” yazar.</p>
+<div class="dev" data-dev="ipad"><span class="on-dev">iPad</span>
+<p class="shot"><img class="ipad" loading="lazy" src="../shots/tr/ipad-main.jpg" alt="iPad’de ana ekran: listeler, açık liste ve ürün paneli"></p>
+</div>
+<h2 id="add">Ürün ekleme</h2>
+<p>Ürünleri bir kâğıda not alır gibi, gündelik sözcüklerle yazın: “süt”, “2 kg domates”, “süt %3”. Virgülle ayırarak birkaç ürünü birden ekleyebilirsiniz: “ekmek, yumurta, 2 salatalık”. Yallist miktarı ve birimi kendisi anlar, ürünü doğru reyona koyar.</p>
+<div class="dev" data-dev="iphone"><span class="on-dev">iPhone</span>
+<ol><li>Bir liste açın ve alttaki <span class="btn">Ürün ekle</span> düğmesine dokunun.</li><li>“Ürün ekle” penceresi açılır. Ürünü alana yazın (ipucu: “2 kg domates, süt %3”).</li><li>Alanın yanındaki <span class="btn">Ürün ekle</span> düğmesine dokunun veya Return tuşuna basın.</li></ol>
+<p>Alanın altında “Eklendi: …” yazısı çıkar; pencere açık kaldığı için sıradaki ürünü hemen yazabilirsiniz. İşiniz bitince “Bitti”ye dokunun.</p>
+<p>Alanın yanında iki düğme daha vardır:</p>
+<ul><li><span class="btn">Liste yapıştır</span> — kopyaladığınız listeyi bütünüyle yapıştırır (bkz. <a href="#paste">Liste Yapıştır</a>).</li><li><span class="btn">Barkod tara</span> — kamerayı ambalajdaki barkoda tutun; ürün tam adı ve fiyatıyla eklenir.</li></ul>
+</div>
+<div class="dev" data-dev="ipad mac"><span class="on-dev">iPad · Mac</span>
+<p>Listenin altında (Mac’te üstünde) bir “Ürün ekle” alanı vardır. Ürünü yazıp Return tuşuna basın veya <span class="btn">Ürün ekle</span> düğmesine dokunun. Alana hızla geçmek için ⌘N tuşlarına basın.</p>
+</div>
+<div class="dev" data-dev="ipad"><span class="on-dev">iPad</span>
+<p>iPad’de <span class="btn">Barkod tara</span> düğmesi alanın yanındadır.</p>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Mac’te barkod okutacak kamera yoktur, ama barkodun rakamlarını alana yazabilirsiniz. Yallist ürünü taramışsınız gibi bulur.</p>
+</div>
+<h3>Öneriler</h3>
+<ul><li><b>Siz yazarken</b> altta marketlerin kataloğundan “Ürünler” fiyatlarıyla birlikte görünür. Birine dokunursanız tam adıyla eklenir; böylece listenizdeki fiyat da tam olur.</li><li><b>Alan boşken</b> Yallist, ailenizin en sık aldıklarını “en düşük ₪X” fiyatıyla ve “Son kullanılanlar” düğmelerini gösterir. Bayram zamanı bir de “Bayram için” bölümü çıkar: o bayramda genellikle alınanlar.</li><li><b>Reyon</b> kendiliğinden seçilir. Bir ürünü başka bir reyona taşırsanız Yallist bunu tüm aile için hatırlar.</li></ul>
+<p class="shot"><img class="iphone" loading="lazy" src="../shots/tr/iphone-add.jpg" alt="iPhone’da “Ürün ekle” penceresi"></p>
+<h2 id="list">Listenin içi</h2>
+<p>Listedeki ürünler market reyonlarına göre gruplanır: Meyve ve sebze, Fırın, Süt ürünleri ve yumurta, Et ve balık, Temel gıda, Dondurulmuş, İçecekler, Ev gereçleri, Eczane, Diğer. Alınan ürünler aşağıya, “Sepette” bölümüne iner.</p>
+<h3>Ürün satırı</h3>
+<p>Her satırda bir işaret dairesi, resim, ad ve ayrıntılar (miktar, not) ile fiyat bulunur. Fiyatın yanındaki indirim rozeti ürünün şu anda indirimde olduğunu gösterir; “kulüp kartıyla” ise indirimin yalnızca marketin kulüp kartıyla geçerli olduğunu belirtir. Aile listelerinde resmin köşesindeki küçük avatar, ürünü kimin eklediğini gösterir (bunu <a href="#look">Dil ve tema</a> sayfasında kapatabilirsiniz).</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<ul><li>Bir ürünü alındı olarak işaretlemek için daireye dokunun.</li><li><a href="#item">Ürün kartını</a> açmak için satıra dokunun.</li><li>Sağa kaydırın: <span class="btn">Alındı</span> (alınmış bir üründe <span class="btn">Listeye geri koy</span>).</li><li>Sola kaydırın: <span class="btn">Sil</span>.</li><li>“Düzenle” ve “Sil” menüsü için satırı basılı tutun.</li><li>Ürün fotoğrafı menüsü için resmi basılı tutun.</li></ul>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<ul><li>Bir ürünü seçmek için tıklayın. Ürün sağdaki ürün panelinde görünür.</li><li>Ürün kartını açmak için çift tıklayın.</li><li>Ürünler arasında gezinmek için ↑↓ oklarını, ürünü alındı olarak işaretlemek için Boşluk tuşunu, kartını açmak için Return’ü, silmek için ⌫ tuşunu kullanın.</li></ul>
+</div>
+<p>Silinen ürün doğrudan “Son Silinenler”e gider ve altta “Geri Al” düğmeli bir çubuk belirir. ⌘Z ile veya iPhone’da telefonu sallayarak da geri alabilirsiniz.</p>
+<h3>Liste yerleşimi</h3>
+<p>“Liste Yerleşimi” düğmesi <span class="btn">Reyona Göre</span> ve <span class="btn">Tek Liste</span> arasında geçiş yapar. Seçiminiz bu aygıtta her liste için ayrı ayrı hatırlanır.</p>
+<h3>Reyonlar</h3>
+<ul><li>Bir reyonu daraltmak veya genişletmek için başlığına dokunun.</li><li>Reyonların yerini değiştirmek için bir başlığı diğerinin üzerine sürükleyin. Örneğin marketinizin girişinde olduğu gibi “Meyve ve sebze”yi en başa koyun.</li><li>Başlık menüsünde “Daralt” / “Genişlet”, “Yukarı Taşı” / “Aşağı Taşı”, “Tümünü Daralt”, “Tümünü Genişlet” ve “Olağan Reyon Sırası” bulunur.</li></ul>
+<h3>Araç çubuğu düğmeleri</h3>
+<ul><li><span class="btn">Markette</span> — market alışverişi için özel mod.</li><li>Sayaçlı <span class="btn">İndirimler</span> — yalnızca listedeki ürünlerde indirim varsa görünür.</li><li><span class="btn">Listeyi paylaş</span> — yalnızca aile listelerinde.</li><li><span class="btn">Alışverişi Tamamla…</span> — sepette bir şey olunca görünür; yoksa “Daha Fazla” menüsündedir.</li><li><span class="btn">Şablon Olarak Kaydet</span> — “Daha Fazla” menüsünde.</li></ul>
+<h3>Marketlere göre sepet</h3>
+<p>Yallist, liste başlığının altında tüm listenin marketlerinizin her birinde kaça geleceğini hesaplar. Bu, “Marketlere göre sepet”tir. Açmak için dokunun: en ucuz market en üsttedir. “Pazar Fişi” stilinde “TOPLAM” ve “Listenizdeki indirimler” olarak, “Gece Şuku” stilinde ise “Marketleri karşılaştır” (⌘B) olarak görünür.</p>
+<p>Haritalı bir kart açmak için sepetteki bir marketi basılı tutun. Oradan <span class="btn">Apple Haritalar</span> veya <span class="btn">Google Haritalar ya da Waze</span> ile “Navigasyonu Başlat” diyebilir ya da <span class="btn">Adresi Kopyala</span> seçeneğini kullanabilirsiniz. Market haritada yoksa “Haritada bulunamadı” yazar.</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<p>Henüz fiyat yoksa sepetin üstünde “Henüz fiyat yok. Fiyatlar bu telefona indirilsin mi?” sorusunu görebilirsiniz: “Aç” veya “Şimdi Değil”. Ayrıntılar için bkz. <a href="#prices">Fiyatlar</a>.</p>
+</div>
+<p class="shot"><img class="iphone" loading="lazy" src="../shots/tr/iphone-list.jpg" alt="iPhone’da reyonları ve marketlere göre sepetiyle açık bir liste"></p>
+<h2 id="item">Ürün kartı</h2>
+<p>Kart (“Ürün”), bir satıra dokununca açılır. Değişikliklerinizi saklamak için “Kaydet”e dokunun; “Vazgeç” hiçbir şeyi değiştirmeden kapatır.</p>
+<ul><li><b>Resim.</b> Üstte ürünün büyük fotoğrafı ve <span class="btn">Ürün Fotoğrafı…</span> menüsü vardır. Altındaki yazı fotoğrafın kaynağını belirtir: “Fotoğraf: Open Food Facts” veya “Fotoğraf:” ve çeken kişinin adı.</li><li><b>“Ad”</b> ve altında, uygulamanın tanıdığı yaygın ürünler için aynı adın İngilizce, Rusça ve İbranicesi.</li><li><b>“Miktar”</b> — 1’den 99’a kadar bir sayaç ve “Birim”: —, kg, g, L, paket.</li><li><b>“Ne kadar gerekli”</b> — “Mutlaka” veya “Varsa”. İkincisi, yalnızca fiyatı uygunsa aldıklarınız için kullanışlıdır.</li><li><b>“Reyon”</b> — ürünün yeri. Yeni reyon tüm aile için hatırlanır.</li><li><b>“Marketlere göre fiyat”</b> — marketlerinizin her birindeki fiyat; en ucuzu “En ucuz” diye işaretlenir.</li><li><b>“Not”</b> — alışverişe gidecek kişiye iletmek istediğiniz her şey: “laktozsuz”, “olgun”.</li><li>En altta ürünü kimin, ne zaman eklediği yazar (“Ekleyen: …” ve kişinin adı).</li></ul>
+<h3>Kendi ürün fotoğrafınız</h3>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<p><span class="btn">Ürün Fotoğrafı…</span> menüsüne dokunun ve <span class="btn">Fotoğraf Çek</span> veya <span class="btn">Galeriden Seç</span> seçeneğini belirleyin.</p>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p><span class="btn">Ürün Fotoğrafı…</span> menüsünü tıklayın ve “Fotoğraflar’dan Seç” veya <span class="btn">Dosyadan Fotoğraf…</span> seçeneğini belirleyin. “Dosya” menüsünden yakındaki bir iPhone veya iPad ile fotoğraf da çekebilirsiniz.</p>
+</div>
+<p>Katalogdaki resme dönmek için <span class="btn">Özgün Resme Dön</span> seçeneğini belirleyin. Kişisel bir listede Yallist sizi uyarır: “Fotoğrafı ve ‘süt’ sözcüğünü tüm aile görecek” — kendi ürün fotoğrafınız aileyle paylaşılır.</p>
+<h2 id="store-mode">Markette</h2>
+<p>“Markette” modu reyonlar arasında dolaşırken kullanmak içindir: satırlar büyüktür, fazlalık yoktur, ekran da kapanmaz.</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<p>Bir liste açın ve <span class="btn">Markette</span> düğmesine dokunun. iPhone’da sekmelerin üstündeki alışveriş çubuğunda “Başla”ya da dokunabilirsiniz. Mod tam ekran açılır.</p>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Bir liste açın ve araç çubuğunda <span class="btn">Markette</span> düğmesini tıklayın veya ⇧⌘S tuşlarına basın. Mod, pencerede listenin yerine açılır.</p>
+</div>
+<h3>Nasıl kullanılır</h3>
+<ul><li>Satırın herhangi bir yerine dokunun; ürün sepete gider. Burada kaydırma veya menü yoktur, yanlışlıkla bir şeye basmazsınız.</li><li>Üstte “Alınacak: N · sepette: M” ve toplam tutar görünür.</li><li><span class="btn">Buradayım</span> menüsü — bulunduğunuz marketi veya “En ucuz”u seçin. Fiyatlar o markete göre yeniden hesaplanır; orada bulunmayanlar “Burada yok: N” diye işaretlenir.</li><li>Sepet altta daraltılmış durur: “Sepette · 5 · ₪86”. Aldıklarınızı görmek ve gerekmeyenleri geri koymak için dokunun.</li><li>Bir şey mi unuttunuz? <span class="btn">Unutulan ürünü ekle</span>.</li><li><span class="btn">İndirimler</span> — listenizdeki ürünlerin indirimleri, daha marketteyken elinizin altında.</li></ul>
+<p>Her şey alınınca “Her şey sepette” yazısını ve <span class="btn">Her şey alındı, tamamla</span> düğmesini görürsünüz.</p>
+<h3>Çıkış</h3>
+<p>“Bitti”ye dokunun. Sepette bir şey varsa Yallist “Alınanlar listeden temizlensin mi?” diye sorar:</p>
+<ul><li>“Temizle (N)” — alınan ürünler “Son Silinenler”e gider;</li><li>“Tut” — liste olduğu gibi kalır;</li><li>“Vazgeç” — markete geri dönersiniz.</li></ul>
+<h3>Alışverişi tamamlama</h3>
+<p><span class="btn">Alışverişi Tamamla…</span> her şeyi özetler: market ve toplam tutar; “Alınmadı: N” — “Sonraki listeye taşı” veya “Kaldır”; bir de yeni ürünler için anahtarlarıyla “Şablona eklensin mi?”. “Tamamla”ya dokununca liste “Geçmiş”e taşınır.</p>
+<p class="shot"><img class="iphone" loading="lazy" src="../shots/tr/iphone-store-mode.jpg" alt="iPhone’da “Markette” modu"></p>
+<h2 id="deals">İndirimler</h2>
+<p>Yallist listenizi marketlerin kampanyalarıyla karşılaştırır; neyin nerede indirimde olduğunu gösterir.</p>
+<div class="dev" data-dev="iphone"><span class="on-dev">iPhone</span>
+<p><span class="btn">İndirimler</span> sekmesini açın. Burada alınacağı en çok olan liste görünür; başka bir liste seçmek için üstteki liste simgeli menüyü kullanın. Listenin içinde de sayaçlı bir <span class="btn">İndirimler</span> düğmesi vardır.</p>
+</div>
+<div class="dev" data-dev="ipad mac"><span class="on-dev">iPad · Mac</span>
+<p>Listenin içinde sayaçlı <span class="btn">İndirimler</span> düğmesine dokunun veya ⇧⌘P tuşlarına basın.</p>
+</div>
+<p>“Bu Listedeki İndirimler” açılır:</p>
+<ul><li>“Marketlerim” / “Tüm Marketler” anahtarı.</li><li>Üstte ne kadar kazanacağınız: “≈ ₪X tasarruf edebilirsiniz”.</li><li>Her satırda market ve şube, teklifin kendisi (örneğin “2 adet ₪10”), tane fiyatı, tasarruf, bitiş tarihi (“son gün: …”) ve “kulüp kartıyla” işareti yer alır.</li><li>Bayram zamanı bir <span class="btn">Bayram için</span> grubu vardır: indirimde olan ama henüz listenizde bulunmayan bayram ürünleri. <span class="btn">Ürün ekle</span> düğmesi ürünü listenize koyar.</li></ul>
+<p>Bir indirime dokunun:</p>
+<ul><li>“‘süt’ için hep bu ürün” — Yallist, aileniz “süt” dediğinde tam olarak bu ürünü kastettiğinizi hatırlar ve onun fiyatını kullanır.</li><li>“Alışveriş yeri: …” ve market adı — alışverişiniz için bu marketi seçer.</li></ul>
+<p>İndirim yoksa “Şu anda bu liste için indirim yok.” yazısını görürsünüz (veya “Şu anda Marketlerim’de indirim yok.” — o zaman “Tüm Marketler”i deneyin).</p>
+<p class="shot"><img class="iphone" loading="lazy" src="../shots/tr/iphone-deals.jpg" alt="iPhone’da Bu Listedeki İndirimler"></p>
+<h2 id="prices">Fiyatlar</h2>
+<p>Fiyatlar, market zincirlerinin yayımladığı herkese açık fiyat dosyalarından gelir. Bunları ailenin Mac’i veya aygıtın kendisi indirebilir.</p>
+<p>Ayarlar → “Fiyatlar”ı açın.</p>
+<ul><li><b>Ailenin Mac’i.</b> Ailede birinin Yallist yüklü bir Mac’i varsa fiyatları her gece indirir (“Ailenin Mac’i her gece market fiyatlarını indirir.”) ve herkesle paylaşır. Altında son güncelleme tarihiyle “Fiyat tarihi: …” veya “Henüz fiyat yok” yazar.</li></ul>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<ul><li><b>Mac olmadan.</b> “Mac olmadan fiyatlar”ı açın: “Bu telefon, ailenin marketlerinin fiyatlarını kendisi indirir.” İndirme sürerken “Fiyatlar indiriliyor: N / M market” yazısını görürsünüz. “Fiyatları şimdi güncelle” düğmesi güncel fiyatları hemen getirir. Geceleri fiyatlar yalnızca Wi‑Fi ile indirilir.</li></ul>
+<p>Bir zincir yanıt vermezse altta zincirin adıyla “Güncellenemedi: …” yazar. Bu genellikle bir sonraki güncellemeye kadar kendiliğinden düzelir.</p>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Mac’te bu sayfada “Fiyat güncellemeleri” de vardır: kaç marketin güncellendiği (“Güncellenen market: 5 / 6”) ve hangilerinin sonraki güncellemeyi beklediği. Elle güncellemek için Dosya → “Fiyatları Güncelle”yi seçin veya ⇧⌘R tuşlarına basın.</p>
+<p>İndirimlere de buradan abone olursunuz: “Ürün adı veya barkod” alanına ürünü yazın, bir market (“Marketlerimizden herhangi biri” ya da belirli bir market) ve koşul (“Herhangi bir kampanya” veya “Fiyat şunun altında”) seçin, sonra “Abone ol”u tıklayın. “Yalnızca bana” seçiliyse bildirim yalnızca size gelir. Aboneliğiniz yokken “Henüz abonelik yok…” yazısını görürsünüz.</p>
+</div>
+<p>Fiyatlar yalnızca <a href="#stores">Marketler</a> bölümünde işaretlenen marketler için hesaplanır.</p>
+<h2 id="stores">Marketler</h2>
+<p>Fiyatların hangi marketler arasında karşılaştırılacağını burada seçersiniz. Liste tüm ailede ortaktır.</p>
+<p>Ayarlar → “Marketler”i açın. Marketler zincirlere göre gruplanır. Dairedeki onay işareti marketin karşılaştırmaya dahil olduğunu gösterir; açmak veya kapatmak için satıra dokunun. “Fiyatlar bekleniyor”, marketin eklendiği ama fiyatlarının henüz gelmediği anlamına gelir.</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<p>Bir marketi tüm aile için kaldırmak üzere kaydırın veya menüsünden <span class="btn">Kaldır</span> seçeneğini belirleyin. Market adıyla “… kaldırıldı” yazan ve “Geri Al” düğmesi olan bir çubuk belirir.</p>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Mac’te bu sayfanın adı “Marketlerim”dir; bir marketi kaldırmak için sağ tıklama menüsünü kullanın.</p>
+</div>
+<p>Market ekleyene kadar “Henüz market yok. Ailenin alışveriş yaptığı marketleri ekleyin.” yazısını görürsünüz.</p>
+<h3>Market ekleme</h3>
+<ol><li><span class="btn">Market ekle</span> düğmesine dokunun.</li><li>Yallist, “Yakında” sekmesinde çevrenizdeki marketleri arar (“Yakındaki marketler aranıyor…”). Bunun için konumunuza erişmesi gerekir. Erişim kapalıysa “Ayarlar’ı Aç”a dokunup izin verin.</li><li>“Tüm Zincirler” sekmesinde bir zincir, sonra şehir ve şube seçin. Aramaya “Şehir, market veya adres” yazabilirsiniz.</li><li>İstediğiniz şubenin yanındaki “Ekle”ye dokunun. Şube karşılaştırma için hemen işaretlenir. İşiniz bitince “Bitti”ye dokunun.</li></ol>
+<p>Yakında bir şey çıkmazsa “Yakında market bulunamadı. Tüm Zincirler’e bakın.” yazısını görürsünüz. Bir zincirin sitesi yanıt vermezse Yallist kayıtlı şube listesini gösterir ve listenin hangi tarihten kaldığını belirtir.</p>
+<h2 id="family">Aile</h2>
+<p>Aileniz, aile listelerini paylaştığınız kişilerdir. Ayarlar → “Aile”yi açın.</p>
+<h3>iCloud ile</h3>
+<p>Asıl yol iCloud’dur. Ailenin listeleri, aile yöneticisinin iCloud hesabında saklanır; her üye bunları tüm aygıtlarında görür.</p>
+<ul><li>Bunun çalışması için aygıtınızda iCloud’a giriş yapın. iCloud ayarlanana kadar Yallist şunu yazar: “Listelerinizi tüm aygıtlarınızda tutmak ve ailenizle paylaşmak için Ayarlar’da iCloud’a giriş yapın.”</li><li>Henüz bir aile yoksa “Aile adı”nı girip “Aile oluştur”a dokunun. Aile yöneticisi siz olursunuz.</li></ul>
+<h3>Üyeler</h3>
+<p>“Üyeler” bölümünde ailedeki herkes avatarıyla görünür. Yönetici bir taçla işaretlenir: <span class="btn">Aile yöneticisi</span>. Her kişinin kaç aygıtı olduğunu görebilirsiniz; kendi satırınızda “Bu benim” yazar.</p>
+<p>Ailenin adını (“Aile adı”) herkes görür ve her üye değiştirebilir.</p>
+<h3>Aileye davet etme</h3>
+<p>Yalnızca aile yöneticisi davet gönderebilir.</p>
+<ol><li><span class="btn">Aileye davet et</span> düğmesine dokunun.</li><li>Bağlantıyı dilediğiniz yolla gönderin: WhatsApp, mesaj veya e-posta.</li><li>Davet ettiğiniz kişi bağlantıyı kendi iPhone, iPad veya Mac’inde açar ve “Bu aileye katılmak istiyor musunuz?” sorusunu görür. “Katıl”a dokunur; o aygıttaki listeleri ailenin listeleriyle birleştirilir.</li></ol>
+<p>Diğer üyeler, yöneticinin adıyla “Yalnızca aile yöneticisi davet edebilir: …” notunu görür.</p>
+<h3>Aile yöneticisi</h3>
+<p>Yönetici şunları yapabilir:</p>
+<ul><li><b>üye çıkarma</b> — üyeyi kaydırın veya <span class="btn">Aileden çıkar</span> seçeneğini belirleyin. Üye aile listelerine erişimini hemen kaybeder, ama eklediği ürünler kalır;</li><li><b>aileyi devretme</b> — “Aileyi devret…”. Aile, yeni yöneticinin iCloud’una taşınır ve yeni yönetici herkesi yeniden davet eder. Yeni yöneticinin, güncel bir Yallist sürümü yüklü bir iPhone, iPad veya Mac’i olmalıdır. O kabul edene kadar “Kabul etmesi bekleniyor: …” yazısını ve “Devri iptal et” düğmesini görürsünüz. Yeni yönetici soruyu görür ve “Kabul Et”e veya “Şimdi Değil”e dokunur.</li></ul>
+<p>Aynı kişi ailede iki kez görünüyorsa (örneğin yeni telefonundan yeni üye olarak girdiyse) Yallist “‘…’ adında iki üye var. Birleştirilsin mi?” diye sorar. “Üyeleri birleştir…”e dokunun, kimin kalacağını ve kimin ona katılacağını seçin, sonra “Birleştir”e dokunun. Bu işlem geri alınamaz.</p>
+<p>Yönetici olmayan bir üye “Aileden ayrıl”a dokunabilir.</p>
+<h3>Evde Wi‑Fi</h3>
+<p>Ailenizde bir Mac varsa iPhone ve iPad’iniz onunla listeleri doğrudan ev Wi‑Fi ağınız üzerinden paylaşabilir; iCloud bile gerekmez.</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<ol><li>“Aile” → “Mac ile Wi-Fi”yi açın ve “Ailenin Mac’i ile eşle”ye dokunun.</li><li>Yallist, Mac’i arar (“Ailenin Mac’i aranıyor…”). Bulduğunda iki ekranda da dört rakam çıkar: “Diğer ekranda da aynı rakamlar mı var?”</li><li>Rakamlar aynıysa “Aynı”ya, değilse “Farklı”ya dokunun.</li><li>Hepsi bu: “Eşlendi” yazısını görürsünüz. Buradan “Yeniden eşle” veya “Mac’i unut” da diyebilirsiniz.</li></ol>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<ol><li>Ayarlar → “Aile”yi açın ve Wi‑Fi bölümüne kadar aşağı kaydırın. Kimin “Şu anda bağlı” olduğunu görürsünüz (veya “Şu anda aygıt yok.” yazar).</li><li>“iPhone veya iPad ekle…”yi tıklayın ve dört rakamın iki ekranda da aynı olduğunu denetleyin.</li><li>“Tüm Aygıtların Eşlemesini Kaldır…” bütün bağlantıları tek seferde kaldırır.</li></ol>
+</div>
+<p>Diğer aygıtlar sizinkini göremiyorsa Yallist “Yerel Ağ” iznini açmanızı önerir: Ayarlar → Gizlilik ve Güvenlik → Yerel Ağ.</p>
+<p class="shot"><img class="iphone" loading="lazy" src="../shots/tr/iphone-family.jpg" alt="iPhone’da “Aile” sayfası"></p>
+<h2 id="share">Listeyi paylaş</h2>
+<p>Bunu, iCloud ailenizde olmayan birine, örneğin Android kullanan akrabalarınıza liste göndermek için kullanın. Dosya, her aygıtta Yallist’te açılır.</p>
+<ol><li>Bir aile listesi açın ve <span class="btn">Listeyi paylaş</span> düğmesine dokunun. Tüm aile listelerinizi birden göndermek için “Listeler” ekranında “Aile” başlığının yanındaki <span class="btn">Tüm aileyle paylaş</span> düğmesine dokunun.</li><li>Yallist “Dosya hazırlanıyor…” der ve bildiğiniz Paylaş menüsünü açar: WhatsApp, Mail, AirDrop, Dosyalar ve diğerleri.</li><li>Bayram zamanı dosyaya kutlama mesajlı bir bayram kartı eklenir.</li></ol>
+<h3>Size gelen dosyayı açma</h3>
+<p>Mesajdaki <code>.yallist</code> dosyasına dokunun; dosya Yallist’te açılır. “Listeyi paylaş” penceresinde yenilikler (“… gönderdi, yeni değişiklik: 4”) ve hangi listelerin etkilendiği görünür. “Aileye ekle”ye veya “Vazgeç”e dokunun.</p>
+<ul><li>“Bu dosyada yeni bir şey yok.” — her şey zaten sizde var.</li><li>“Bu, başka bir ailenin listesine benziyor.” — dosya sizin ailenizden gelmemiş; eklemeden önce denetleyin.</li><li>“Bu dosya hasarlı.” — dosyayı yeniden göndermelerini isteyin.</li><li>“Bu dosyayı açmak için Yallist’i güncelleyin.” — dosya, uygulamanın daha yeni bir sürümüyle oluşturulmuş.</li></ul>
+<h2 id="paste">Liste Yapıştır</h2>
+<p>Size mesajla bir alışveriş listesi mi geldi? Satır satır yeniden yazmanıza gerek yok, hepsini birden yapıştırın.</p>
+<h3>Nasıl yapıştırılır</h3>
+<div class="dev" data-dev="iphone"><span class="on-dev">iPhone</span>
+<ul><li>Metni kopyalayın, “Ürün ekle” penceresini açın ve <span class="btn">Liste yapıştır</span> düğmesine dokunun.</li><li>Ya da birkaç satırı doğrudan ekleme alanına yapıştırın.</li><li>Ya da WhatsApp’ta veya başka bir uygulamada metni seçin, “Paylaş”a dokunup Yallist’i seçin. Sonra Yallist’i açın: “Yallist’i açın, liste orada bekliyor.”</li></ul>
+</div>
+<div class="dev" data-dev="ipad mac"><span class="on-dev">iPad · Mac</span>
+<ul><li>Metni kopyalayın ve Düzen → “Liste Yapıştır”ı seçin veya ⇧⌘V tuşlarına basın.</li><li>Ya da birkaç satırı doğrudan “Ürün ekle” alanına yapıştırın.</li></ul>
+</div>
+<h3>Eklemeden önce denetleme</h3>
+<p>Yallist metni doğrudan aygıtınızda okur ve her satırı ayrı bir ürün olarak “‘Hafta’ listesine ekle” penceresinde gösterir. Üstteki liste simgeli menüden başka bir liste seçebilirsiniz.</p>
+<ul><li>“Mesajdan · satır: N” bölümünde bulunan tüm ürünler resimleriyle yer alır.</li><li>Bir adı doğrudan satırında düzeltebilirsiniz. Miktarı ve birimi değiştirmek için miktara dokunun.</li><li>“Tanınmadı” — Yallist bu ürünü katalogda bulamadı; adını denetleyin.</li><li>“Zaten listede” — bu ürün listenizde zaten var.</li><li>Soldaki onay işareti satırı açar veya kapatır. Satırı kaydırınca <span class="btn">Kaldır</span> seçeneği çıkar.</li><li>Mesajda alındı diye işaretlenmiş satırlar “Zaten alındı: N” altında toplanır; “Geri getir” onları yeniden ekler.</li><li>Bir seferde yalnızca ilk 100 satır alınır (“Yalnızca ilk 100 satır”).</li></ul>
+<p>“Ekle (N)”ye dokunun. “Eklenen ürün: N” yazan ve “Geri Al” düğmesi olan bir çubuk belirir.</p>
+<h2 id="me">Ben</h2>
+<p>Ayarlar → “Ben”i açın. Adınız, renginiz ve fotoğrafınız buradadır; aileniz sizi böyle görür.</p>
+<h3>Fotoğraf</h3>
+<p><span class="btn">Fotoğraf seç</span> düğmesine dokunun (fotoğrafınız varsa “Fotoğrafı değiştir”):</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<ul><li><span class="btn">Arşivden</span>;</li><li><span class="btn">Fotoğraf çek</span>;</li><li><span class="btn">Kişilerden</span> — Kişiler’deki kendi kartınızın fotoğrafını kullanın.</li></ul>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<ul><li><span class="btn">Dosyadan fotoğraf…</span>;</li><li><span class="btn">Kişilerden</span>.</li></ul>
+<p>Bir resmi doğrudan avatarınızın üzerine de sürükleyebilirsiniz.</p>
+</div>
+<p>Sonra fotoğrafı dairenin içinde taşıyıp büyütün (“Bir parmakla taşıyın, iki parmakla büyütün.”; Mac’te fareyle sürükleyin, kıstırarak veya kaydırma tekerleğiyle büyütün).</p>
+<ul><li><span class="btn">Arka planı kaldır</span> — fotoğrafta yalnızca kişi kalır. “Arka planı koru” bunu geri alır.</li><li><span class="btn">Fotoğrafı kaldır</span> — baş harflerinizin bulunduğu renkli daireye döner.</li></ul>
+<p>Bir şey ters giderse Yallist açıklar: “Bu resim okunamadı.”, “Bu kişinin fotoğrafı yok.” veya “Kişi arka plandan ayrılamadı.”</p>
+<h3>Ad, renk ve hitap</h3>
+<ul><li>“Adınız” — aileniz sizi bu adla görür.</li><li>Renk — avatarınız ve “ekleyen” işaretleri için.</li><li>“Hitap”: “Kadın”, “Erkek” veya “Belirtme”. Kutlama mesajları buna göre değişir; 8 Mart mesajı yalnızca kadın hitabı seçiliyse gösterilir.</li></ul>
+<h2 id="trash">Son Silinenler</h2>
+<p>Sildiğiniz her şey (ürünler, listeler, şablonlar) 30 gün “Son Silinenler”de kalır. Ondan sonra kalıcı olarak silinir.</p>
+<p>“Listeler” ekranının altındaki (iPad ve Mac’te kenar çubuğunun altındaki) “Son Silinenler”i açın. Kayıtlar “Aile” ve “Kişisel” olarak ayrılır. Her satırda kimin sildiği, neyin silindiği, “Ürün: N” veya “Liste: ‘Hafta’” ve “Kalan gün: N” görünür. Listeleri ve şablonları genişletip içlerine bakabilirsiniz.</p>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<ul><li>Sağa kaydırın: <span class="btn">Geri Yükle</span>.</li><li>Sola kaydırın: <span class="btn">Şimdi Sil</span>.</li><li>“Seç” — birkaç kaydı işaretleyip birlikte geri yükleyin veya silin.</li></ul>
+</div>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Bir kayda sağ tıklayın ve <span class="btn">Geri Yükle</span> veya <span class="btn">Şimdi Sil</span> seçeneğini belirleyin.</p>
+</div>
+<p>Her grupta “Tümünü Geri Yükle” ve “Boşalt” bulunur.</p>
+<p>Bir ürün listesiyle birlikte silindiyse “Liste de silinmiş; bu ürünle birlikte geri gelir.” yazar.</p>
+<p>Kalıcı olarak silmeden önce Yallist “Kalıcı olarak silinsin mi?” diye sorar. Unutmayın: bu işlem geri alınamaz ve aile kayıtları tüm aile için silinir.</p>
+<p>Boşken şu yazar: “Burada bir şey yok. Silinen listeler ve ürünler 30 gün saklanır.”</p>
+<p class="shot"><img class="iphone" loading="lazy" src="../shots/tr/iphone-trash.jpg" alt="iPhone’da Son Silinenler"></p>
+<h2 id="holidays">Bayramlar</h2>
+<p>Yallist bayramlarda ve özel günlerde süslenir: listelerinizin üstünde bir süs ışığı dizisi, kartlarda bir bayram sepeti, uygulamayı açınca kısa bir kutlama sahnesi, ürün eklerken ve indirimlerde “Bayram için” seçkisi, liste gönderirken de bir kart. Yahudi bayramları Yahudi takvimine göre belirlenir.</p>
+<p>Kutlama sahnesi her özel günde bir kez gösterilir, “Markette” modunda ise asla gösterilmez. Sahnenin kendisinde “Özel gün bitene kadar gizle”, “Özel gün ayarları” ve “Kapat” bulunur.</p>
+<p>Ayarlar → “Bayramlar”ı açın:</p>
+<ul><li><b>“Otomatik”</b> — özel günler uygulamanın diline ve aygıtınızın ülkesine göre seçilir (“Şuna göre seçildi: …”). Altında “Şimdi: …” veya “Sıradaki: …” yazar.</li><li><b>“Kendi seçimim”</b> — hangi özel günleri kutlayacağınıza siz karar verirsiniz: “Benimkiler: ülkeye ve dile göre”, “Tümü” veya “Seçtiklerim”; ayrıca geleneklere göre de seçebilirsiniz. Cadılar Bayramı gibi özel günleri tek tek de açabilirsiniz. İşaretlediğiniz özel günler her ülkede ve her dilde gösterilir.</li><li><b>“Kapalı”</b> — kar yok, ışık yok, kutlama mesajı yok.</li></ul>
+<p>Bu sayfada ayrıca şunlar vardır:</p>
+<ul><li>“Yoğunluk” — “Fısıltı”, “Kutlama” veya “Doruk”: süslemelerin ne kadar göze çarpacağı.</li><li>“Hitap” — kutlama mesajları için (<a href="#me">Ben</a> sayfasındakiyle aynı).</li><li>“Kutlama animasyonu” — “Sistemdeki gibi” veya “Her zaman hareketsiz”.</li><li>“Kutlama sesleri” ve “Doruğu yeniden göster”.</li></ul>
+<h2 id="look">Dil ve tema</h2>
+<p>Ayarlar → “Dil ve tema”yı açın.</p>
+<h3>Dil</h3>
+<p>“Dil” — “Sistemdeki gibi” (varsayılan) veya on bir dilden biri: Русский, עברית, English, Українська, Deutsch, Español, Español (México), Français, Português (Brasil), Türkçe, العربية. Dil hemen değişir, yeniden başlatmak gerekmez. İbranice ve Arapçada arayüz sağdan sola akar. Ürünler bu dillerin hepsinde tanınır: “leche” veya “Brot” yazın, ürün reyonunu ve resmini alır.</p>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Mac’te menü çubuğunun dili ancak yeniden başlatınca değişir: dil seçiminin altında “Menü çubuğunun dili yeniden başlatınca değişir.” yazısını ve “Yallist’i yeniden başlat” düğmesini görürsünüz.</p>
+</div>
+<h3>Tema ve renkler</h3>
+<ul><li>“Tema” — altı tema: Şuk, Narenciye, Deniz, Fiş, Gece, Kontrast. Her birinin açık ve koyu görünümünden örnekler gösterilir. iPhone ve iPad’de tema, liste stilini de belirler (Mac’te yalnızca renkleri): Şuk, Narenciye, Deniz ve Kontrast “Cam Pazar”, Fiş “Pazar Fişi”, Gece ise “Gece Şuku” stilini kullanır. Kontrast “Parlak güneş için” tasarlanmıştır.</li><li>“Renkler” — her temanın dört renk düzeni vardır (örneğin Şuk’ta Pazar yeri, Leylak ve diğerleri).</li><li>“Yoğunluk” — “Normal” veya “Kompakt”: Kompakt, ekrana daha çok ürün sığdırır.</li><li>“Görünüm” — “Sistem”, “Açık” veya “Koyu”.</li></ul>
+<h3>Tema renginde simge</h3>
+<div class="dev" data-dev="iphone ipad"><span class="on-dev">iPhone · iPad</span>
+<p>“Simge tema renginde”yi açın; Ana Ekran’daki Yallist simgesi temanıza ve renk düzeninize göre değişir. Sistem her seferinde simgenin değişmesine izin verip vermediğinizi sorar; bu normaldir.</p>
+</div>
+<h3>Kim ekledi</h3>
+<p>“Ekleyen kişi resimde” açıkken aile listelerinde ürün resminin köşesinde küçük bir avatar görünür. Yalnızca ürünleri görmek istiyorsanız kapatın.</p>
+<p class="shot"><img class="iphone" loading="lazy" src="../shots/tr/iphone-look.jpg" alt="iPhone’da “Dil ve tema” sayfası"></p>
+<h2 id="whats-new">Yenilikler</h2>
+<p>Bir güncellemeden sonra Yallist, o sürümün başlıca yeniliklerini anlatan “Yenilikler” penceresini bir kez gösterir. Kapatmak için “Sürdür”e dokunun.</p>
+<p>Tüm değişiklik geçmişi şuradadır: Ayarlar → “Hakkında” → “Yenilikler”.</p>
+<p>Son yenilikler:</p>
+<ul><li><b>1.1</b> — uygulama ve ürün adları için sekiz yeni dil: Almanca, Arapça, Brezilya Portekizcesi, Fransızca, İspanyolca, Meksika İspanyolcası, Türkçe ve Ukraynaca. Reyonlar daha isabetli.</li><li><b>1.0</b> — Mac’te yeni pencere, “Yenilikler” penceresi, tema renginde simge, bayramlar, “Bayram için” seçkisi ve liste gönderirken bayram kartı.</li></ul>
+<h2 id="mac">Mac</h2>
+<p>Mac’te Yallist, üç bölümlü tek bir penceredir: kenar çubuğu, liste ve ürün paneli.</p>
+<p class="shot"><img class="mac" loading="lazy" src="../shots/tr/mac-main.png" alt="Mac’te Yallist penceresi"></p>
+<h3>Kenar çubuğu</h3>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<ul><li>En üstte <span class="btn">İndirimler</span>: son açtığınız listedeki ürünlerin indirimlerini ve sayısını gösteren sayfa.</li><li>“Aile” ve “Kişisel” grupları listelerinizdir. Her listenin yanında alınacak kaç ürün kaldığını görürsünüz.</li><li>“Daha Fazla” grubunda “Şablonlar” (daraltılabilir), “Geçmiş” ve “Son Silinenler” bulunur.</li><li>Üstte <span class="btn">Yeni Liste</span>: “Aile listesi”, “Kişisel liste”, “Yeni Şablon”.</li><li>Aile listesine sağ tıklayınca: “Listeyi paylaş”, “Tüm aileyle paylaş”, “Şablon Olarak Kaydet”, “Yeniden adlandır”, <span class="btn">Alışverişi Tamamla…</span>, “Sil…”. Kişisel listede ilk üçü dışında hepsi vardır.</li><li>Şablona sağ tıklayınca: “Liste Oluştur”, “Şablonu Sil…”.</li><li>Kenar çubuğunun altında ailenin avatarları ve fiyatların son güncellendiği saat yer alır.</li></ul>
+</div>
+<h3>Liste</h3>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Liste tek sütundur ve her temada aynı görünür: tema yalnızca renkleri değiştirir. “Ürün ekle” alanı listenin üstündedir. Alan boş ve seçiliyken altında sık aldığınız ürünler çıkar; eklemek için birini tıklayın.</p>
+<p>Alanın altında alınacak kaç ürün kaldığını ve listenin üç markette kaça geldiğini görürsünüz; en uygunu vurgulanır. Bir markette bazı ürünler yoksa “burada yok: N” yazar. Diğer marketler “+N daha” bağlantısının ardındadır.</p>
+<p>Pencerenin araç çubuğunda: “Liste Yerleşimi”, <span class="btn">İndirimler</span>, <span class="btn">Listeyi paylaş</span> ve <span class="btn">Markette</span>. Dar pencerede daha az önemli düğmeler bir menüye taşınır.</p>
+</div>
+<h3>Ürün paneli</h3>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Sağda, seçili ürünün paneli vardır. Burada yaptığınız değişiklikler hemen kaydedilir, düğmeye gerek yoktur.</p>
+<ul><li>Ürün fotoğrafı ve menüsü.</li><li>Ad ve kişinin adıyla “Ekleyen: …”.</li><li>“Marketlere göre fiyat” — en ucuzu vurgulanan fiyat çubukları.</li><li>Katalogdaki tam ürün ve “‘süt’ için hep bu ürün”, “Sabitlemeyi kaldır”, “Başka ürün seç” düğmeleri.</li><li>− ve + düğmeleriyle “Miktar”.</li><li>“Not”. Return tuşu notu kaydeder ve klavyeyi listeye geri verir.</li><li>“Genellikle” — “Eklenme sayısı: N”.</li></ul>
+<p>Seçili ürün yoksa “Bir ürün seçin” yazar. Paneli göstermek veya gizlemek için <span class="btn">Denetçiyi Göster</span> / <span class="btn">Denetçiyi Gizle</span> ya da ⌘I kullanın. Dar pencerede panel kendiliğinden gizlenir, pencere genişleyince geri gelir.</p>
+</div>
+<p class="shot"><img class="mac" loading="lazy" src="../shots/tr/mac-inspector.png" alt="Mac’te ürün paneli"></p>
+<h3>Menüler ve klavye kestirmeleri</h3>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<table><thead><tr><th>İşlem</th><th>Menü</th><th>Tuşlar</th></tr></thead><tbody><tr><td>“Ürün ekle”</td><td>Dosya</td><td>⌘N</td></tr><tr><td>“Yeni Liste”</td><td>Dosya</td><td>⇧⌘N</td></tr><tr><td>“Alışverişi Tamamla…”</td><td>Dosya</td><td>⌥⌘D</td></tr><tr><td>“Şablon Olarak Kaydet”</td><td>Dosya</td><td>—</td></tr><tr><td>“Listeyi Sil…”</td><td>Dosya</td><td>⌘⌫</td></tr><tr><td>“Fiyatları Güncelle”</td><td>Dosya</td><td>⇧⌘R</td></tr><tr><td>“Liste Yapıştır”</td><td>Düzen</td><td>⇧⌘V</td></tr><tr><td>“Denetçiyi Göster” / “Denetçiyi Gizle”</td><td>Görüntü</td><td>⌘I</td></tr><tr><td>“Ürün Ayrıntıları”</td><td>Görüntü</td><td>⌘D</td></tr><tr><td>“Liste Yerleşimi”: “Reyona Göre” / “Tek Liste”</td><td>Görüntü</td><td>—</td></tr><tr><td>“Markette”</td><td>Görüntü</td><td>⇧⌘S</td></tr><tr><td>“İndirimler”</td><td>Görüntü</td><td>⇧⌘P</td></tr><tr><td>“Ayarlar…”</td><td>Yallist</td><td>⌘,</td></tr></tbody></table>
+<p>Listede: gezinmek için ↑↓, işaretlemek için Boşluk, kartı açmak için Return, silmek için ⌫, silmeyi geri almak için ⌘Z.</p>
+<p>“Yardım” menüsünde “Yallist Kılavuzu”, “Sorun Bildir”, “Destek”, “Gizlilik Politikası” ve “App Store’da puan verin” bulunur.</p>
+</div>
+<div class="dev" data-dev="ipad"><span class="on-dev">iPad</span>
+<p>iPad’de klavyeyle “Fiyatları Güncelle” dışında aynı kestirmeler çalışır. Kestirme listesini görmek için ⌘ tuşunu basılı tutun.</p>
+</div>
+<h3>Mac’te Ayarlar</h3>
+<div class="dev" data-dev="mac"><span class="on-dev">Mac</span>
+<p>Ayarlar penceresinde (⌘,) iPhone’dakiyle aynı yedi sayfanın bulunduğu bir kenar çubuğu vardır. Farklar şunlardır: “Aile” sayfasının altında ailenin iPhone ve iPad’leri için Wi‑Fi bölümü bulunur, “Fiyatlar” sayfasında fiyat güncellemesinin ilerleyişi ve indirim abonelikleri görünür, “Dil ve tema” sayfasında ise tema renginde simge yoktur. Pencerenin altındaki “?” düğmesi, kılavuzu o anki sayfanın bölümünde açar.</p>
+</div>
+<h2 id="faq">Sık sorulan sorular</h2>
+<p><b>Liste eşimde görünmedi.</b><br>İkinizin de aynı ailede olduğunu denetleyin: Ayarlar → “Aile” → “Üyeler”. İki aygıt da internete bağlı olmalı ve iCloud’a giriş yapmış olmalıdır. “Bağlantı yok; değişiklikler daha sonra gönderilecek.” yazısını görüyorsanız değişiklikler bağlantı geri gelince iletilir.</p>
+<p><b>Android kullanan birini aileye nasıl eklerim?</b><br>Onu aileye davet edemezsiniz, ama <a href="#share">Listeyi paylaş</a> ile ona listeyi dosya olarak gönderebilirsiniz.</p>
+<p><b>Bir ürünün fiyatı neden yok?</b><br>Fiyatlar yalnızca <a href="#stores">Marketler</a> bölümünde işaretlenen marketler için ve ancak fiyatlar ilk kez indirildikten sonra görünür (bkz. <a href="#prices">Fiyatlar</a>). “süt” gibi genel bir sözcük için Yallist “en düşük ₪X” fiyatını gösterir. Tam fiyat için önerilerden veya indirimlerden belirli bir ürün seçin.</p>
+<p><b>Bir ürünü veya listeyi yanlışlıkla sildim.</b><br>Çubuktaki “Geri Al”a dokunun veya ⌘Z tuşlarına basın. Daha sonra <a href="#trash">Son Silinenler</a> bölümünü açın: her şey orada 30 gün saklanır.</p>
+<p><b>Bayram süslemelerini nasıl kapatırım?</b><br>Ayarlar → “Bayramlar” → “Kapalı”.</p>
+<p><b>Yeni telefon aldım, şimdi ailede iki tane ben var.</b><br>Aile yöneticisi “Aile” sayfasında “‘…’ adında iki üye var. Birleştirilsin mi?” sorusunu görür ve sizi birleştirebilir (bkz. <a href="#family">Aile</a>).</p>
+<p><b>Bir sorun oluştu.</b><br>Yallist bir hata gösterirse mesajı okuyun: genellikle ne olduğunu açıklar. Geliştiriciye bildirmek için Ayarlar → “Hakkında” → “Sorun Bildir”i açın (Mac’te “Yardım” menüsündedir). “Destek” ve “Gizlilik Politikası” da oradadır.</p>
+<p><b>Bu kılavuz uygulamada nerede?</b><br>Uygulama ekranlarındaki <span class="btn">Kılavuz</span> düğmesi ilgili bölümü, Ayarlar → “Hakkında” → “Kılavuz” ise kılavuzun tamamını açar.</p>
+</main><footer><a href="guide.html">Kılavuz</a> · <a href="support.html">Destek</a> · <a href="report.html">Sorun bildir</a> · <a href="privacy.html">Gizlilik</a><br><span dir="ltr">© 2026 Igor Gorelik</span></footer>
+<script>document.querySelectorAll('.langs a').forEach(a=>a.href+=location.search+location.hash);</script><script>(function(){const all=['iphone','ipad','mac'];const q=new URLSearchParams(location.search);let d=q.get('device');if(!all.includes(d))d='';
+function set(x){d=x;document.querySelectorAll('.dev').forEach(e=>{e.hidden=!!x&&!e.dataset.dev.split(' ').includes(x)});
+document.querySelectorAll('.dev>.on-dev').forEach(e=>e.hidden=!!x);
+document.querySelectorAll('.devices button').forEach(b=>b.setAttribute('aria-pressed',b.value==x));
+const u=new URL(location.href);if(x)u.searchParams.set('device',x);else u.searchParams.delete('device');history.replaceState(null,'',u)}
+document.querySelectorAll('.devices button').forEach(b=>b.onclick=()=>set(b.value));set(d);
+function go(){if(!location.hash)return;const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView()}go();addEventListener('load',go);
+document.querySelectorAll('.langs a').forEach(a=>{const u=new URL(a.href);u.search=location.search;a.href=u})})();</script>
+</body></html>

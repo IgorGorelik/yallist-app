@@ -29,7 +29,7 @@ NOTHING GETS LOST
 Deleted lists and items wait in Recently Deleted for 30 days. Changed your mind right away? Tap Undo.
 
 YOUR STYLE
-Six themes (Shuk, Receipt, Night, Citrus, Sea and Contrast), each light and dark, with a matching app icon. Three looks: Glass Market, Market Receipt and Night Shuk. Holiday decorations for Hanukkah, New Year and other holidays come and go by themselves, and you can turn them off. English, Hebrew (right to left) and Russian: choose the language right in the app.
+Six themes (Shuk, Receipt, Night, Citrus, Sea and Contrast), each light and dark, with a matching app icon. Three looks: Glass Market, Market Receipt and Night Shuk. Holiday decorations for Hanukkah, New Year and other holidays come and go by themselves, and you can turn them off. Eleven languages, chosen right in the app: English, Hebrew, Arabic, Russian, Ukrainian, German, Spanish, Mexican Spanish, French, Brazilian Portuguese and Turkish.
 
 PRIVATE BY DESIGN
 Free, no ads, no accounts, no sign-in. The developer runs no server and collects no data. Your lists live on your devices and in your own iCloud.

@@ -3,17 +3,21 @@
 
     python3 tools/build.py
 
-Writes en/, ru/, he/ (index, guide, privacy, support, report) and the root pages that send a visitor to
+Writes a folder per language (index, guide, privacy, support, report; es serves both kinds of Spanish) and the root pages that send a visitor to
 their language. The app opens <lang>/guide.html?device=iphone|ipad|mac#<section>, <lang>/privacy.html,
 <lang>/support.html and <lang>/report.html (HelpLinks.swift) — keep those names and the guide's anchors.
 """
 import html
+import json
 import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
-LANGS = ["en", "ru", "he"]
+LANGS = ["en", "ru", "he", "ar", "de", "es", "fr", "pt-BR", "tr", "uk"]
+RTL = {"he", "ar"}
+# Languages whose cards have no upper case headings of their own.
+NO_CASE = {"he", "ar"}
 REPO = "https://github.com/IgorGorelik/yallist-app"
 # The store page opens only after the release: set to True then, and the home page links to it.
 RELEASED = False
@@ -74,12 +78,18 @@ T = {
     ),
 }
 
+# The languages added with 1.1 keep their strings next to the texts: src/site-<lang>.json, the same keys as "en".
+for _lang in LANGS:
+    if _lang not in T:
+        T[_lang] = json.loads((SRC / f"site-{_lang}.json").read_text())
+        assert T[_lang].keys() == T["en"].keys(), _lang
+
 DEVICE_NAMES = {"iphone": "iPhone", "ipad": "iPad", "mac": "Mac"}
 
 CSS = """
 :root{--bg:#fdf8f3;--card:#fff;--text:#2b2118;--quiet:#7b6a5c;--acc:#d9661c;--acc2:#f29a3f;--line:#eedfd0;--chip:#fbeadb}
 @media(prefers-color-scheme:dark){:root{--bg:#18130f;--card:#241c16;--text:#f5ece4;--quiet:#bba795;--acc:#f59a4b;--acc2:#f7b26a;--line:#3a2e25;--chip:#3a2a1d}}
-*{box-sizing:border-box}html{color-scheme:light dark}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue','Arial Hebrew',Arial,sans-serif}
+*{box-sizing:border-box}html{color-scheme:light dark}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue','Arial Hebrew','Geeza Pro',Arial,sans-serif}
 header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line)}
 header>div{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}header a{color:var(--text);text-decoration:none}header a.on{color:var(--acc);font-weight:600}
 .brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--acc)!important;font-size:20px}.brand img{width:30px;height:30px;border-radius:7px}
@@ -224,7 +234,7 @@ def section(md, anchor):
 
 def page(lang, name, title, body, description="", script=""):
     t = T[lang]
-    d = "rtl" if lang == "he" else "ltr"
+    d = "rtl" if lang in RTL else "ltr"
     nav = "".join(
         f'<a href="{p}.html"{" class=on" if p == name else ""}>{t[k]}</a>'
         for p, k in [("index", "home"), ("guide", "guide"), ("support", "support"), ("privacy", "privacy")])
@@ -248,6 +258,18 @@ def page(lang, name, title, body, description="", script=""):
 """
 
 
+def heading(text, lang):
+    """The store description's CAPITALS as a sentence; Turkish has its own i and I."""
+    if lang in NO_CASE:
+        return text
+    lower = (text.replace("I", "ı").replace("İ", "i") if lang == "tr" else text).lower()
+    first = "İ" if lang == "tr" and lower[0] == "i" else lower[0].upper()
+    out = first + lower[1:].replace("mac", "Mac").replace("iphone", "iPhone")
+    if lang == "de":  # German nouns keep their capital
+        out = re.sub(r"\b(liste|familie|geschäfte?|preise|gesichter|stil|anfang)\b", lambda m: m[0].capitalize(), out)
+    return out
+
+
 def home(lang):
     t = T[lang]
     md = (SRC / f"home-{lang}.md").read_text()
@@ -258,7 +280,7 @@ def home(lang):
     cards = []
     for c in chunks[1:]:
         lines = c.splitlines()
-        cards.append(f"<li><b>{esc(lines[0].strip().capitalize() if lang != 'he' else lines[0].strip())}</b>"
+        cards.append(f"<li><b>{esc(heading(lines[0].strip(), lang))}</b>"
                      + "".join(f"<p>{esc(l)}</p>" for l in lines[1:]) + "</li>")
     get = f'<a href="{STORE}">{t["get"]}</a>' if RELEASED else t["soon"]
     body = f"""<div class="hero"><img src="../icon.png" alt="Yallist"><div><h1>{esc(title)}</h1><p class="tag">{esc(subtitle)}</p></div></div>
@@ -340,8 +362,8 @@ def redirect(name):
     links = " · ".join(f'<a href="{l}/{name}.html">{T[l]["name"]}</a>' for l in LANGS)
     return f"""<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yallist</title><meta name="color-scheme" content="light dark"><link rel="icon" href="icon.png">
-<script>(function(){{let l='en';for(const x of (navigator.languages||[navigator.language||'en'])){{const c=x.slice(0,2).toLowerCase();
-if(c=='ru'||c=='en'){{l=c;break}}if(c=='he'||c=='iw'){{l='he';break}}}}location.replace(l+'/{name}.html'+location.search+location.hash)}})();</script>
+<script>(function(){{let l='en';for(const x of (navigator.languages||[navigator.language||'en'])){{let c=x.slice(0,2).toLowerCase();
+if(c=='iw')c='he';if(c=='pt')c='pt-BR';if({json.dumps(LANGS)}.includes(c)){{l=c;break}}}}location.replace(l+'/{name}.html'+location.search+location.hash)}})();</script>
 <style>body{{font:17px/1.6 -apple-system,system-ui,sans-serif;text-align:center;padding:60px 20px}}a{{color:#d9661c}}@media(prefers-color-scheme:dark){{body{{background:#18130f;color:#f5ece4}}a{{color:#f59a4b}}}}</style></head>
 <body><p><img src="icon.png" alt="" width="72" height="72" style="border-radius:16px"></p><p><b>Yallist</b></p><p>{links}</p></body></html>
 """
