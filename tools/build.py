@@ -20,7 +20,9 @@ RTL = {"he", "ar"}
 NO_CASE = {"he", "ar"}
 REPO = "https://github.com/IgorGorelik/yallist-app"
 # The store page opens only after the release: set to True then, and the home page links to it.
-RELEASED = False
+RELEASED = True
+# The Mac version is still in review: set to True when it is out, and the line names the Mac too.
+MAC_RELEASED = False
 STORE = "https://apps.apple.com/app/id6850260040"
 PAGES = ["index", "guide", "privacy", "support", "report"]
 
@@ -34,7 +36,7 @@ T = {
         ask_link="Open GitHub Issues", report_text="The app showed an error? Send its report to the developer — nothing personal is in it.",
         guide_text="Every screen of the app, step by step, for iPhone, iPad and Mac.", guide_link="Open the guide",
         faq="Frequently asked questions", privacy_text="The developer collects no data. Read the", privacy_link="privacy policy",
-        features="What it does", get="Free on the App Store for iPhone, iPad and Mac.", soon="Coming soon to the App Store for iPhone, iPad and Mac. Free.",
+        features="What it does", get="Free on the App Store for iPhone, iPad and Mac.", get_ios="Free on the App Store for iPhone and iPad.", mac_soon="The Mac version is coming soon.", soon="Coming soon to the App Store for iPhone, iPad and Mac. Free.",
         report_intro="Something didn't work — a list didn't sync, prices didn't download, a file didn't open? Tell us here. Every report reaches the developer, and we fix it.",
         report_how="When the app shows an error, press “Report This Error” under it: this form opens on GitHub with the app's report already filled in. Or press “Copy Report” and paste it below.",
         report_note="The report has nothing personal: the app version, the device, the language and the error text. Your report is public on GitHub, so please don't add names, list items or addresses. You need a free GitHub account to send it.",
@@ -51,7 +53,7 @@ T = {
         ask_link="Открыть GitHub Issues", report_text="Приложение показало ошибку? Отправьте её отчёт разработчику — личного в нём нет.",
         guide_text="Все экраны приложения по шагам — для iPhone, iPad и Mac.", guide_link="Открыть руководство",
         faq="Частые вопросы", privacy_text="Разработчик не собирает никаких данных. Подробнее — в", privacy_link="политике приватности",
-        features="Что умеет приложение", get="Бесплатно в App Store для iPhone, iPad и Mac.", soon="Скоро в App Store для iPhone, iPad и Mac. Бесплатно.",
+        features="Что умеет приложение", get="Бесплатно в App Store для iPhone, iPad и Mac.", get_ios="Бесплатно в App Store для iPhone и iPad.", mac_soon="Версия для Mac скоро выйдет.", soon="Скоро в App Store для iPhone, iPad и Mac. Бесплатно.",
         report_intro="Что-то не сработало — список не синхронизировался, цены не скачались, файл не открылся? Напишите здесь. Каждый отчёт доходит до разработчика, и мы это чиним.",
         report_how="Когда приложение показывает ошибку, нажмите под ней «Сообщить об ошибке»: откроется эта форма на GitHub, и отчёт приложения в ней уже будет. Или нажмите «Скопировать отчёт» и вставьте его ниже.",
         report_note="В отчёте нет личного: версия приложения, устройство, язык и текст ошибки. Обращение на GitHub видно всем, поэтому не добавляйте имён, товаров из списков и адресов. Чтобы отправить, нужна бесплатная учётная запись GitHub.",
@@ -68,7 +70,7 @@ T = {
         ask_link="לפתוח את GitHub Issues", report_text="האפליקציה הציגה שגיאה? שלחו את הדוח שלה למפתח — אין בו שום דבר אישי.",
         guide_text="כל המסכים של האפליקציה, צעד אחר צעד, ל‑iPhone, ל‑iPad ול‑Mac.", guide_link="לפתוח את המדריך",
         faq="שאלות נפוצות", privacy_text="המפתח לא אוסף שום נתונים. פרטים ב", privacy_link="מדיניות הפרטיות",
-        features="מה האפליקציה יודעת לעשות", get="חינם ב‑App Store ל‑iPhone, ל‑iPad ול‑Mac.", soon="בקרוב ב‑App Store ל‑iPhone, ל‑iPad ול‑Mac. חינם.",
+        features="מה האפליקציה יודעת לעשות", get="חינם ב‑App Store ל‑iPhone, ל‑iPad ול‑Mac.", get_ios="חינם ב‑App Store ל‑iPhone ול‑iPad.", mac_soon="הגרסה ל‑Mac תצא בקרוב.", soon="בקרוב ב‑App Store ל‑iPhone, ל‑iPad ול‑Mac. חינם.",
         report_intro="משהו לא עבד — רשימה לא הסתנכרנה, מחירים לא ירדו, קובץ לא נפתח? כתבו כאן. כל דיווח מגיע למפתח, ואנחנו מתקנים.",
         report_how="כשהאפליקציה מציגה שגיאה, לחצו מתחתיה „דיווח על השגיאה”: הטופס הזה ייפתח ב‑GitHub עם הדוח של האפליקציה כבר בפנים. או לחצו „העתקת הדוח” והדביקו אותו למטה.",
         report_note="בדוח אין שום דבר אישי: גרסת האפליקציה, המכשיר, השפה ונוסח השגיאה. הפנייה ב‑GitHub גלויה לכולם, לכן אל תוסיפו שמות, פריטים מהרשימות או כתובות. כדי לשלוח צריך חשבון GitHub חינמי.",
@@ -282,7 +284,12 @@ def home(lang):
         lines = c.splitlines()
         cards.append(f"<li><b>{esc(heading(lines[0].strip(), lang))}</b>"
                      + "".join(f"<p>{esc(l)}</p>" for l in lines[1:]) + "</li>")
-    get = f'<a href="{STORE}">{t["get"]}</a>' if RELEASED else t["soon"]
+    if not RELEASED:
+        get = t["soon"]
+    elif MAC_RELEASED:
+        get = f'<a href="{STORE}">{t["get"]}</a>'
+    else:
+        get = f'<a href="{STORE}">{t["get_ios"]}</a> {t["mac_soon"]}'
     body = f"""<div class="hero"><img src="../icon.png" alt="Yallist"><div><h1>{esc(title)}</h1><p class="tag">{esc(subtitle)}</p></div></div>
 <p class="get">{get}</p>
 <p>{esc(promo)}</p><p>{esc(chunks[0])}</p>
