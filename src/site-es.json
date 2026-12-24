@@ -22,6 +22,8 @@
  "privacy_link": "política de privacidad",
  "features": "Qué hace",
  "get": "Gratis en el App Store para iPhone, iPad y Mac.",
+ "get_ios": "Gratis en el App Store para iPhone y iPad.",
+ "mac_soon": "La versión para Mac llegará pronto.",
  "soon": "Muy pronto en el App Store para iPhone, iPad y Mac. Gratis.",
  "report_intro": "¿Algo no ha funcionado: una lista no se ha sincronizado, los precios no se han descargado, un archivo no se ha abierto? Cuéntalo aquí. Cada informe llega al desarrollador y lo arreglamos.",
  "report_how": "Cuando la app muestre un error, pulsa “Informar del error” debajo: este formulario se abrirá en GitHub con el informe de la app ya incluido. O pulsa “Copiar informe” y pégalo abajo.",

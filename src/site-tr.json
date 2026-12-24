@@ -22,6 +22,8 @@
  "privacy_link": "gizlilik politikası",
  "features": "Neler yapar",
  "get": "iPhone, iPad ve Mac için App Store’da ücretsiz.",
+ "get_ios": "iPhone ve iPad için App Store’da ücretsiz.",
+ "mac_soon": "Mac sürümü yakında geliyor.",
  "soon": "Yakında iPhone, iPad ve Mac için App Store’da. Ücretsiz.",
  "report_intro": "Bir şey çalışmadı mı: liste eşzamanlanmadı, fiyatlar inmedi, dosya açılmadı mı? Burada bize anlatın. Her rapor geliştiriciye ulaşır ve sorunu düzeltiriz.",
  "report_how": "Uygulama hata gösterdiğinde altındaki “Hatayı Bildir”e basın: bu form, uygulamanın raporu doldurulmuş olarak GitHub’da açılır. Ya da “Raporu Kopyala”ya basıp raporu aşağıya yapıştırın.",
