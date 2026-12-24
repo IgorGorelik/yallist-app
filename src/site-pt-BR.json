@@ -24,7 +24,7 @@
  "get": "Grátis na App Store para iPhone, iPad e Mac.",
  "soon": "Em breve na App Store para iPhone, iPad e Mac. Grátis.",
  "report_intro": "Algo não funcionou: uma lista não sincronizou, os preços não foram baixados, um arquivo não abriu? Conte aqui. Todo relatório chega ao desenvolvedor, e nós corrigimos.",
- "report_how": "Quando o app mostrar um erro, toque em “Enviar ao desenvolvedor” embaixo dele: este formulário se abre no GitHub com o relatório do app já preenchido. Ou toque em “Copiar relatório” e cole abaixo.",
+ "report_how": "Quando o app mostrar um erro, toque em “Relatar o erro” embaixo dele: este formulário se abre no GitHub com o relatório do app já preenchido. Ou toque em “Copiar relatório” e cole abaixo.",
  "report_note": "O relatório não contém nada pessoal: a versão do app, o dispositivo, o idioma e o texto do erro. Seu relatório fica público no GitHub, então não inclua nomes, itens das listas nem endereços. Para enviá-lo, é preciso ter uma conta gratuita do GitHub.",
  "f_what": "O que aconteceu?",
  "f_steps": "O que você estava fazendo logo antes?",
