@@ -1,6 +1,6 @@
 # Politique de confidentialité de Yallist
 
-Date d’entrée en vigueur : 21 décembre 2026
+Date d’entrée en vigueur : 27 décembre 2026
 
 Yallist est une app de listes de courses familiales pour iPhone, iPad et Mac, créée par Igor Gorelik (« le développeur »).
 
@@ -42,7 +42,7 @@ Une liste collée (par exemple depuis WhatsApp) est traitée entièrement sur vo
 
 ## Position
 
-Uniquement sur iPhone et iPad, uniquement lorsque vous ouvrez « Ajouter un magasin » > « À proximité », et uniquement avec votre autorisation « Lorsque l’app est active », Yallist lit votre position une seule fois pour trier les magasins par distance. La position est utilisée sur l’appareil et n’est jamais enregistrée ni envoyée. Vous pouvez refuser et choisir les magasins par enseigne et par ville.
+Uniquement sur iPhone et iPad, uniquement lorsque vous ouvrez « Ajouter un magasin » > « À proximité » ou que vous touchez « Près de moi » dans une liste, et uniquement avec votre autorisation « Lorsque l’app est active », Yallist lit votre position une seule fois pour trier les magasins par distance. La position est utilisée sur l’appareil et n’est jamais enregistrée ni envoyée. Vous pouvez refuser et choisir les magasins par enseigne et par ville.
 
 ## Appareil photo, photos et contacts
 

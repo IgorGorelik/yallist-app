@@ -1,6 +1,6 @@
 # Yallist Gizlilik Politikası
 
-Yürürlük tarihi: 21 Aralık 2026
+Yürürlük tarihi: 27 Aralık 2026
 
 Yallist, Igor Gorelik (“geliştirici”) tarafından iPhone, iPad ve Mac için geliştirilen bir aile alışveriş listesi uygulamasıdır.
 
@@ -42,7 +42,7 @@ Yapıştırılan bir liste (örneğin WhatsApp’tan) tümüyle aygıtınızda i
 
 ## Konum
 
-Yallist, yalnızca iPhone ve iPad’de, yalnızca “Market ekle” > “Yakında”yı açtığınızda ve yalnızca “Uygulamayı Kullanırken” izninizle, marketleri uzaklığa göre sıralamak için konumunuzu bir kez okur. Konum aygıtta kullanılır; hiçbir zaman saklanmaz veya gönderilmez. İzin vermeyip marketleri zincire ve şehre göre seçebilirsiniz.
+Yallist, yalnızca iPhone ve iPad’de, yalnızca “Market ekle” > “Yakında”yı açtığınızda veya bir listede “Yakınımda”ya dokunduğunuzda ve yalnızca “Uygulamayı Kullanırken” izninizle, marketleri uzaklığa göre sıralamak için konumunuzu bir kez okur. Konum aygıtta kullanılır; hiçbir zaman saklanmaz veya gönderilmez. İzin vermeyip marketleri zincire ve şehre göre seçebilirsiniz.
 
 ## Kamera, fotoğraflar ve kişiler
 

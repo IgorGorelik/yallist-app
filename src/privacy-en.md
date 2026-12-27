@@ -1,6 +1,6 @@
 # Yallist Privacy Policy
 
-Effective date: December 21, 2026
+Effective date: December 27, 2026
 
 Yallist is a family shopping list app for iPhone, iPad and Mac by Igor Gorelik ("the developer").
 
@@ -42,7 +42,7 @@ Pasting a list (for example from WhatsApp) is processed entirely on your device.
 
 ## Location
 
-Only on iPhone and iPad, only when you open Add a store > Nearby, and only with your permission "While Using the App", Yallist reads your location once to sort stores by distance. The location is used on the device and is never stored or sent. You can refuse and choose stores by chain and city.
+Only on iPhone and iPad, only when you open Add a store > Nearby or tap Near Me in a list, and only with your permission "While Using the App", Yallist reads your location once to sort stores by distance. The location is used on the device and is never stored or sent. You can refuse and choose stores by chain and city.
 
 ## Camera, photos and contacts
 

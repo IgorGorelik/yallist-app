@@ -1,6 +1,6 @@
 # Yallist-Datenschutzrichtlinie
 
-Gültig ab: 21. Dezember 2026
+Gültig ab: 27. Dezember 2026
 
 Yallist ist eine App für die Einkaufslisten der Familie auf iPhone, iPad und Mac von Igor Gorelik („der Entwickler“).
 
@@ -42,7 +42,7 @@ Eine eingesetzte Liste (zum Beispiel aus WhatsApp) wird vollständig auf deinem 
 
 ## Standort
 
-Nur auf iPhone und iPad, nur wenn du „Geschäft hinzufügen“ > „In der Nähe“ öffnest, und nur mit deiner Erlaubnis „Beim Verwenden der App“ liest Yallist einmal deinen Standort, um Geschäfte nach Entfernung zu sortieren. Der Standort wird auf dem Gerät verwendet und niemals gespeichert oder gesendet. Du kannst ablehnen und Geschäfte nach Kette und Stadt auswählen.
+Nur auf iPhone und iPad, nur wenn du „Geschäft hinzufügen“ > „In der Nähe“ öffnest oder in einer Liste auf „In meiner Nähe“ tippst, und nur mit deiner Erlaubnis „Beim Verwenden der App“ liest Yallist einmal deinen Standort, um Geschäfte nach Entfernung zu sortieren. Der Standort wird auf dem Gerät verwendet und niemals gespeichert oder gesendet. Du kannst ablehnen und Geschäfte nach Kette und Stadt auswählen.
 
 ## Kamera, Fotos und Kontakte
 
