@@ -1,56 +1,52 @@
-<!DOCTYPE html><html lang="ru" dir="ltr"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Yallist — Поддержка</title>
-<meta name="color-scheme" content="light dark"><link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png"><link rel="alternate" hreflang="en" href="../en/support.html"><link rel="alternate" hreflang="ru" href="../ru/support.html"><link rel="alternate" hreflang="he" href="../he/support.html"><link rel="alternate" hreflang="ar" href="../ar/support.html"><link rel="alternate" hreflang="de" href="../de/support.html"><link rel="alternate" hreflang="es" href="../es/support.html"><link rel="alternate" hreflang="fr" href="../fr/support.html"><link rel="alternate" hreflang="pt-BR" href="../pt-BR/support.html"><link rel="alternate" hreflang="tr" href="../tr/support.html"><link rel="alternate" hreflang="uk" href="../uk/support.html">
-<style>
-:root{--bg:#fdf8f3;--card:#fff;--text:#2b2118;--quiet:#7b6a5c;--acc:#d9661c;--acc2:#f29a3f;--line:#eedfd0;--chip:#fbeadb}
-@media(prefers-color-scheme:dark){:root{--bg:#18130f;--card:#241c16;--text:#f5ece4;--quiet:#bba795;--acc:#f59a4b;--acc2:#f7b26a;--line:#3a2e25;--chip:#3a2a1d}}
-*{box-sizing:border-box}html{color-scheme:light dark}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue','Arial Hebrew','Geeza Pro',Arial,sans-serif}
-header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:14px 20px;border-bottom:1px solid var(--line)}
-header>div{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}header a{color:var(--text);text-decoration:none}header a.on{color:var(--acc);font-weight:600}
-.brand{display:flex;align-items:center;gap:8px;font-weight:700;color:var(--acc)!important;font-size:20px}.brand img{width:30px;height:30px;border-radius:7px}
-.langs a{font-size:15px;color:var(--quiet)}.langs a.on{color:var(--acc)}
-.shot{margin:1.2em 0}.shot img{max-width:100%;height:auto;display:block;border-radius:14px;border:1px solid var(--line)}.shot img.iphone{max-width:260px;border-radius:26px}.shot img.mac{border:0;filter:drop-shadow(0 8px 20px #0003)}
-.get{font-weight:600;color:var(--acc)}.shots{display:flex;gap:16px;align-items:center;justify-content:center;margin:1.6em 0}.shots img{width:23%;border-radius:20px;border:1px solid var(--line)}.shots img.mac{width:74%;border:0;border-radius:0;filter:drop-shadow(0 8px 20px #0003)}
-main{max-width:860px;margin:0 auto;padding:24px 20px 60px}h1{font-size:34px;line-height:1.2;margin:.4em 0}h2{margin-top:1.9em;scroll-margin-top:16px}h3{margin-top:1.5em}
-a{color:var(--acc)}.tag{font-size:20px;color:var(--quiet)}.mut{color:var(--quiet)}
-.hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap}.hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 8px 26px #d9661c40}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;padding:0;list-style:none}
-.cards li{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}.cards b{display:block;color:var(--acc);margin-bottom:4px}
-.cards li p{margin:.3em 0}
-nav.toc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 20px;margin:18px 0}nav.toc ol{margin:0;padding-inline-start:22px;columns:2 220px}
-.devices{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.devices button{font:inherit;font-size:15px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);cursor:pointer}
-.devices button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
-.dev{border-inline-start:3px solid var(--acc2);padding-inline-start:14px;margin:12px 0}.dev>.on-dev{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);letter-spacing:.02em}
-.btn{display:inline-block;background:var(--chip);border-radius:8px;padding:0 7px;font-weight:600;white-space:nowrap}
-code{background:var(--chip);border-radius:6px;padding:0 5px;font-size:.92em}
-table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}th,td{border:1px solid var(--line);padding:6px 10px;text-align:start}th{background:var(--card)}
-hr{border:0;border-top:1px solid var(--line);margin:28px 0}
-form{display:grid;gap:14px;margin:22px 0 40px;max-width:680px}label{display:grid;gap:6px;font-weight:600}
-textarea{font:inherit;font-weight:400;min-height:90px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--text);resize:vertical}
-textarea[name=report]{font-family:ui-monospace,Menlo,monospace;font-size:13px;min-height:130px;direction:ltr;text-align:left}
-.row{display:flex;flex-wrap:wrap;gap:10px}button.go,button.cp{font:inherit;font-size:16px;padding:10px 16px;border-radius:12px;cursor:pointer;border:1px solid var(--line)}
-button.go{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}button.cp{background:var(--card);color:var(--text)}
-footer{color:var(--quiet);font-size:14px;text-align:center;padding:30px 20px;border-top:1px solid var(--line)}footer a{color:var(--quiet)}
-[hidden]{display:none!important}
-</style></head><body>
-<header><div><a class="brand" href="index.html"><img src="../icon.png" alt="">Yallist</a><a href="index.html">Главная</a><a href="guide.html">Руководство</a><a href="support.html" class=on>Поддержка</a><a href="privacy.html">Приватность</a></div><div class="langs"><a href="../en/support.html" hreflang="en" lang="en">English</a> · <a href="../ru/support.html" hreflang="ru" lang="ru" class=on>Русский</a> · <a href="../he/support.html" hreflang="he" lang="he">עברית</a> · <a href="../ar/support.html" hreflang="ar" lang="ar">العربية</a> · <a href="../de/support.html" hreflang="de" lang="de">Deutsch</a> · <a href="../es/support.html" hreflang="es" lang="es">Español</a> · <a href="../fr/support.html" hreflang="fr" lang="fr">Français</a> · <a href="../pt-BR/support.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> · <a href="../tr/support.html" hreflang="tr" lang="tr">Türkçe</a> · <a href="../uk/support.html" hreflang="uk" lang="uk">Українська</a></div></header>
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yallist: Поддержка</title>
+<meta name="description" content="Есть вопрос или что-то не работает? Вот как связаться с разработчиком.">
+<link rel="canonical" href="https://igorgorelik.github.io/yallist-app/ru/support.html">
+<link rel="alternate" hreflang="en" href="https://igorgorelik.github.io/yallist-app/support.html">
+<link rel="alternate" hreflang="ru" href="https://igorgorelik.github.io/yallist-app/ru/support.html">
+<link rel="alternate" hreflang="he" href="https://igorgorelik.github.io/yallist-app/he/support.html">
+<link rel="alternate" hreflang="uk" href="https://igorgorelik.github.io/yallist-app/uk/support.html">
+<link rel="alternate" hreflang="de" href="https://igorgorelik.github.io/yallist-app/de/support.html">
+<link rel="alternate" hreflang="es" href="https://igorgorelik.github.io/yallist-app/es/support.html">
+<link rel="alternate" hreflang="fr" href="https://igorgorelik.github.io/yallist-app/fr/support.html">
+<link rel="alternate" hreflang="pt-BR" href="https://igorgorelik.github.io/yallist-app/pt-BR/support.html">
+<link rel="alternate" hreflang="ar" href="https://igorgorelik.github.io/yallist-app/ar/support.html">
+<link rel="alternate" hreflang="tr" href="https://igorgorelik.github.io/yallist-app/tr/support.html">
+<link rel="alternate" hreflang="x-default" href="https://igorgorelik.github.io/yallist-app/support.html">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Yallist">
+<meta property="og:title" content="Yallist: Поддержка"><meta property="og:description" content="Есть вопрос или что-то не работает? Вот как связаться с разработчиком.">
+<meta property="og:url" content="https://igorgorelik.github.io/yallist-app/ru/support.html"><meta property="og:image" content="https://igorgorelik.github.io/yallist-app/img/og-ru.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6850260040">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script>{const r=document.documentElement;r.classList.add('js');matchMedia('(prefers-reduced-motion: reduce)').matches||r.classList.add('move');try{const l=localStorage.getItem('look');l&&(r.dataset.look=l)}catch{}}</script>
+<link rel="stylesheet" href="../site.css?a2d24210">
+</head>
+<body class="support ">
+<p class="offer" hidden><a></a><button type="button" aria-label="×">×</button></p>
+<header class="bar"><a class="brand" href="../ru/"><img src="../icon.png" width="34" height="34" alt="">Yallist</a>
+<nav class="wide"><a href="../ru/guide.html">Руководство</a><a href="../ru/news.html">Что нового</a><a href="../ru/support.html" aria-current="page">Поддержка</a></nav>
+<details class="pop langs"><summary aria-label="Язык"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c4.500 5 4.500 13 0 18M12 3c-4.500 5-4.500 13 0 18"/></svg><span>Русский</span></summary><nav><a href="../support.html" lang="en" hreflang="en" dir="ltr" data-say="This page is available in English">English</a><a href="../ru/support.html" lang="ru" hreflang="ru" dir="ltr" data-say="Эта страница есть на русском" aria-current=true>Русский</a><a href="../he/support.html" lang="he" hreflang="he" dir="rtl" data-say="הדף הזה זמין גם בעברית">עברית</a><a href="../uk/support.html" lang="uk" hreflang="uk" dir="ltr" data-say="Ця сторінка є й українською">Українська</a><a href="../de/support.html" lang="de" hreflang="de" dir="ltr" data-say="Diese Seite gibt es auf Deutsch">Deutsch</a><a href="../es/support.html" lang="es" hreflang="es" dir="ltr" data-say="Esta página también está en español">Español</a><a href="../fr/support.html" lang="fr" hreflang="fr" dir="ltr" data-say="Cette page existe en français">Français</a><a href="../pt-BR/support.html" lang="pt-BR" hreflang="pt-BR" dir="ltr" data-say="Esta página também está em português">Português (Brasil)</a><a href="../ar/support.html" lang="ar" hreflang="ar" dir="rtl" data-say="هذه الصفحة متوفرة بالعربية">العربية</a><a href="../tr/support.html" lang="tr" hreflang="tr" dir="ltr" data-say="Bu sayfanın Türkçesi var">Türkçe</a></nav></details>
+<details class="pop menu"><summary aria-label="Меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav><a href="../ru/guide.html">Руководство</a><a href="../ru/news.html">Что нового</a><a href="../ru/support.html" aria-current="page">Поддержка</a></nav></details></header>
 <main>
-<h1>Поддержка</h1><p class="tag">Есть вопрос или что-то не работает? Вот как связаться с разработчиком.</p>
-<ul class="cards">
-<li><b>Задать вопрос</b><p>Напишите в GitHub Issues. Пожалуйста, без личных данных: страница открыта всем. Нужна бесплатная учётная запись GitHub.</p><p><a href="https://github.com/IgorGorelik/yallist-app/issues">Открыть GitHub Issues →</a></p></li>
-<li><b>Сообщить о проблеме</b><p>Приложение показало ошибку? Отправьте её отчёт разработчику — личного в нём нет.</p><p><a href="report.html">Сообщить о проблеме →</a></p></li>
-<li><b>Руководство</b><p>Все экраны приложения по шагам — для iPhone, iPad и Mac.</p><p><a href="guide.html">Открыть руководство →</a></p></li>
-</ul>
-<h2 id="faq">Частые вопросы</h2>
-<p><b>Список не появился у мужа или жены.</b><br>Проверьте, что вы оба в одной семье: Настройки → «Семья» → «Участники». Оба устройства должны быть подключены к интернету и iCloud. Если видно «Нет связи — изменения отправятся позже.», изменения уйдут, когда связь вернётся.</p>
-<p><b>Как добавить в семью человека с Android?</b><br>Пригласить его в семью нельзя, но можно отправить список файлом через <a href="guide.html#share">Поделиться списком</a>.</p>
-<p><b>Почему у товара нет цены?</b><br>Цены есть только для магазинов, отмеченных в <a href="guide.html#stores">Магазинах</a>, и только после первой загрузки цен (см. <a href="guide.html#prices">Цены</a>). Для общего слова вроде «молоко» Yallist показывает цену «от ₪X»; выберите точный товар из подсказок или скидок, чтобы цена была точной.</p>
-<p><b>Я случайно удалил товар или список.</b><br>Нажмите «Отменить» на плашке или ⌘Z. Позже — откройте <a href="guide.html#trash">Недавно удалённые</a>: там всё хранится 30 дней.</p>
+<div class="wrap"><h1>Поддержка</h1><p class="lead">Есть вопрос или что-то не работает? Вот как связаться с разработчиком.</p>
+<ul class="cards"><li><h2>Руководство</h2><p>Все экраны приложения, шаг за шагом: для iPhone, iPad и Mac.</p><p><a href="../ru/guide.html">Открыть руководство</a></p></li><li><h2>Сообщить о проблеме</h2><p>Приложение показало ошибку? Отправьте разработчику отчёт: ничего личного в нём нет.</p><p><a href="../ru/report.html">Сообщить о проблеме</a></p></li><li><h2>Задать вопрос</h2><p>Напишите в GitHub Issues. Пожалуйста, без личных данных: страница открыта всем. Нужна бесплатная учётная запись GitHub.</p><p><a href="https://github.com/IgorGorelik/yallist-app/issues">Открыть GitHub Issues</a></p></li></ul>
+<div class="text"><h2 id="faq">Частые вопросы</h2><p><b>Список не появился у мужа или жены.</b><br>Проверьте, что вы оба в одной семье: Настройки → «Семья» → «Участники». Оба устройства должны быть подключены к интернету и iCloud. Если видно «Нет связи — изменения отправятся позже.», изменения уйдут, когда связь вернётся.</p>
+<p><b>Как добавить в семью человека с Android?</b><br>Пригласить его в семью нельзя, но можно отправить список файлом через <a href="../ru/guide.html#share">Поделиться списком</a>.</p>
+<p><b>Почему у товара нет цены?</b><br>Цены есть только для магазинов, отмеченных в <a href="../ru/guide.html#stores">Магазинах</a>, и только после первой загрузки цен (см. <a href="../ru/guide.html#prices">Цены</a>). Для общего слова вроде «молоко» Yallist показывает цену «от ₪X»; выберите точный товар из подсказок или скидок, чтобы цена была точной.</p>
+<p><b>Я случайно удалил товар или список.</b><br>Нажмите «Отменить» на плашке или ⌘Z. Позже — откройте <a href="../ru/guide.html#trash">Недавно удалённые</a>: там всё хранится 30 дней.</p>
 <p><b>Как выключить праздничное оформление?</b><br>Настройки → «Праздники» → «Выключено».</p>
-<p><b>Я сменил телефон, и в семье появился второй я.</b><br>Глава увидит «Два участника «…». Объединить?» на странице «Семья» и сможет объединить вас (см. <a href="guide.html#family">Семья</a>).</p>
+<p><b>Я сменил телефон, и в семье появился второй я.</b><br>Глава увидит «Два участника «…». Объединить?» на странице «Семья» и сможет объединить вас (см. <a href="../ru/guide.html#family">Семья</a>).</p>
 <p><b>Что-то пошло не так.</b><br>Если Yallist показывает ошибку, прочтите её текст: обычно там сказано, что случилось. Сообщить разработчику можно в Настройках → «О программе» → «Сообщить о проблеме» (на Mac — в меню «Справка»). Там же — «Поддержка» и «Политика конфиденциальности».</p>
 <p><b>Где это руководство в приложении?</b><br>Кнопка <span class="btn">Руководство</span> на экранах приложения открывает нужный раздел, а Настройки → «О программе» → «Руководство» — всё руководство целиком.</p>
-<h2 id="privacy">Приватность</h2><p>Разработчик не собирает никаких данных. Подробнее — в <a href="privacy.html">политике приватности</a>.</p>
-</main><footer><a href="guide.html">Руководство</a> · <a href="support.html">Поддержка</a> · <a href="report.html">Сообщить о проблеме</a> · <a href="privacy.html">Приватность</a><br><span dir="ltr">© 2026 Igor Gorelik</span></footer>
-<script>document.querySelectorAll('.langs a').forEach(a=>a.href+=location.search+location.hash);</script>
-</body></html>
+<h2 id="privacy">Конфиденциальность</h2><p>Здесь нет ни рекламы, ни регистрации, ни слежки. У разработчика нет сервера: списки живут на ваших устройствах и в вашем собственном iCloud. <a href="../ru/privacy.html">Политика конфиденциальности</a>.</p></div></div>
+</main>
+<footer class="end"><nav><a href="../ru/guide.html">Руководство</a><a href="../ru/news.html">Что нового</a><a href="../ru/support.html">Поддержка</a><a href="../ru/report.html">Сообщить о проблеме</a><a href="../ru/privacy.html">Конфиденциальность</a></nav><p dir="ltr">© 2026 Igor Gorelik</p></footer>
+<script src="../site.js?a2d24210" defer onerror="document.documentElement.classList.remove('js','move')"></script>
+</body>
+</html>
