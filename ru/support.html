@@ -25,7 +25,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="../icon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <script>{const r=document.documentElement;r.classList.add('js');matchMedia('(prefers-reduced-motion: reduce)').matches||r.classList.add('move');try{const l=localStorage.getItem('look');l&&(r.dataset.look=l)}catch{}}</script>
-<link rel="stylesheet" href="../site.css?a2d24210">
+<link rel="stylesheet" href="../site.css?56be243d">
 </head>
 <body class="support ">
 <p class="offer" hidden><a></a><button type="button" aria-label="×">×</button></p>
@@ -36,7 +36,8 @@
 <main>
 <div class="wrap"><h1>Поддержка</h1><p class="lead">Есть вопрос или что-то не работает? Вот как связаться с разработчиком.</p>
 <ul class="cards"><li><h2>Руководство</h2><p>Все экраны приложения, шаг за шагом: для iPhone, iPad и Mac.</p><p><a href="../ru/guide.html">Открыть руководство</a></p></li><li><h2>Сообщить о проблеме</h2><p>Приложение показало ошибку? Отправьте разработчику отчёт: ничего личного в нём нет.</p><p><a href="../ru/report.html">Сообщить о проблеме</a></p></li><li><h2>Задать вопрос</h2><p>Напишите в GitHub Issues. Пожалуйста, без личных данных: страница открыта всем. Нужна бесплатная учётная запись GitHub.</p><p><a href="https://github.com/IgorGorelik/yallist-app/issues">Открыть GitHub Issues</a></p></li></ul>
-<div class="text"><h2 id="faq">Частые вопросы</h2><p><b>Список не появился у мужа или жены.</b><br>Проверьте, что вы оба в одной семье: Настройки → «Семья» → «Участники». Оба устройства должны быть подключены к интернету и iCloud. Если видно «Нет связи — изменения отправятся позже.», изменения уйдут, когда связь вернётся.</p>
+<section class="text droid" id="android" data-for="android"><h2>Как установить на Android</h2><p>В Google Play приложения пока нет, поэтому оно скачивается с этого сайта, а Android просит подтвердить установку. Файл один и тот же для телефонов и планшетов с Android 10 и новее.</p><ol><li>Нажмите «Скачать для Android» и дождитесь, пока файл загрузится.</li><li>Откройте файл. Если Android сообщит, что браузеру нельзя устанавливать приложения, перейдите в предложенные настройки, разрешите установку и вернитесь.</li><li>Нажмите «Установить». Yallist появится среди ваших приложений.</li></ol><p>Чтобы обновить приложение, скачайте здесь новую версию и установите её поверх прежней. Списки останутся на месте.</p><p><a class="get" href="https://github.com/IgorGorelik/yallist-app/releases/latest/download/Yallist.apk">Скачать для Android</a></p><p class="quiet">Версия 1.1, 33 МБ. Android и Google Play — товарные знаки Google LLC.</p></section>
+<div class="text"><h2 id="faq">Частые вопросы</h2><p data-for=apple><b>Список не появился у мужа или жены.</b><br>Проверьте, что вы оба в одной семье: Настройки → «Семья» → «Участники». Оба устройства должны быть подключены к интернету и iCloud. Если видно «Нет связи — изменения отправятся позже.», изменения уйдут, когда связь вернётся.</p>
 <p><b>Как добавить в семью человека с Android?</b><br>Пригласить его в семью нельзя, но можно отправить список файлом через <a href="../ru/guide.html#share">Поделиться списком</a>.</p>
 <p><b>Почему у товара нет цены?</b><br>Цены есть только для магазинов, отмеченных в <a href="../ru/guide.html#stores">Магазинах</a>, и только после первой загрузки цен (см. <a href="../ru/guide.html#prices">Цены</a>). Для общего слова вроде «молоко» Yallist показывает цену «от ₪X»; выберите точный товар из подсказок или скидок, чтобы цена была точной.</p>
 <p><b>Я случайно удалил товар или список.</b><br>Нажмите «Отменить» на плашке или ⌘Z. Позже — откройте <a href="../ru/guide.html#trash">Недавно удалённые</a>: там всё хранится 30 дней.</p>
@@ -44,9 +45,9 @@
 <p><b>Я сменил телефон, и в семье появился второй я.</b><br>Глава увидит «Два участника «…». Объединить?» на странице «Семья» и сможет объединить вас (см. <a href="../ru/guide.html#family">Семья</a>).</p>
 <p><b>Что-то пошло не так.</b><br>Если Yallist показывает ошибку, прочтите её текст: обычно там сказано, что случилось. Сообщить разработчику можно в Настройках → «О программе» → «Сообщить о проблеме» (на Mac — в меню «Справка»). Там же — «Поддержка» и «Политика конфиденциальности».</p>
 <p><b>Где это руководство в приложении?</b><br>Кнопка <span class="btn">Руководство</span> на экранах приложения открывает нужный раздел, а Настройки → «О программе» → «Руководство» — всё руководство целиком.</p>
-<h2 id="privacy">Конфиденциальность</h2><p>Здесь нет ни рекламы, ни регистрации, ни слежки. У разработчика нет сервера: списки живут на ваших устройствах и в вашем собственном iCloud. <a href="../ru/privacy.html">Политика конфиденциальности</a>.</p></div></div>
+<h2 id="privacy">Конфиденциальность</h2><p><span data-for="apple">Здесь нет ни рекламы, ни регистрации, ни слежки. У разработчика нет сервера: списки живут на ваших устройствах и в вашем собственном iCloud.</span><span data-for="android" hidden>Здесь нет ни рекламы, ни регистрации. У разработчика нет сервера: списки живут на вашем устройстве и попадают только к тем, кому вы их отправили.</span> <a href="../ru/privacy.html">Политика конфиденциальности</a>.</p></div></div>
 </main>
 <footer class="end"><nav><a href="../ru/guide.html">Руководство</a><a href="../ru/news.html">Что нового</a><a href="../ru/support.html">Поддержка</a><a href="../ru/report.html">Сообщить о проблеме</a><a href="../ru/privacy.html">Конфиденциальность</a></nav><p dir="ltr">© 2026 Igor Gorelik</p></footer>
-<script src="../site.js?a2d24210" defer onerror="document.documentElement.classList.remove('js','move')"></script>
+<script src="../site.js?56be243d" defer onerror="document.documentElement.classList.remove('js','move')"></script>
 </body>
 </html>

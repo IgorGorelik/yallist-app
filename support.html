@@ -25,7 +25,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>{const r=document.documentElement;r.classList.add('js');matchMedia('(prefers-reduced-motion: reduce)').matches||r.classList.add('move');try{const l=localStorage.getItem('look');l&&(r.dataset.look=l)}catch{}}</script>
-<link rel="stylesheet" href="site.css?a2d24210">
+<link rel="stylesheet" href="site.css?56be243d">
 </head>
 <body class="support ">
 <p class="offer" hidden><a></a><button type="button" aria-label="×">×</button></p>
@@ -36,7 +36,8 @@
 <main>
 <div class="wrap"><h1>Support</h1><p class="lead">Have a question, or is something not working? Here’s how to reach the developer.</p>
 <ul class="cards"><li><h2>Guide</h2><p>Every screen of the app, step by step, for iPhone, iPad, and Mac.</p><p><a href="guide.html">Open the guide</a></p></li><li><h2>Report a problem</h2><p>Did the app show an error? Send its report to the developer. There’s nothing personal in it.</p><p><a href="report.html">Report a problem</a></p></li><li><h2>Ask a question</h2><p>Post it on GitHub Issues. Please leave out personal details: the page is public. You’ll need a free GitHub account.</p><p><a href="https://github.com/IgorGorelik/yallist-app/issues">Open GitHub Issues</a></p></li></ul>
-<div class="text"><h2 id="faq">Frequently asked questions</h2><p><b>A list didn’t show up for my spouse.</b><br>Check that you’re both in the same family: Settings → “Family” → “Members”. Both devices need to be online and signed in to iCloud. If you see “No connection — changes will be sent later.”, the changes will go through once you’re back online.</p>
+<section class="text droid" id="android" data-for="android"><h2>Installing on Android</h2><p>Yallist isn’t on Google Play yet, so you download it here, and Android asks you to confirm the installation. The same file works on phones and tablets with Android 10 or later.</p><ol><li>Tap “Download for Android” and wait for the file to finish downloading.</li><li>Open the file. If Android says your browser isn’t allowed to install apps, go to the settings it offers, allow it, and come back.</li><li>Tap “Install”. Yallist will appear among your apps.</li></ol><p>To update, download the new version here and install it over the old one. Your lists stay where they are.</p><p><a class="get" href="https://github.com/IgorGorelik/yallist-app/releases/latest/download/Yallist.apk">Download for Android</a></p><p class="quiet">Version 1.1, 33 MB. Android and Google Play are trademarks of Google LLC.</p></section>
+<div class="text"><h2 id="faq">Frequently asked questions</h2><p data-for=apple><b>A list didn’t show up for my spouse.</b><br>Check that you’re both in the same family: Settings → “Family” → “Members”. Both devices need to be online and signed in to iCloud. If you see “No connection — changes will be sent later.”, the changes will go through once you’re back online.</p>
 <p><b>How do I add someone with Android to the family?</b><br>You can’t invite them to the family, but you can send them a list as a file with <a href="guide.html#share">Share a list</a>.</p>
 <p><b>Why doesn’t an item have a price?</b><br>Prices are only available for the stores checked in <a href="guide.html#stores">Stores</a>, and only after prices are downloaded for the first time (see <a href="guide.html#prices">Prices</a>). For a general word like “milk”, Yallist shows a price “from ₪X”. Pick the exact product from the suggestions or deals to get an exact price.</p>
 <p><b>I deleted an item or a list by mistake.</b><br>Tap “Undo” on the bar, or press ⌘Z. Later on, open <a href="guide.html#trash">Recently Deleted</a>: everything is kept there for 30 days.</p>
@@ -44,9 +45,9 @@
 <p><b>I got a new phone, and now there are two of me in the family.</b><br>The head of the family will see “Two members are called ‘…’. Merge them?” on the “Family” page and can merge you (see <a href="guide.html#family">Family</a>).</p>
 <p><b>Something went wrong.</b><br>If Yallist shows an error, read the message: it usually says what happened. To tell the developer, go to Settings → “About” → “Report a Problem” (on Mac, it’s in the “Help” menu). “Support” and “Privacy Policy” are there too.</p>
 <p><b>Where is this guide in the app?</b><br>The <span class="btn">Guide</span> button on the app’s screens opens the right section, and Settings → “About” → “Guide” opens the whole guide.</p>
-<h2 id="privacy">Privacy</h2><p>Yallist has no ads, no accounts, and no tracking. The developer has no server: your lists live on your devices and in your own iCloud. <a href="privacy.html">Privacy policy</a>.</p></div></div>
+<h2 id="privacy">Privacy</h2><p><span data-for="apple">Yallist has no ads, no accounts, and no tracking. The developer has no server: your lists live on your devices and in your own iCloud.</span><span data-for="android" hidden>Yallist has no ads and no accounts. The developer has no server: your lists live on your device and go only to the people you send them to.</span> <a href="privacy.html">Privacy policy</a>.</p></div></div>
 </main>
 <footer class="end"><nav><a href="guide.html">Guide</a><a href="news.html">What&#x27;s New</a><a href="support.html">Support</a><a href="report.html">Report a problem</a><a href="privacy.html">Privacy</a></nav><p dir="ltr">© 2026 Igor Gorelik</p></footer>
-<script src="site.js?a2d24210" defer onerror="document.documentElement.classList.remove('js','move')"></script>
+<script src="site.js?56be243d" defer onerror="document.documentElement.classList.remove('js','move')"></script>
 </body>
 </html>

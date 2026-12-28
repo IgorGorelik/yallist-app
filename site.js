@@ -5,6 +5,11 @@ const keep = (k, v) => { try { v == null ? localStorage.removeItem(k) : localSto
 const kept = k => { try { return localStorage.getItem(k) } catch { return null } };
 const el = (tag, cls, text) => { const x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x };
 
+/* своё для устройства: на телефоне и планшете Android — Android, на iPhone, iPad и Mac — Apple; на других компьютерах кнопки обеих */
+/* большой планшет Android называет себя компьютером с Linux: его выдают пальцы вместо мыши */
+const ua = navigator.userAgent, pad = /Linux/.test(ua) && navigator.maxTouchPoints > 1 && matchMedia('(hover: none)').matches, mine = pad || /Android/i.test(ua) ? 'android' : /iPhone|iPad|iPod|Macintosh/.test(ua) ? 'apple' : '';
+if (mine) $$('[data-for]').forEach(x => x.hidden = x.dataset.for !== mine);
+
 /* язык: предлагаем, не переводим сами */
 const langs = $$('.langs nav a'), code = l => langs.find(a => a.lang === l) || langs.find(a => a.lang.split('-')[0] === l.split('-')[0].replace('iw', 'he'));
 for (const a of langs) a.addEventListener('click', () => keep('lang', a.lang));

@@ -50,6 +50,7 @@ html:not(.js) :is(.ask,.try,.looks,.stall,.stall+.note,.find,.up,#cp){display:no
 .ask:focus-within{box-shadow:0 0 0 4px var(--wash)}.ask input{flex:1;border:0;background:none;padding:8px 12px;font-size:19px;outline:0}
 .ask button{flex:none;width:48px;height:48px;border-radius:50%;background:var(--ac);color:var(--on);display:grid;place-items:center}.ask svg{width:26px}
 .try{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.try button{min-height:44px;padding:8px 16px;border-radius:99px;background:var(--soft);font-size:16px}
+.gets{display:flex;flex-wrap:wrap;gap:0 28px}.gets>div{flex:0 1 17em}.gets>div:only-of-type,.gets>[hidden]~div,.gets>div:has(~[hidden]){flex-basis:auto}.last .gets{justify-content:center;gap:14px}.last .gets>div{flex:none}
 .hero .get{margin-top:28px}.free{margin-top:12px;color:var(--ink2);font-size:16px}
 .list{background:var(--soft);border-radius:34px;padding:20px;min-height:600px}
 .cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:4px 8px 14px}.cap b{font-size:29px;font-weight:760}.count{color:var(--ink2);font-size:16px;font-variant-numeric:tabular-nums}
@@ -86,7 +87,7 @@ html:not(.js) .ch3 picture{display:block;max-width:250px}
 /* устройства, начало, приватность */
 .devs{display:grid;grid-template-columns:minmax(0,3.3fr) minmax(0,1fr);gap:clamp(26px,4vw,48px) clamp(18px,3vw,40px);align-items:end;padding-block:clamp(56px,8vw,110px)}
 .devs .say{grid-column:1/-1;max-width:44em}.devs .say p{color:var(--ink2);margin-top:14px}
-.devs div.mac{position:relative}.devs img{border-radius:clamp(8px,1.2vw,16px);box-shadow:0 0 0 1px var(--sep),0 22px 60px #0002;width:100%}
+.devs>.phone{max-width:280px;margin-inline:auto}.droid{margin-top:44px}p.droid{margin-top:18px;padding:16px 20px;border-radius:20px;background:var(--soft)}.devs div.mac{position:relative}.devs img{border-radius:clamp(8px,1.2vw,16px);box-shadow:0 0 0 1px var(--sep),0 22px 60px #0002;width:100%}
 [data-mark]::after{content:attr(data-mark);position:absolute;top:-17px;inset-inline-end:22px;background:var(--ink);color:var(--bg);border-radius:99px;padding:4px 16px;font-size:16px;font-weight:700}
 .begin{background:var(--ac);color:var(--on)}.begin .wrap{padding-block:clamp(48px,6vw,84px)}
 .begin ol{counter-reset:n;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(22px,4vw,50px);margin-top:34px}.begin li{counter-increment:n;font-size:20px;line-height:1.4}.begin li::before{content:counter(n);display:block;font-size:58px;font-weight:780;line-height:1.15}
