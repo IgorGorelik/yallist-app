@@ -22,6 +22,18 @@ const pops = $$('.pop');
 addEventListener('click', e => pops.forEach(p => p.contains(e.target) || (p.open = false)));
 addEventListener('keydown', e => { if (e.key === 'Escape') for (const p of pops) if (p.open) { p.open = false; p.querySelector('summary').focus() } });
 
+/* полка «Другие приложения» — на этой же странице; адрес не меняем: в руководстве он выбирает главу */
+for (const x of $$('a[href="#more"]')) x.addEventListener('click', e => { e.preventDefault(); pops.forEach(p => p.open = false); $('#more').scrollIntoView() });
+
+/* праздники языка и страны посетителя; в обычный день ничего нет и ничего не грузится */
+if (window.Festive && $('.scene')) {
+  const f = Festive.start({ hero: $('.scene'), caps: '.ledge', words: '.say', holiday: new URLSearchParams(location.search).get('holiday') || undefined });
+  if (f.holiday) {
+    const all = ['.wide', '.menu nav'].map(s => { const b = el('button', 'fest', f.label); b.type = 'button'; b.setAttribute('role', 'switch'); b.onclick = () => { f.toggle(); say() }; $(s).append(b); return b });
+    const say = () => all.forEach(b => b.setAttribute('aria-checked', !!f.on)); say();
+  }
+}
+
 /* главная: список */
 const data = $('#data') && JSON.parse($('#data').textContent);
 if (data) {
