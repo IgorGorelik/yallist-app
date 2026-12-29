@@ -101,6 +101,7 @@ summary{cursor:pointer}.faq details{border-bottom:1px solid var(--sep)}.faq h2{m
 .ask,.list{position:relative}.ledge{position:absolute;top:0;height:1px;inset-inline:20px;pointer-events:none}.list .ledge{inset-inline:30px}
 /* праздники (FestiveKit): переключатель появляется только в праздник */
 .fest{display:flex;align-items:center;gap:9px;min-height:44px;padding:10px 14px;border-radius:12px;font-weight:600;font-size:16px;white-space:nowrap;text-align:start}.fest:hover{background:var(--soft)}.fest:after{content:"";width:12px;height:12px;border-radius:50%;border:2px solid var(--ac)}.fest[aria-checked=true]:after{background:var(--ac)}
+.festive .scene{padding-top:14px}
 .end .more{padding-inline:18px;border-radius:99px;box-shadow:inset 0 0 0 1.5px var(--sep)}
 .end{padding:34px max(5vw,18px) 44px;text-align:center;color:var(--ink2);font-size:16px}.end nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 8px;margin-bottom:12px}.end a{color:var(--ink);padding:10px;text-decoration:none}.end a:hover{text-decoration:underline}
 @media(max-width:900px){.hero,.own{grid-template-columns:minmax(0,1fr)}.list{min-height:0}.hero .list{min-height:470px}

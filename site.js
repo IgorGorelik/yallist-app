@@ -27,10 +27,10 @@ for (const x of $$('a[href="#more"]')) x.addEventListener('click', e => { e.prev
 
 /* праздники языка и страны посетителя; в обычный день ничего нет и ничего не грузится */
 if (window.Festive && $('.scene')) {
-  const f = Festive.start({ hero: $('.scene'), caps: '.ledge', words: '.say', holiday: new URLSearchParams(location.search).get('holiday') || undefined });
+  const f = Festive.start({ hero: $('.scene'), caps: '.ledge', words: '.say', page: 'main > .wrap, main > :not(.scene) > :is(.wrap, .apps), footer > *', holiday: new URLSearchParams(location.search).get('holiday') || undefined });
   if (f.holiday) {
     const all = ['.wide', '.menu nav'].map(s => { const b = el('button', 'fest', f.label); b.type = 'button'; b.setAttribute('role', 'switch'); b.onclick = () => { f.toggle(); say() }; $(s).append(b); return b });
-    const say = () => all.forEach(b => b.setAttribute('aria-checked', !!f.on)); say();
+    const say = () => { all.forEach(b => b.setAttribute('aria-checked', !!f.on)); root.classList.toggle('festive', !!f.on) }; say();
   }
 }
 
